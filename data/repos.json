@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T07:48:11.969104+00:00",
-  "total_count": 1745,
+  "generated_at": "2026-11-30T08:47:44.256398+00:00",
+  "total_count": 1747,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -15013,6 +15013,23 @@
       ]
     },
     {
+      "id": "bikramtuladhar-task-mon",
+      "name": "task-mon",
+      "full_name": "bikramtuladhar/task-mon",
+      "url": "https://github.com/bikramtuladhar/task-mon",
+      "description": "CLI to execute commands and log results to healthchecks.io",
+      "language": "Others",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "awesome-foss-awesome-sysadmin",
       "name": "awesome-sysadmin",
       "full_name": "awesome-foss/awesome-sysadmin",
@@ -29013,23 +29030,6 @@
       ]
     },
     {
-      "id": "bikramtuladhar-task-mon",
-      "name": "task-mon",
-      "full_name": "bikramtuladhar/task-mon",
-      "url": "https://github.com/bikramtuladhar/task-mon",
-      "description": "CLI to execute commands and log results to healthchecks.io",
-      "language": "Rust",
-      "topics": [
-        "others"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "openinterpreter-openinterpreter",
       "name": "openinterpreter",
       "full_name": "openinterpreter/openinterpreter",
@@ -30106,13 +30106,18 @@
       "name": "atuin",
       "full_name": "atuinsh/atuin",
       "url": "https://github.com/atuinsh/atuin",
-      "description": "\u2728 Making your shell magical",
+      "description": "\u2728 Shell history and AI agent sessions, searchable, resumable and synced across machines",
       "language": "Rust",
       "topics": [
+        "ai-agents",
         "bash",
+        "claude-code",
+        "codex",
         "fish",
         "history",
+        "mcp",
         "rust",
+        "session-history",
         "shell",
         "zsh"
       ],
@@ -31945,7 +31950,7 @@
       "name": "cipi",
       "full_name": "cipi-sh/cipi",
       "url": "https://github.com/cipi-sh/cipi",
-      "description": "Ship Laravel. Own the server. Cipi is the self-hosted PHP deploy platform.",
+      "description": "Laravel & PHP? Consider it deployed.",
       "language": "Shell",
       "topics": [
         "aws",
@@ -32757,6 +32762,50 @@
       "language": "Twig",
       "topics": [
         "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "matheusmongarde-garimpo",
+      "name": "garimpo",
+      "full_name": "matheusmongarde/garimpo",
+      "url": "https://github.com/matheusmongarde/garimpo",
+      "description": "Prospec\u00e7\u00e3o open source do Google Maps ao Pix: acha neg\u00f3cios no Maps, gera um site-pr\u00e9via com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "brasil",
+        "claude-code",
+        "google-maps",
+        "google-maps-scraper",
+        "lead-generation",
+        "open-source",
+        "prospecting",
+        "whatsapp"
+      ],
+      "category_id": "rag-data-ingestion",
+      "role": "Web Crawler & Extraction Engine",
+      "remix_ideas": [
+        "Pair with LLM for automated market research",
+        "Combine with Vector DB for domain knowledge ingestion"
+      ]
+    },
+    {
+      "id": "hieunc229-mailflare",
+      "name": "mailflare",
+      "full_name": "hieunc229/mailflare",
+      "url": "https://github.com/hieunc229/mailflare",
+      "description": "Email for professionals and teams",
+      "language": "TypeScript",
+      "topics": [
+        "cloudflare",
+        "cloudflare-workers",
+        "email"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",

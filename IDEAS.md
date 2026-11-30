@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,745 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,747 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -14,7 +14,7 @@
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **36 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **18 repos** |
 | 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **13 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **76 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **77 repos** |
 | 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **21 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **29 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **54 repos** |
@@ -37,7 +37,7 @@
 | 24 | **[High-Throughput gRPC / REST API Gateway & SSE Push Hub](#idea-24)** | `APIs & Realtime Messaging` | 📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways | **63 repos** |
 | 25 | **[Fault-Tolerant Distributed Job Queue & Webhook Orchestrator](#idea-25)** | `Workflow Automation` | 🔄 Workflow Orchestration, Job Queues & Pipelines | **30 repos** |
 | 26 | **[Autonomous Kubernetes AIOps Copilot & GitOps Controller](#idea-26)** | `Cloud Native & Kubernetes` | ☸️ Kubernetes, GitOps, Service Mesh & Cloud Native | **129 repos** |
-| 27 | **[Turn-Key Proxmox & Multi-Cloud Terraform PaaS](#idea-27)** | `Infrastructure as Code` | 🏗️ Terraform, Proxmox, IaC & Server Provisioning | **54 repos** |
+| 27 | **[Turn-Key Proxmox & Multi-Cloud Terraform PaaS](#idea-27)** | `Infrastructure as Code` | 🏗️ Terraform, Proxmox, IaC & Server Provisioning | **55 repos** |
 | 28 | **[Self-Healing Container Patcher & Unikernel Sandbox Cloud](#idea-28)** | `Containers & Sandboxes` | 📦 Docker, Unikernels, MicroVMs & Container Runtimes | **65 repos** |
 | 29 | **[Zero-Instrumentation eBPF Observability & Privacy Analytics Suite](#idea-29)** | `Observability & Telemetry` | 📈 Observability, eBPF Telemetry, Logs & Analytics | **33 repos** |
 | 30 | **[Continuous API Pentesting, Bot Firewall & SOC2 Audit Appliance](#idea-30)** | `Cybersecurity & Compliance` | 🛡️ Cybersecurity, Pentesting, Bot Defense & Auditing | **46 repos** |
@@ -203,12 +203,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (76 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`browserbase/stagehand`](https://github.com/browserbase/stagehand), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) *(+71 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (77 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`browserbase/stagehand`](https://github.com/browserbase/stagehand), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) *(+72 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (7 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`lightpanda-io/browser`](https://github.com/lightpanda-io/browser) *(+2 more swappable options below)*
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (30 options):** [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect), [`risingwavelabs/risingwave`](https://github.com/risingwavelabs/risingwave) *(+25 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 76 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 77 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -240,6 +240,7 @@
 | **[daytonaio/daytona](https://github.com/daytonaio/daytona)** | `Others` | Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code |
 | **[huginn/huginn](https://github.com/huginn/huginn)** | `Ruby` | Create agents that monitor and act on your behalf.  Your agents are standing by! |
 | **[leon-ai/leon](https://github.com/leon-ai/leon)** | `TypeScript` | 🧠 Leon is your open-source personal assistant. |
+| **[matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo)** | `TypeScript` | Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda |
 | **[mindsdb/mindshub](https://github.com/mindsdb/mindshub)** | `Makefile` | The unified workspace where open-source models get things done for you. |
 | **[NangoHQ/nango](https://github.com/NangoHQ/nango)** | `TypeScript` | Connect your agents to 1,600+ APIs. |
 | **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** | `TypeScript` | Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference |
@@ -1330,7 +1331,7 @@
 
 - **🐘 PostgreSQL Extensions, Distributed SQL & Migrations (108 options):** [`prisma/orm`](https://github.com/prisma/orm), [`drizzle-team/drizzle-orm`](https://github.com/drizzle-team/drizzle-orm), [`orioledb/orioledb`](https://github.com/orioledb/orioledb), [`readysettech/readyset`](https://github.com/readysettech/readyset), [`chartdb/chartdb`](https://github.com/chartdb/chartdb) *(+103 more swappable options below)*
 - **📈 Observability, eBPF Telemetry, Logs & Analytics (33 options):** [`openobserve/openobserve`](https://github.com/openobserve/openobserve), [`netdata/netdata`](https://github.com/netdata/netdata), [`ClickHouse/ClickStack`](https://github.com/ClickHouse/ClickStack), [`pixie-io/pixie`](https://github.com/pixie-io/pixie), [`SigNoz/signoz`](https://github.com/SigNoz/signoz) *(+28 more swappable options below)*
-- **🏗️ Terraform, Proxmox, IaC & Server Provisioning (54 options):** [`MichaelCade/90DaysOfDevOps`](https://github.com/MichaelCade/90DaysOfDevOps), [`bregman-arie/devops-exercises`](https://github.com/bregman-arie/devops-exercises), [`marco-lancini/offensive-infrastructure`](https://github.com/marco-lancini/offensive-infrastructure), [`semaphoreui/semaphore`](https://github.com/semaphoreui/semaphore), [`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox) *(+49 more swappable options below)*
+- **🏗️ Terraform, Proxmox, IaC & Server Provisioning (55 options):** [`MichaelCade/90DaysOfDevOps`](https://github.com/MichaelCade/90DaysOfDevOps), [`bregman-arie/devops-exercises`](https://github.com/bregman-arie/devops-exercises), [`marco-lancini/offensive-infrastructure`](https://github.com/marco-lancini/offensive-infrastructure), [`semaphoreui/semaphore`](https://github.com/semaphoreui/semaphore), [`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox) *(+50 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 108 Swappable Repositories for 🐘 PostgreSQL Extensions, Distributed SQL & Migrations</b></summary>
@@ -1721,7 +1722,7 @@
 | **[taubyte/tau](https://github.com/taubyte/tau)** | `Go` | Fullstack Workspace for Humans & Machines |
 | **[AstroBee-AI/kardinal](https://github.com/AstroBee-AI/kardinal)** | `Go` | Kardinal is the lightest-weight way to spin up dev and test environments in Kubernetes. Deploy the absolute minimum resources necessary and implement dev, test, and QA all in one cluster. |
 | **[atlassian/escalator](https://github.com/atlassian/escalator)** | `Go` | Escalator is a batch or job optimized horizontal autoscaler for Kubernetes |
-| **[cipi-sh/cipi](https://github.com/cipi-sh/cipi)** | `Shell` | Ship Laravel. Own the server. Cipi is the self-hosted PHP deploy platform. |
+| **[cipi-sh/cipi](https://github.com/cipi-sh/cipi)** | `Shell` | Laravel & PHP? Consider it deployed. |
 | **[derailed/k9s](https://github.com/derailed/k9s)** | `Go` | 🐶 Kubernetes CLI To Manage Your Clusters In Style! |
 | **[devtron-labs/devtron](https://github.com/devtron-labs/devtron)** | `Go` | The only Kubernetes dashboard you need |
 | **[digitalocean/digitalocean-cloud-controller-manager](https://github.com/digitalocean/digitalocean-cloud-controller-manager)** | `Go` | Kubernetes cloud-controller-manager for DigitalOcean (beta) |
@@ -1822,12 +1823,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🏗️ Terraform, Proxmox, IaC & Server Provisioning (54 options):** [`MichaelCade/90DaysOfDevOps`](https://github.com/MichaelCade/90DaysOfDevOps), [`bregman-arie/devops-exercises`](https://github.com/bregman-arie/devops-exercises), [`marco-lancini/offensive-infrastructure`](https://github.com/marco-lancini/offensive-infrastructure), [`semaphoreui/semaphore`](https://github.com/semaphoreui/semaphore), [`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox) *(+49 more swappable options below)*
+- **🏗️ Terraform, Proxmox, IaC & Server Provisioning (55 options):** [`MichaelCade/90DaysOfDevOps`](https://github.com/MichaelCade/90DaysOfDevOps), [`bregman-arie/devops-exercises`](https://github.com/bregman-arie/devops-exercises), [`marco-lancini/offensive-infrastructure`](https://github.com/marco-lancini/offensive-infrastructure), [`semaphoreui/semaphore`](https://github.com/semaphoreui/semaphore), [`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox) *(+50 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (65 options):** [`nanovms/nanos`](https://github.com/nanovms/nanos), [`drogus/jawsm`](https://github.com/drogus/jawsm), [`dylibso/chicory`](https://github.com/dylibso/chicory), [`gvisor/gvisor`](https://github.com/gvisor/gvisor), [`jameslittle230/stork`](https://github.com/jameslittle230/stork) *(+60 more swappable options below)*
 - **🏠 Turn-Key Self-Hosted Apps, Media & Productivity (23 options):** [`grocy/grocy`](https://github.com/grocy/grocy), [`PrestaShop/PrestaShop`](https://github.com/PrestaShop/PrestaShop), [`startupengine/startupengine`](https://github.com/startupengine/startupengine), [`microfeed/microfeed`](https://github.com/microfeed/microfeed), [`silverwind/droppy`](https://github.com/silverwind/droppy) *(+18 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 54 Swappable Repositories for 🏗️ Terraform, Proxmox, IaC & Server Provisioning</b></summary>
+<summary><b>📦 View all 55 Swappable Repositories for 🏗️ Terraform, Proxmox, IaC & Server Provisioning</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -1858,6 +1859,7 @@
 | **[elceef/dnstwist](https://github.com/elceef/dnstwist)** | `Python` | Domain name permutation engine for detecting homograph phishing attacks, typo squatting, and brand impersonation |
 | **[fhemberger/nomad-demo](https://github.com/fhemberger/nomad-demo)** | `HCL` | Vagrant based demo setup for running Hashicorp Nomad |
 | **[gaia-app/gaia](https://github.com/gaia-app/gaia)** | `Java` | Gaia is a Terraform 🌍 UI for your modules, and self-service infrastructure 👨‍💻 |
+| **[hieunc229/mailflare](https://github.com/hieunc229/mailflare)** | `TypeScript` | Email for professionals and teams |
 | **[honojs/hono](https://github.com/honojs/hono)** | `TypeScript` | Web framework built on Web Standards |
 | **[krtab/agnos](https://github.com/krtab/agnos)** | `Rust` | Obtain (wildcard) certificates from let's encrypt using dns-01 without the need for API access to your DNS provider. |
 | **[Legit-Labs/legitify](https://github.com/Legit-Labs/legitify)** | `Go` | Detect and remediate misconfigurations and security risks across all your GitHub and GitLab assets |
@@ -2135,7 +2137,7 @@
 | **[microsoft/inshellisense](https://github.com/microsoft/inshellisense)** | `TypeScript` | IDE style command line auto complete |
 | **[ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh)** | `Shell` | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and mor |
 | **[sxyazi/yazi](https://github.com/sxyazi/yazi)** | `Rust` | 💥 Blazing fast terminal file manager written in Rust, based on async I/O. |
-| **[atuinsh/atuin](https://github.com/atuinsh/atuin)** | `Rust` | ✨ Making your shell magical |
+| **[atuinsh/atuin](https://github.com/atuinsh/atuin)** | `Rust` | ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines |
 | **[chubin/cheat.sh](https://github.com/chubin/cheat.sh)** | `Python` | the only cheat sheet you need |
 | **[direnv/direnv](https://github.com/direnv/direnv)** | `Go` | unclutter your .profile |
 | **[dlvhdr/gh-dash](https://github.com/dlvhdr/gh-dash)** | `Go` | A rich terminal UI for GitHub that doesn't break your flow. |
@@ -2184,7 +2186,7 @@
 | **[TimeToogo/tunshell](https://github.com/TimeToogo/tunshell)** | `Rust` | Remote shell into ephemeral environments 🐚 🦀 |
 | **[TomWright/dasel](https://github.com/TomWright/dasel)** | `Go` | Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV. |
 | **[vitonsky/arrival-time](https://github.com/vitonsky/arrival-time)** | `TypeScript` | Simple and powerful progress time estimation (ETA) for JavaScript |
-| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Rust` | CLI to execute commands and log results to healthchecks.io |
+| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Others` | CLI to execute commands and log results to healthchecks.io |
 | **[charmbracelet/freeze](https://github.com/charmbracelet/freeze)** | `Go` | Generate images of code and terminal output 📸 |
 | **[ChrisBuilds/terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects)** | `Python` | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. |
 | **[crunchprank/dig-dug](https://github.com/crunchprank/dig-dug)** | `Shell` | Mass / Batch domain dig to .CSV bash script |
@@ -2344,7 +2346,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🏠 Turn-Key Self-Hosted Apps, Media & Productivity (23 options):** [`grocy/grocy`](https://github.com/grocy/grocy), [`PrestaShop/PrestaShop`](https://github.com/PrestaShop/PrestaShop), [`startupengine/startupengine`](https://github.com/startupengine/startupengine), [`microfeed/microfeed`](https://github.com/microfeed/microfeed), [`silverwind/droppy`](https://github.com/silverwind/droppy) *(+18 more swappable options below)*
-- **🏗️ Terraform, Proxmox, IaC & Server Provisioning (54 options):** [`MichaelCade/90DaysOfDevOps`](https://github.com/MichaelCade/90DaysOfDevOps), [`bregman-arie/devops-exercises`](https://github.com/bregman-arie/devops-exercises), [`marco-lancini/offensive-infrastructure`](https://github.com/marco-lancini/offensive-infrastructure), [`semaphoreui/semaphore`](https://github.com/semaphoreui/semaphore), [`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox) *(+49 more swappable options below)*
+- **🏗️ Terraform, Proxmox, IaC & Server Provisioning (55 options):** [`MichaelCade/90DaysOfDevOps`](https://github.com/MichaelCade/90DaysOfDevOps), [`bregman-arie/devops-exercises`](https://github.com/bregman-arie/devops-exercises), [`marco-lancini/offensive-infrastructure`](https://github.com/marco-lancini/offensive-infrastructure), [`semaphoreui/semaphore`](https://github.com/semaphoreui/semaphore), [`bpg/terraform-provider-proxmox`](https://github.com/bpg/terraform-provider-proxmox) *(+50 more swappable options below)*
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (13 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`earthstar-project/earthstar`](https://github.com/earthstar-project/earthstar), [`fireproof-storage/fireproof`](https://github.com/fireproof-storage/fireproof), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`deepseek-ai/smallpond`](https://github.com/deepseek-ai/smallpond) *(+8 more swappable options below)*
 
 <details>
