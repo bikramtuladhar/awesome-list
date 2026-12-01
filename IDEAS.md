@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,747 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,748 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -28,13 +28,13 @@
 | 15 | **[Usage-Based AI Token Metering, Billing & Feature Flag Engine](#idea-15)** | `FinTech & Monetization` | 💳 Usage Metering, Subscriptions & Billing | **6 repos** |
 | 16 | **[Generative UI Component Studio & Tailwind Theme Builder](#idea-16)** | `Frontend & Design Systems` | 🎨 Tailwind CSS, Component Kits & Design Systems | **41 repos** |
 | 17 | **[Edge-Rendered Next.js E-Commerce & Content Engine](#idea-17)** | `Modern Web & Jamstack` | ⚛️ React, Next.js & Modern Frontend Stacks | **62 repos** |
-| 18 | **[Reactive Real-Time Collaborative Whiteboards & Micro-Apps](#idea-18)** | `Reactive Frontend` | ✨ Vue, Svelte & Reactive UI Frameworks | **40 repos** |
+| 18 | **[Reactive Real-Time Collaborative Whiteboards & Micro-Apps](#idea-18)** | `Reactive Frontend` | ✨ Vue, Svelte & Reactive UI Frameworks | **39 repos** |
 | 19 | **[Visual Node-Graph Workflow Builder & 3D Data Explorer](#idea-19)** | `Visual Programming & 3D` | 📊 Interactive Canvas, 3D WebGL & Data Visualization | **16 repos** |
-| 20 | **[Cross-Platform Offline-First Field Service Mobile Suite](#idea-20)** | `Mobile & Desktop Apps` | 📱 Mobile, iOS, Android & Cross-Platform Apps | **37 repos** |
+| 20 | **[Cross-Platform Offline-First Field Service Mobile Suite](#idea-20)** | `Mobile & Desktop Apps` | 📱 Mobile, iOS, Android & Cross-Platform Apps | **38 repos** |
 | 21 | **[Distributed Graph + Columnar Cloud Database Platform](#idea-21)** | `Database Infrastructure` | 🐘 PostgreSQL Extensions, Distributed SQL & Migrations | **108 repos** |
 | 22 | **[Zero-Config Browser-to-Edge SQLite Analytics Workbench](#idea-22)** | `Local-First Data & Edge` | 🗄️ SQLite Engines, Embedded DBs & Local Storage | **13 repos** |
 | 23 | **[Sub-Millisecond Reactive Cache & Live Query Subscription Engine](#idea-23)** | `High-Speed Caching` | 🚀 In-Memory Cache, Redis/Valkey & KV Engines | **7 repos** |
-| 24 | **[High-Throughput gRPC / REST API Gateway & SSE Push Hub](#idea-24)** | `APIs & Realtime Messaging` | 📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways | **63 repos** |
+| 24 | **[High-Throughput gRPC / REST API Gateway & SSE Push Hub](#idea-24)** | `APIs & Realtime Messaging` | 📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways | **64 repos** |
 | 25 | **[Fault-Tolerant Distributed Job Queue & Webhook Orchestrator](#idea-25)** | `Workflow Automation` | 🔄 Workflow Orchestration, Job Queues & Pipelines | **30 repos** |
 | 26 | **[Autonomous Kubernetes AIOps Copilot & GitOps Controller](#idea-26)** | `Cloud Native & Kubernetes` | ☸️ Kubernetes, GitOps, Service Mesh & Cloud Native | **129 repos** |
 | 27 | **[Turn-Key Proxmox & Multi-Cloud Terraform PaaS](#idea-27)** | `Infrastructure as Code` | 🏗️ Terraform, Proxmox, IaC & Server Provisioning | **55 repos** |
@@ -125,7 +125,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🧠 Local & Edge LLM Inference Engine (18 options):** [`mozilla-ai/llamafile`](https://github.com/mozilla-ai/llamafile), [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp), [`tetherto/qvac`](https://github.com/tetherto/qvac), [`ggml-org/whisper.cpp`](https://github.com/ggml-org/whisper.cpp), [`entropy-research/Devon`](https://github.com/entropy-research/Devon) *(+13 more swappable options below)*
-- **📱 Mobile, iOS, Android & Cross-Platform Apps (37 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`berty/berty`](https://github.com/berty/berty), [`laurent22/joplin`](https://github.com/laurent22/joplin) *(+32 more swappable options below)*
+- **📱 Mobile, iOS, Android & Cross-Platform Apps (38 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`openreplay/openreplay`](https://github.com/openreplay/openreplay), [`berty/berty`](https://github.com/berty/berty) *(+33 more swappable options below)*
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (13 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`earthstar-project/earthstar`](https://github.com/earthstar-project/earthstar), [`fireproof-storage/fireproof`](https://github.com/fireproof-storage/fireproof), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`deepseek-ai/smallpond`](https://github.com/deepseek-ai/smallpond) *(+8 more swappable options below)*
 
 <details>
@@ -304,7 +304,7 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **💻 AI Coding Copilot, PR Review & Code Gen (21 options):** [`backnotprop/pstack`](https://github.com/backnotprop/pstack), [`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail), [`microsoft/TokenEconomizer`](https://github.com/microsoft/TokenEconomizer), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`trailhq/Trail-Code`](https://github.com/trailhq/Trail-Code) *(+16 more swappable options below)*
+- **💻 AI Coding Copilot, PR Review & Code Gen (21 options):** [`backnotprop/pstack`](https://github.com/backnotprop/pstack), [`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail), [`garrytan/gstack`](https://github.com/garrytan/gstack), [`microsoft/TokenEconomizer`](https://github.com/microsoft/TokenEconomizer), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook) *(+16 more swappable options below)*
 - **🛠️ Git Workflows, Compilers, Linters & Dev Productivity (43 options):** [`lindell/multi-gitter`](https://github.com/lindell/multi-gitter), [`usebruno/bruno`](https://github.com/usebruno/bruno), [`artzub/GitHubVisualizer`](https://github.com/artzub/GitHubVisualizer), [`dougcalobrisi/nested-github-runners-action`](https://github.com/dougcalobrisi/nested-github-runners-action), [`garden-io/garden`](https://github.com/garden-io/garden) *(+38 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (65 options):** [`nanovms/nanos`](https://github.com/nanovms/nanos), [`drogus/jawsm`](https://github.com/drogus/jawsm), [`dylibso/chicory`](https://github.com/dylibso/chicory), [`gvisor/gvisor`](https://github.com/gvisor/gvisor), [`jameslittle230/stork`](https://github.com/jameslittle230/stork) *(+60 more swappable options below)*
 
@@ -315,6 +315,7 @@
 | :--- | :--- | :--- |
 | **[backnotprop/pstack](https://github.com/backnotprop/pstack)** | `TypeScript` | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering |
 | **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| **[garrytan/gstack](https://github.com/garrytan/gstack)** | `TypeScript` | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents. |
 | **[microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** | `Python` | Experience-Driven Black-Box Cost Control for Coding Agents |
 | **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** | `TypeScript` | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers an |
 | **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** | `TypeScript` | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. |
@@ -331,7 +332,6 @@
 | **[thepersonalaicompany/amurex](https://github.com/thepersonalaicompany/amurex)** | `JavaScript` | World's first AI meeting copilot → The Invisible Companion for Work + Life |
 | **[anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts)** | `Python` | A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API |
 | **[fauxpilot/fauxpilot](https://github.com/fauxpilot/fauxpilot)** | `Python` | FauxPilot - an open-source alternative to GitHub Copilot server |
-| **[garrytan/gstack](https://github.com/garrytan/gstack)** | `TypeScript` | Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA |
 | **[opslane/opslane_old](https://github.com/opslane/opslane_old)** | `TypeScript` | Run multiple Claude Code sessions in parallel |
 | **[unlearndev/skills](https://github.com/unlearndev/skills)** | `Others` | A collection of Claude Code skills for product development workflows by unlearn.dev |
 
@@ -575,7 +575,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🕷️ Web Scraper, Headless Browser & Crawler (7 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`lightpanda-io/browser`](https://github.com/lightpanda-io/browser) *(+2 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **🎨 Tailwind CSS, Component Kits & Design Systems (41 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`konstaui/konsta`](https://github.com/konstaui/konsta), [`YusufCeng1z/ding`](https://github.com/YusufCeng1z/ding), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+36 more swappable options below)*
 
 <details>
@@ -659,7 +659,7 @@
 
 - **📄 PDF, Document Processing & Knowledge Graphs (43 options):** [`iamgio/quarkdown`](https://github.com/iamgio/quarkdown), [`opendatalab/MinerU`](https://github.com/opendatalab/MinerU), [`logseq/logseq`](https://github.com/logseq/logseq), [`Unstructured-IO/unstructured`](https://github.com/Unstructured-IO/unstructured), [`AppFlowy-IO/AppFlowy`](https://github.com/AppFlowy-IO/AppFlowy) *(+38 more swappable options below)*
 - **🔐 Authentication, Passkeys, OIDC & Multi-Tenancy (14 options):** [`teamhanko/hanko`](https://github.com/teamhanko/hanko), [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core), [`authelia/authelia`](https://github.com/authelia/authelia), [`build-trust/ockam`](https://github.com/build-trust/ockam), [`DefGuard/defguard`](https://github.com/DefGuard/defguard) *(+9 more swappable options below)*
-- **✨ Vue, Svelte & Reactive UI Frameworks (40 options):** [`BuilderIO/mitosis`](https://github.com/BuilderIO/mitosis), [`beholdr/maska`](https://github.com/beholdr/maska), [`f5/unovis`](https://github.com/f5/unovis), [`Hanziness/FocusTide`](https://github.com/Hanziness/FocusTide), [`Hoogkamer/vue-org-chart`](https://github.com/Hoogkamer/vue-org-chart) *(+35 more swappable options below)*
+- **✨ Vue, Svelte & Reactive UI Frameworks (39 options):** [`BuilderIO/mitosis`](https://github.com/BuilderIO/mitosis), [`beholdr/maska`](https://github.com/beholdr/maska), [`f5/unovis`](https://github.com/f5/unovis), [`Hanziness/FocusTide`](https://github.com/Hanziness/FocusTide), [`Hoogkamer/vue-org-chart`](https://github.com/Hoogkamer/vue-org-chart) *(+34 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 43 Swappable Repositories for 📄 PDF, Document Processing & Knowledge Graphs</b></summary>
@@ -912,7 +912,6 @@
 | **[nahid/talk](https://github.com/nahid/talk)** | `PHP` | Talk is a real-time users messaging and chatting system for Laravel. |
 | **[nikaia/translation-sheet](https://github.com/nikaia/translation-sheet)** | `PHP` | Translating Laravel languages files using a Google Spreadsheet. |
 | **[nunomaduro/laravel-starter-kit](https://github.com/nunomaduro/laravel-starter-kit)** | `Blade` | Laravel Starter Kit is an ultra-strict, type-safe Laravel skeleton engineered for developers who refuse to compromise on code quality. |
-| **[outl1ne/nova-menu-builder](https://github.com/outl1ne/nova-menu-builder)** | `PHP` | This Laravel Nova package allows you to create and manage menus and menu items. |
 | **[outl1ne/nova-multiselect-field](https://github.com/outl1ne/nova-multiselect-field)** | `PHP` | A Laravel Nova package that adds a multiselect to Nova's arsenal of fields. |
 | **[outl1ne/nova-page-manager](https://github.com/outl1ne/nova-page-manager)** | `PHP` | Static page and region manager for Laravel Nova - designed for headless CMS's. |
 | **[outl1ne/nova-settings](https://github.com/outl1ne/nova-settings)** | `PHP` | A Laravel Nova tool for editing custom settings using native Nova fields. |
@@ -926,6 +925,7 @@
 | **[Sti3bas/laravel-scout-array-driver](https://github.com/Sti3bas/laravel-scout-array-driver)** | `PHP` | Array driver for Laravel Scout |
 | **[timegridio/timegrid](https://github.com/timegridio/timegrid)** | `PHP` | Free, open-source, online appointments platform based on Laravel PHP Framework. |
 | **[VentureCraft/revisionable](https://github.com/VentureCraft/revisionable)** | `PHP` | Easily create a revision history for any laravel model |
+| **[Versioon/nova-menu-builder](https://github.com/Versioon/nova-menu-builder)** | `PHP` | This Laravel Nova package allows you to create and manage menus and menu items. |
 | **[whitecube/nova-flexible-content](https://github.com/whitecube/nova-flexible-content)** | `PHP` | Flexible Content & Repeater Fields for Laravel Nova |
 | **[whitecube/nova-page](https://github.com/whitecube/nova-page)** | `PHP` | Static pages content management for Laravel Nova |
 | **[Xethron/migrations-generator](https://github.com/Xethron/migrations-generator)** | `PHP` | Laravel Migrations Generator: Automatically generate your migrations from an existing database schema. |
@@ -960,11 +960,11 @@
 | **[build-trust/ockam](https://github.com/build-trust/ockam)** | `Rust` | Orchestrate end-to-end encryption, cryptographic identities, mutual authentication, and authorization policies between distributed applications – at massive scale. |
 | **[DefGuard/defguard](https://github.com/DefGuard/defguard)** | `Rust` | Zero-Trust access management with true WireGuard® 2FA/MFA |
 | **[ManuelBerrueta/FlowAnalyzer](https://github.com/ManuelBerrueta/FlowAnalyzer)** | `Jupyter Notebook` | FlowAnalyzer is a tool to help in testing and analyzing OAuth 2.0 Flows, including OpenID Connect (OIDC). |
+| **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** | `Go` | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. |
 | **[cerbos/cerbos](https://github.com/cerbos/cerbos)** | `Go` | Cerbos is an open-core authorization management platform for authorizing every identity and governing every action across applications, gateways, workloads, and AI agents. |
 | **[infrahq/infra](https://github.com/infrahq/infra)** | `Go` | Infra provides authentication and access management to servers and Kubernetes clusters. |
 | **[inspektor-dev/inspektor](https://github.com/inspektor-dev/inspektor)** | `Rust` | Inspektor is a protocol-aware proxy that is used to enforce access policies👮 |
 | **[kadeessh/kadeessh](https://github.com/kadeessh/kadeessh)** | `Go` | Kadeessh (formerly Caddy-SSH) is a general-purpose, extensible, modular, memory-safe SSH server built in Go |
-| **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** | `Go` | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. |
 | **[pocketbase/pocketbase](https://github.com/pocketbase/pocketbase)** | `Go` | Open Source realtime backend in 1 file |
 | **[kamax-matrix/mxisd](https://github.com/kamax-matrix/mxisd)** | `Java` | Federated Matrix Identity Server |
 | **[losfair/blueboat](https://github.com/losfair/blueboat)** | `Rust` | All-in-one, multi-tenant serverless JavaScript runtime. |
@@ -984,7 +984,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **💳 Usage Metering, Subscriptions & Billing (6 options):** [`openmeterio/openmeter`](https://github.com/openmeterio/openmeter), [`getlago/lago`](https://github.com/getlago/lago), [`laravel/cashier-stripe`](https://github.com/laravel/cashier-stripe), [`growthbook/growthbook`](https://github.com/growthbook/growthbook), [`PostHog/posthog`](https://github.com/PostHog/posthog) *(+1 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **🐘 PostgreSQL Extensions, Distributed SQL & Migrations (108 options):** [`prisma/orm`](https://github.com/prisma/orm), [`drizzle-team/drizzle-orm`](https://github.com/drizzle-team/drizzle-orm), [`orioledb/orioledb`](https://github.com/orioledb/orioledb), [`readysettech/readyset`](https://github.com/readysettech/readyset), [`chartdb/chartdb`](https://github.com/chartdb/chartdb) *(+103 more swappable options below)*
 
 <details>
@@ -1015,7 +1015,7 @@
 
 - **🎨 Tailwind CSS, Component Kits & Design Systems (41 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`konstaui/konsta`](https://github.com/konstaui/konsta), [`YusufCeng1z/ding`](https://github.com/YusufCeng1z/ding), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+36 more swappable options below)*
 - **⚛️ React, Next.js & Modern Frontend Stacks (62 options):** [`skeletonlabs/skeleton`](https://github.com/skeletonlabs/skeleton), [`CapSoftware/Cap`](https://github.com/CapSoftware/Cap), [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce) *(+57 more swappable options below)*
-- **💻 AI Coding Copilot, PR Review & Code Gen (21 options):** [`backnotprop/pstack`](https://github.com/backnotprop/pstack), [`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail), [`microsoft/TokenEconomizer`](https://github.com/microsoft/TokenEconomizer), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`trailhq/Trail-Code`](https://github.com/trailhq/Trail-Code) *(+16 more swappable options below)*
+- **💻 AI Coding Copilot, PR Review & Code Gen (21 options):** [`backnotprop/pstack`](https://github.com/backnotprop/pstack), [`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail), [`garrytan/gstack`](https://github.com/garrytan/gstack), [`microsoft/TokenEconomizer`](https://github.com/microsoft/TokenEconomizer), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook) *(+16 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 41 Swappable Repositories for 🎨 Tailwind CSS, Component Kits & Design Systems</b></summary>
@@ -1164,12 +1164,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **✨ Vue, Svelte & Reactive UI Frameworks (40 options):** [`BuilderIO/mitosis`](https://github.com/BuilderIO/mitosis), [`beholdr/maska`](https://github.com/beholdr/maska), [`f5/unovis`](https://github.com/f5/unovis), [`Hanziness/FocusTide`](https://github.com/Hanziness/FocusTide), [`Hoogkamer/vue-org-chart`](https://github.com/Hoogkamer/vue-org-chart) *(+35 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **✨ Vue, Svelte & Reactive UI Frameworks (39 options):** [`BuilderIO/mitosis`](https://github.com/BuilderIO/mitosis), [`beholdr/maska`](https://github.com/beholdr/maska), [`f5/unovis`](https://github.com/f5/unovis), [`Hanziness/FocusTide`](https://github.com/Hanziness/FocusTide), [`Hoogkamer/vue-org-chart`](https://github.com/Hoogkamer/vue-org-chart) *(+34 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **🚀 In-Memory Cache, Redis/Valkey & KV Engines (7 options):** [`dragonflydb/dragonfly`](https://github.com/dragonflydb/dragonfly), [`dicedb/dicedb`](https://github.com/dicedb/dicedb), [`HeyPuter/kv.js`](https://github.com/HeyPuter/kv.js), [`danielealbano/cachegrand`](https://github.com/danielealbano/cachegrand), [`InterviewReady/system-design-resources`](https://github.com/InterviewReady/system-design-resources) *(+2 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 40 Swappable Repositories for ✨ Vue, Svelte & Reactive UI Frameworks</b></summary>
+<summary><b>📦 View all 39 Swappable Repositories for ✨ Vue, Svelte & Reactive UI Frameworks</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -1178,7 +1178,6 @@
 | **[f5/unovis](https://github.com/f5/unovis)** | `TypeScript` | Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript |
 | **[Hanziness/FocusTide](https://github.com/Hanziness/FocusTide)** | `Vue` | Modern and customizable productivity timer app that runs in your browser. |
 | **[Hoogkamer/vue-org-chart](https://github.com/Hoogkamer/vue-org-chart)** | `Vue` | Manage and publish your interactive organization chart (orgchart), 100% free and no install required: just copy a folder to any location |
-| **[openreplay/openreplay](https://github.com/openreplay/openreplay)** | `TypeScript` | Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product. |
 | **[wailsapp/wails](https://github.com/wailsapp/wails)** | `Go` | Create beautiful applications using Go |
 | **[awes-io/awes-io](https://github.com/awes-io/awes-io)** | `PHP` | Awes.io // boilerplate based on Vue, Nuxt, TailwindCSS plus Laravel as a backend. 🤟 |
 | **[getmeli/meli](https://github.com/getmeli/meli)** | `TypeScript` | Platform for deploying static sites and frontend applications easily. Automatic SSL, deploy previews, reverse proxy, and more. |
@@ -1268,18 +1267,19 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **📱 Mobile, iOS, Android & Cross-Platform Apps (37 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`berty/berty`](https://github.com/berty/berty), [`laurent22/joplin`](https://github.com/laurent22/joplin) *(+32 more swappable options below)*
+- **📱 Mobile, iOS, Android & Cross-Platform Apps (38 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`openreplay/openreplay`](https://github.com/openreplay/openreplay), [`berty/berty`](https://github.com/berty/berty) *(+33 more swappable options below)*
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (13 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`earthstar-project/earthstar`](https://github.com/earthstar-project/earthstar), [`fireproof-storage/fireproof`](https://github.com/fireproof-storage/fireproof), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`deepseek-ai/smallpond`](https://github.com/deepseek-ai/smallpond) *(+8 more swappable options below)*
 - **👁️ Computer Vision, Image & Video AI (29 options):** [`Layout-Parser/layout-parser`](https://github.com/Layout-Parser/layout-parser), [`naptha/tesseract.js`](https://github.com/naptha/tesseract.js), [`protonemedia/laravel-ffmpeg`](https://github.com/protonemedia/laravel-ffmpeg), [`tesseract-ocr/tesseract`](https://github.com/tesseract-ocr/tesseract), [`dailenson/One-DM`](https://github.com/dailenson/One-DM) *(+24 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 37 Swappable Repositories for 📱 Mobile, iOS, Android & Cross-Platform Apps</b></summary>
+<summary><b>📦 View all 38 Swappable Repositories for 📱 Mobile, iOS, Android & Cross-Platform Apps</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
 | **[noqa-ai/noqa](https://github.com/noqa-ai/noqa)** | `Others` | Automated mobile testing tool with device CLI for apps and games - real devices iOS & Android. Supports native (swift, kotlin), react native, flutter, KMP, unity and any mobile apps and games. |
 | **[appwrite/appwrite](https://github.com/appwrite/appwrite)** | `TypeScript` | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more |
 | **[StacDev/stac](https://github.com/StacDev/stac)** | `Dart` | Stac is a Server-Driven UI (SDUI) framework for Flutter, enabling you to create stunning, cross-platform applications dynamically with JSON. Build and update your app's UI in real-time with ease and f |
+| **[openreplay/openreplay](https://github.com/openreplay/openreplay)** | `TypeScript` | Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product. |
 | **[berty/berty](https://github.com/berty/berty)** | `TypeScript` | Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network |
 | **[laurent22/joplin](https://github.com/laurent22/joplin)** | `TypeScript` | Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and iOS. |
 | **[unicodeveloper/awesome-opensource-apps](https://github.com/unicodeveloper/awesome-opensource-apps)** | `Others` | :house::information_source: Curated list of awesome open source crafted web & mobile applications - Learn, Fork, Contribute & Most Importantly Enjoy! |
@@ -1300,7 +1300,7 @@
 | **[MCMrARM/revolution-irc](https://github.com/MCMrARM/revolution-irc)** | `Java` | A modern Android IRC client. #revolutionirc on Libera.chat |
 | **[MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl)** | `Swift` | 🖥 Control your display's brightness & volume on your Mac as if it was a native Apple Display. Use Apple Keyboard keys or custom shortcuts. Shows the native macOS OSDs. |
 | **[recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)** | `Kotlin` | Android app for streaming and downloading media. |
-| **[serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)** | `Others` | 🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps |
+| **[serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps)** | `JavaScript` | 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps |
 | **[siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen)** | `TypeScript` | Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio. |
 | **[termux/termux-packages](https://github.com/termux/termux-packages)** | `Shell` | A package build system for Termux. |
 | **[tuanpham-dev/termux-ubuntu](https://github.com/tuanpham-dev/termux-ubuntu)** | `Shell` | Archived: use Kestrel instead, a no-root Linux desktop app for Android with GPU acceleration: https://github.com/tuanpham-dev/kestrel |
@@ -1499,7 +1499,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🚀 In-Memory Cache, Redis/Valkey & KV Engines (7 options):** [`dragonflydb/dragonfly`](https://github.com/dragonflydb/dragonfly), [`dicedb/dicedb`](https://github.com/dicedb/dicedb), [`HeyPuter/kv.js`](https://github.com/HeyPuter/kv.js), [`danielealbano/cachegrand`](https://github.com/danielealbano/cachegrand), [`InterviewReady/system-design-resources`](https://github.com/InterviewReady/system-design-resources) *(+2 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **🐹 High-Concurrency Go Libraries & Microservice Tools (18 options):** [`adelapazborrero/slack_jack`](https://github.com/adelapazborrero/slack_jack), [`coder/sshcode`](https://github.com/coder/sshcode), [`coder/wush`](https://github.com/coder/wush), [`commitdev/zero`](https://github.com/commitdev/zero), [`danielbh/node-worker-threads-vs-goroutines`](https://github.com/danielbh/node-worker-threads-vs-goroutines) *(+13 more swappable options below)*
 
 <details>
@@ -1529,12 +1529,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **🐹 High-Concurrency Go Libraries & Microservice Tools (18 options):** [`adelapazborrero/slack_jack`](https://github.com/adelapazborrero/slack_jack), [`coder/sshcode`](https://github.com/coder/sshcode), [`coder/wush`](https://github.com/coder/wush), [`commitdev/zero`](https://github.com/commitdev/zero), [`danielbh/node-worker-threads-vs-goroutines`](https://github.com/danielbh/node-worker-threads-vs-goroutines) *(+13 more swappable options below)*
 - **🔐 Authentication, Passkeys, OIDC & Multi-Tenancy (14 options):** [`teamhanko/hanko`](https://github.com/teamhanko/hanko), [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core), [`authelia/authelia`](https://github.com/authelia/authelia), [`build-trust/ockam`](https://github.com/build-trust/ockam), [`DefGuard/defguard`](https://github.com/DefGuard/defguard) *(+9 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 63 Swappable Repositories for 📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways</b></summary>
+<summary><b>📦 View all 64 Swappable Repositories for 📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -1583,6 +1583,7 @@
 | **[Netflix/conductor](https://github.com/Netflix/conductor)** | `Java` | Conductor is a microservices orchestration engine. |
 | **[public-apis/public-apis](https://github.com/public-apis/public-apis)** | `Python` | A collective list of free APIs |
 | **[roadrunner-server/roadrunner](https://github.com/roadrunner-server/roadrunner)** | `Go` | 🤯 High-performance PHP application server, process manager written in Go and powered with plugins |
+| **[sandialabs/wiretap](https://github.com/sandialabs/wiretap)** | `Go` | Wiretap is a transparent, VPN-like proxy server that tunnels traffic via WireGuard and requires no special privileges to run. |
 | **[soketi/soketi](https://github.com/soketi/soketi)** | `TypeScript` | Next-gen, Pusher-compatible, open-source WebSockets server. Simple, fast, and resilient. 📣 |
 | **[stepci/garph](https://github.com/stepci/garph)** | `TypeScript` | Fullstack GraphQL Framework for TypeScript |
 | **[telepresenceio/telepresence](https://github.com/telepresenceio/telepresence)** | `Go` | Local development against a remote Kubernetes or OpenShift cluster |
@@ -1679,7 +1680,7 @@
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
-| **[encoredev/encore](https://github.com/encoredev/encore)** | `Go` | Infrastructure orchestration from local to your cloud |
+| **[encoredev/encore](https://github.com/encoredev/encore)** | `Go` | The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account. |
 | **[nitrictech/nitric](https://github.com/nitrictech/nitric)** | `Go` | Nitric is a multi-language framework for cloud applications with infrastructure from code. |
 | **[clastix/kamaji](https://github.com/clastix/kamaji)** | `Go` | Kamaji is the Hosted Control Plane Manager for Kubernetes. |
 | **[loft-sh/vcluster](https://github.com/loft-sh/vcluster)** | `Go` | vCluster creates tenant clusters: fully isolated environments delivered as managed Kubernetes, or as the foundation for Slurm, Ray, Run:ai and inference clusters. Each gets its own API server, CRDs an |
@@ -2049,7 +2050,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🛡️ Cybersecurity, Pentesting, Bot Defense & Auditing (46 options):** [`SentryPeer/SentryPeer`](https://github.com/SentryPeer/SentryPeer), [`cerberauth/vulnapi`](https://github.com/cerberauth/vulnapi), [`crowdsecurity/crowdsec`](https://github.com/crowdsecurity/crowdsec), [`complexorganizations/wireguard-manager`](https://github.com/complexorganizations/wireguard-manager), [`cybrota/whispr`](https://github.com/cybrota/whispr) *(+41 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **🐘 PostgreSQL Extensions, Distributed SQL & Migrations (108 options):** [`prisma/orm`](https://github.com/prisma/orm), [`drizzle-team/drizzle-orm`](https://github.com/drizzle-team/drizzle-orm), [`orioledb/orioledb`](https://github.com/orioledb/orioledb), [`readysettech/readyset`](https://github.com/readysettech/readyset), [`chartdb/chartdb`](https://github.com/chartdb/chartdb) *(+103 more swappable options below)*
 
 <details>
@@ -2280,7 +2281,7 @@
 
 - **🛠️ Git Workflows, Compilers, Linters & Dev Productivity (43 options):** [`lindell/multi-gitter`](https://github.com/lindell/multi-gitter), [`usebruno/bruno`](https://github.com/usebruno/bruno), [`artzub/GitHubVisualizer`](https://github.com/artzub/GitHubVisualizer), [`dougcalobrisi/nested-github-runners-action`](https://github.com/dougcalobrisi/nested-github-runners-action), [`garden-io/garden`](https://github.com/garden-io/garden) *(+38 more swappable options below)*
 - **⌨️ Modern Terminals, Web Shells & TUI Dashboards (69 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+64 more swappable options below)*
-- **💻 AI Coding Copilot, PR Review & Code Gen (21 options):** [`backnotprop/pstack`](https://github.com/backnotprop/pstack), [`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail), [`microsoft/TokenEconomizer`](https://github.com/microsoft/TokenEconomizer), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`trailhq/Trail-Code`](https://github.com/trailhq/Trail-Code) *(+16 more swappable options below)*
+- **💻 AI Coding Copilot, PR Review & Code Gen (21 options):** [`backnotprop/pstack`](https://github.com/backnotprop/pstack), [`DietrichGebert/ponytail`](https://github.com/DietrichGebert/ponytail), [`garrytan/gstack`](https://github.com/garrytan/gstack), [`microsoft/TokenEconomizer`](https://github.com/microsoft/TokenEconomizer), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook) *(+16 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 43 Swappable Repositories for 🛠️ Git Workflows, Compilers, Linters & Dev Productivity</b></summary>
@@ -2440,7 +2441,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🐹 High-Concurrency Go Libraries & Microservice Tools (18 options):** [`adelapazborrero/slack_jack`](https://github.com/adelapazborrero/slack_jack), [`coder/sshcode`](https://github.com/coder/sshcode), [`coder/wush`](https://github.com/coder/wush), [`commitdev/zero`](https://github.com/commitdev/zero), [`danielbh/node-worker-threads-vs-goroutines`](https://github.com/danielbh/node-worker-threads-vs-goroutines) *(+13 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 - **📈 Observability, eBPF Telemetry, Logs & Analytics (33 options):** [`openobserve/openobserve`](https://github.com/openobserve/openobserve), [`netdata/netdata`](https://github.com/netdata/netdata), [`ClickHouse/ClickStack`](https://github.com/ClickHouse/ClickStack), [`pixie-io/pixie`](https://github.com/pixie-io/pixie), [`SigNoz/signoz`](https://github.com/SigNoz/signoz) *(+28 more swappable options below)*
 
 <details>
@@ -2599,7 +2600,7 @@
 
 - **🟨 TypeScript / Node.js Runtime Utilities & SDKs (67 options):** [`alias-rahil/handwritten.js`](https://github.com/alias-rahil/handwritten.js), [`andreimargeloiu/Hospital-management-nodejs`](https://github.com/andreimargeloiu/Hospital-management-nodejs), [`atlassian/pragmatic-drag-and-drop`](https://github.com/atlassian/pragmatic-drag-and-drop), [`bitjson/qr-code`](https://github.com/bitjson/qr-code), [`brisa-build/brisa`](https://github.com/brisa-build/brisa) *(+62 more swappable options below)*
 - **⚛️ React, Next.js & Modern Frontend Stacks (62 options):** [`skeletonlabs/skeleton`](https://github.com/skeletonlabs/skeleton), [`CapSoftware/Cap`](https://github.com/CapSoftware/Cap), [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce) *(+57 more swappable options below)*
-- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (63 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+58 more swappable options below)*
+- **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (64 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`artilleryio/artillery`](https://github.com/artilleryio/artillery), [`dunglas/mercure`](https://github.com/dunglas/mercure), [`centrifugal/centrifugo`](https://github.com/centrifugal/centrifugo), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma) *(+59 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 67 Swappable Repositories for 🟨 TypeScript / Node.js Runtime Utilities & SDKs</b></summary>

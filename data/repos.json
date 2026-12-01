@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:47:44.256398+00:00",
-  "total_count": 1747,
+  "generated_at": "2026-12-01T16:19:43.985048+00:00",
+  "total_count": 1748,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -925,13 +925,14 @@
       "topics": [
         "android",
         "c",
+        "camera",
         "ffmpeg",
-        "genyteam-system",
         "libav",
         "mirroring",
         "recording",
         "screen",
-        "sdl2"
+        "sdl3",
+        "virtualdisplay"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -1394,7 +1395,6 @@
         "bm25",
         "cpp20",
         "cpp20-modules",
-        "embedding",
         "full-text-search",
         "hnsw",
         "hybrid-search",
@@ -1402,8 +1402,9 @@
         "multi-vector",
         "nearest-neighbor-search",
         "rag",
+        "rust",
+        "rust-lang",
         "search-engine",
-        "tensor-database",
         "vector",
         "vector-database",
         "vector-search",
@@ -2642,6 +2643,31 @@
       ]
     },
     {
+      "id": "sandialabs-wiretap",
+      "name": "wiretap",
+      "full_name": "sandialabs/wiretap",
+      "url": "https://github.com/sandialabs/wiretap",
+      "description": "Wiretap is a transparent, VPN-like proxy server that tunnels traffic via WireGuard and requires no special privileges to run.",
+      "language": "Go",
+      "topics": [
+        "golang",
+        "infosec",
+        "proxy",
+        "scr-2819",
+        "snl-applications",
+        "snl-cyber-sec",
+        "tunnel",
+        "vpn",
+        "wireguard"
+      ],
+      "category_id": "security-privacy",
+      "role": "Security & Protection Layer",
+      "remix_ideas": [
+        "Combine this Security & Protection Layer with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "lerd-env-plugins",
       "name": "plugins",
       "full_name": "lerd-env/plugins",
@@ -3083,9 +3109,13 @@
       "description": "The most user-friendly OpenID Connect Certified\u2122 and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
       "language": "Go",
       "topics": [
+        "authentication",
+        "authorization",
         "idp",
+        "oauth2",
         "oidc",
         "passkeys",
+        "security",
         "self-hosted"
       ],
       "category_id": "ready-to-remix",
@@ -8002,7 +8032,7 @@
       "name": "encore",
       "full_name": "encoredev/encore",
       "url": "https://github.com/encoredev/encore",
-      "description": "Infrastructure orchestration from local to your cloud",
+      "description": "The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.",
       "language": "Go",
       "topics": [
         "aws",
@@ -12493,6 +12523,40 @@
       ]
     },
     {
+      "id": "serhii-londar-open-source-mac-os-apps",
+      "name": "open-source-mac-os-apps",
+      "full_name": "serhii-londar/open-source-mac-os-apps",
+      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
+      "description": "\ud83d\ude80 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "language": "JavaScript",
+      "topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c",
+        "c-plus-plus",
+        "hacktoberfest",
+        "javascript",
+        "mac",
+        "macos",
+        "macos-application",
+        "macosx",
+        "objective-c",
+        "open-source",
+        "opensource",
+        "python",
+        "ruby",
+        "swift"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "twopluszero-next-images",
       "name": "next-images",
       "full_name": "twopluszero/next-images",
@@ -16075,40 +16139,6 @@
       ]
     },
     {
-      "id": "serhii-londar-open-source-mac-os-apps",
-      "name": "open-source-mac-os-apps",
-      "full_name": "serhii-londar/open-source-mac-os-apps",
-      "url": "https://github.com/serhii-londar/open-source-mac-os-apps",
-      "description": "\ud83d\ude80 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps",
-      "language": "Others",
-      "topics": [
-        "applications",
-        "apps",
-        "awesome",
-        "awesome-list",
-        "c",
-        "c-plus-plus",
-        "hacktoberfest",
-        "javascript",
-        "mac",
-        "macos",
-        "macos-application",
-        "macosx",
-        "objective-c",
-        "open-source",
-        "opensource",
-        "python",
-        "ruby",
-        "swift"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "cyber-duck-php-fpm-laravel",
       "name": "php-fpm-laravel",
       "full_name": "Cyber-Duck/php-fpm-laravel",
@@ -17374,10 +17404,10 @@
       ]
     },
     {
-      "id": "outl1ne-nova-menu-builder",
+      "id": "versioon-nova-menu-builder",
       "name": "nova-menu-builder",
-      "full_name": "outl1ne/nova-menu-builder",
-      "url": "https://github.com/outl1ne/nova-menu-builder",
+      "full_name": "Versioon/nova-menu-builder",
+      "url": "https://github.com/Versioon/nova-menu-builder",
       "description": "This Laravel Nova package allows you to create and manage menus and menu items.",
       "language": "PHP",
       "topics": [
@@ -33221,10 +33251,14 @@
       "name": "gstack",
       "full_name": "garrytan/gstack",
       "url": "https://github.com/garrytan/gstack",
-      "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "topics": [
-        "others"
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
       ],
       "category_id": "ai-agents",
       "role": "Autonomous Agent / LLM Runtime",
@@ -39111,21 +39145,22 @@
       "description": "Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product.",
       "language": "TypeScript",
       "topics": [
-        "analytics",
+        "android",
         "angular",
+        "cobrowse",
         "devtools",
-        "feature-flags",
+        "flutter",
         "ios",
-        "javascript",
         "nextjs",
+        "observability",
         "product-analytics",
-        "react",
         "react-native",
+        "reactjs",
         "real-user-monitoring",
         "session-replay",
         "svelte",
-        "typescript",
-        "vue",
+        "vuejs",
+        "web-analytics",
         "web-vitals"
       ],
       "category_id": "ui-generative-ux",
