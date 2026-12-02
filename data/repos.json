@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T16:19:43.985048+00:00",
-  "total_count": 1748,
+  "generated_at": "2026-12-02T21:47:29.995994+00:00",
+  "total_count": 1750,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -10936,6 +10936,25 @@
       "role": "Infrastructure & Execution Sandbox",
       "remix_ideas": [
         "Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "urin-vscode-web-visual-editor",
+      "name": "vscode-web-visual-editor",
+      "full_name": "urin/vscode-web-visual-editor",
+      "url": "https://github.com/urin/vscode-web-visual-editor",
+      "description": "Edit HTML files visually.",
+      "language": "JavaScript",
+      "topics": [
+        "html",
+        "visual-editor",
+        "vscode-extension"
+      ],
+      "category_id": "ui-generative-ux",
+      "role": "UI & Presentation Layer",
+      "remix_ideas": [
+        "Combine this UI & Presentation Layer with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
@@ -32801,6 +32820,59 @@
       ]
     },
     {
+      "id": "cybedefend-cybedefend",
+      "name": "cybedefend",
+      "full_name": "CybeDefend/cybedefend",
+      "url": "https://github.com/CybeDefend/cybedefend",
+      "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "appsec",
+        "aspm",
+        "coding-agents",
+        "devsecops",
+        "mcp",
+        "open-source",
+        "sarif",
+        "sast",
+        "sca",
+        "secrets-detection",
+        "security",
+        "self-hosted",
+        "snyk-alternative"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
+      "id": "cloudmail-hq-cloudmail",
+      "name": "cloudmail",
+      "full_name": "cloudmail-hq/cloudmail",
+      "url": "https://github.com/cloudmail-hq/cloudmail",
+      "description": "Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.",
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "cli",
+        "cloudflare-workers",
+        "email",
+        "email-client",
+        "mcp",
+        "self-hosted"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
       "id": "matheusmongarde-garimpo",
       "name": "garimpo",
       "full_name": "matheusmongarde/garimpo",
@@ -34712,25 +34784,6 @@
       "remix_ideas": [
         "Style custom AI dashboards and widgets",
         "Drop into Next.js/Laravel for rapid polished interfaces"
-      ]
-    },
-    {
-      "id": "urin-vscode-web-visual-editor",
-      "name": "vscode-web-visual-editor",
-      "full_name": "urin/vscode-web-visual-editor",
-      "url": "https://github.com/urin/vscode-web-visual-editor",
-      "description": "Edit HTML files visually.",
-      "language": "TypeScript",
-      "topics": [
-        "html",
-        "visual-editor",
-        "vscode-extension"
-      ],
-      "category_id": "ui-generative-ux",
-      "role": "UI & Presentation Layer",
-      "remix_ideas": [
-        "Combine this UI & Presentation Layer with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {

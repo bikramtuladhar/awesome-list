@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,748 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,750 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,748-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,750-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1748-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1750-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--01-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--02-success.svg?style=flat-square)
 
 ---
 
@@ -100,7 +100,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ## 📑 Table of Contents
 
-- [🤖 AI & Autonomous Agents (247)](#ai-agents)
+- [🤖 AI & Autonomous Agents (249)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (36)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (32)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (160)](#ui-generative-ux)
@@ -113,7 +113,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ---
 
-## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(247)`
+## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(249)`
 
 > *Agent frameworks, LLM orchestrators, local inference runtimes, multi-agent swarms, and AI coding assistants.*
 
@@ -302,6 +302,8 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)** | `Multi-Agent Coordination & Execution` | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift. | *Remix with headless browser for end-to-end task automation* |
 | **[johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)** | `Multi-Agent Coordination & Execution` | `Swift` | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp | *Remix with headless browser for end-to-end task automation* |
 | **[singe/tidcli](https://github.com/singe/tidcli)** | `Autonomous Agent / LLM Runtime` | `Swift` | A simple touchID prompt'er for use in shell scripts. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
+| **[CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agentic ASPM, the open source Snyk alternative. A full security audit in one command | *Remix with headless browser for end-to-end task automation* |
+| **[cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs. | *Remix with headless browser for end-to-end task automation* |
 | **[raroque/boop-agent](https://github.com/raroque/boop-agent)** | `Multi-Agent Coordination & Execution` | `TypeScript` | iMessage personal agent: choose Claude Agent SDK (Claude Code) or Codex app-server runtime (Codex/ChatGPT), with memory, sub-agents, automations, integrations. | *Remix with headless browser for end-to-end task automation* |
 | **[backnotprop/pstack](https://github.com/backnotprop/pstack)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | *Remix with headless browser for end-to-end task automation* |
 | **[wong2/cf-mailroom](https://github.com/wong2/cf-mailroom)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Self-hosted email for humans and AI agents, entirely on Cloudflare | *Remix with headless browser for end-to-end task automation* |
@@ -477,6 +479,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[sailboatui/sailboatui](https://github.com/sailboatui/sailboatui)** | `UI Component Library` | `HTML` | Sailboat UI is a modern UI component library for Tailwind CSS | *Style custom AI dashboards and widgets* |
 | **[gethomepage/homepage](https://github.com/gethomepage/homepage)** | `UI & Presentation Layer` | `JavaScript` | A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[jhuckaby/performa](https://github.com/jhuckaby/performa)** | `UI & Presentation Layer` | `JavaScript` | A multi-server monitoring system with a web based UI. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
+| **[urin/vscode-web-visual-editor](https://github.com/urin/vscode-web-visual-editor)** | `UI & Presentation Layer` | `JavaScript` | Edit HTML files visually. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[dillondesilva/codehelium](https://github.com/dillondesilva/codehelium)** | `UI & Presentation Layer` | `JavaScript` | An editor component that compiles, executes and returns the outputs of any user-written code via Pyodide/Emscripten/Webassembly. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[drawdb-io/drawdb](https://github.com/drawdb-io/drawdb)** | `Interactive Flow & Canvas Editor` | `JavaScript` | Free, simple, and intuitive online database diagram editor and SQL generator. | *Build a visual agent workflow builder* |
 | **[blenderskool/blaze](https://github.com/blenderskool/blaze)** | `UI & Presentation Layer` | `JavaScript` | ⚡ File sharing progressive web app built using WebTorrent and WebSockets | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
@@ -542,7 +545,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[Instawork/hyperview](https://github.com/Instawork/hyperview)** | `UI & Presentation Layer` | `TypeScript` | Server-driven mobile apps with React Native | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[ant-design/x](https://github.com/ant-design/x)** | `UI & Presentation Layer` | `TypeScript` | Craft AI-driven interface effortlessly🤖 | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[brisa-build/brisa](https://github.com/brisa-build/brisa)** | `UI Component Library` | `TypeScript` | The Web Platform Framework. | *Style custom AI dashboards and widgets* |
-| **[urin/vscode-web-visual-editor](https://github.com/urin/vscode-web-visual-editor)** | `UI & Presentation Layer` | `TypeScript` | Edit HTML files visually. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[elie222/inbox-zero](https://github.com/elie222/inbox-zero)** | `UI Component Library` | `TypeScript` | The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. | *Style custom AI dashboards and widgets* |
 | **[haystackeditor/haystack-editor](https://github.com/haystackeditor/haystack-editor)** | `UI & Presentation Layer` | `TypeScript` | Open source tool | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[yournextstore/yournextstore](https://github.com/yournextstore/yournextstore)** | `UI Component Library` | `TypeScript` | AI-Native Open-Source Next.js commerce. Powered by Stripe. Ultra fast with typesafe Commerce SDK. Built for AI development (Claude, Codex,   Cursor). | *Style custom AI dashboards and widgets* |

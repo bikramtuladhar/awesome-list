@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1748,
+  "total_repos_covered": 1750,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -567,7 +567,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 77,
+      "count": 79,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -637,6 +637,14 @@
           "full_name": "arcjet/arcjet-js",
           "url": "https://github.com/arcjet/arcjet-js",
           "description": "Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redaction, bot protection, and rate limiting. Drop it into your JS/TS code.",
+          "language": "TypeScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "cloudmail-hq/cloudmail",
+          "url": "https://github.com/cloudmail-hq/cloudmail",
+          "description": "Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.",
           "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -758,6 +766,14 @@
           "url": "https://github.com/career-ops-hq/career-ops",
           "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat",
           "language": "JavaScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "CybeDefend/cybedefend",
+          "url": "https://github.com/CybeDefend/cybedefend",
+          "description": "Agentic ASPM, the open source Snyk alternative. A full security audit in one command",
+          "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -13717,7 +13733,7 @@
           "full_name": "urin/vscode-web-visual-editor",
           "url": "https://github.com/urin/vscode-web-visual-editor",
           "description": "Edit HTML files visually.",
-          "language": "TypeScript",
+          "language": "JavaScript",
           "role": "UI & Presentation Layer",
           "category_id": "ui-generative-ux"
         },
@@ -14507,13 +14523,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 77,
+      "primary_repo_count": 79,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 77,
+          "total_alternatives": 79,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",

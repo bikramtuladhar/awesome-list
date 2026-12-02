@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,748 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,750 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -14,7 +14,7 @@
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **36 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **18 repos** |
 | 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **13 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **77 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **79 repos** |
 | 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **21 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **29 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **54 repos** |
@@ -203,12 +203,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (77 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`browserbase/stagehand`](https://github.com/browserbase/stagehand), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) *(+72 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (79 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`browserbase/stagehand`](https://github.com/browserbase/stagehand), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) *(+74 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (7 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`lightpanda-io/browser`](https://github.com/lightpanda-io/browser) *(+2 more swappable options below)*
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (30 options):** [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect), [`risingwavelabs/risingwave`](https://github.com/risingwavelabs/risingwave) *(+25 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 77 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 79 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -221,6 +221,7 @@
 | **[TrafficGuard/typedai](https://github.com/TrafficGuard/typedai)** | `TypeScript` | TypeScript AI platform with AI chat, Autonomous agents, Software developer agents, chatbots and more |
 | **[triggerdotdev/trigger.dev](https://github.com/triggerdotdev/trigger.dev)** | `TypeScript` | Trigger.dev – build and deploy durable AI agents and workflows |
 | **[arcjet/arcjet-js](https://github.com/arcjet/arcjet-js)** | `TypeScript` | Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redaction, bot protection, and rate limiting. Drop it into your JS/TS code. |
+| **[cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail)** | `TypeScript` | Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs. |
 | **[darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent)** | `JavaScript` | 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, |
 | **[GaiaNet-AI/gaianet-node](https://github.com/GaiaNet-AI/gaianet-node)** | `Shell` | Install, run and deploy your own decentralized AI agent service |
 | **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** | `Python` | Open-source plugin for designing and reviewing software with agents |
@@ -236,6 +237,7 @@
 | **[YaoApp/yao](https://github.com/YaoApp/yao)** | `Go` | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted. |
 | **[callstackincubator/cali](https://github.com/callstackincubator/cali)** | `TypeScript` | AI agent for building React Native apps |
 | **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** | `JavaScript` | Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an applicat |
+| **[CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)** | `TypeScript` | Agentic ASPM, the open source Snyk alternative. A full security audit in one command |
 | **[datachain-ai/datachain](https://github.com/datachain-ai/datachain)** | `Python` | The Context Layer for unstructured data: typed, versioned datasets over S3, GCS, Azure |
 | **[daytonaio/daytona](https://github.com/daytonaio/daytona)** | `Others` | Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code |
 | **[huginn/huginn](https://github.com/huginn/huginn)** | `Ruby` | Create agents that monitor and act on your behalf.  Your agents are standing by! |
@@ -2660,7 +2662,7 @@
 | **[TahaSh/swapy](https://github.com/TahaSh/swapy)** | `TypeScript` | ✨ A framework-agnostic tool that converts any layout into a drag-to-swap one with just a few lines of code https://swapy.tahazsh.com/ |
 | **[TMAers/hubot-dialogflow](https://github.com/TMAers/hubot-dialogflow)** | `JavaScript` | Add smartness and conversational UX to Hubot with dialogflow.com as back-end |
 | **[trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)** | `JavaScript` | 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings |
-| **[urin/vscode-web-visual-editor](https://github.com/urin/vscode-web-visual-editor)** | `TypeScript` | Edit HTML files visually. |
+| **[urin/vscode-web-visual-editor](https://github.com/urin/vscode-web-visual-editor)** | `JavaScript` | Edit HTML files visually. |
 | **[useplunk/plunk](https://github.com/useplunk/plunk)** | `TypeScript` | The Open-Source Email Platform |
 | **[usertour/usertour](https://github.com/usertour/usertour)** | `TypeScript` | Usertour is an open-source user onboarding platform. It allows you to create in-app product tours, checklists, and surveys in minutes—effortlessly and with full control.The open-source alternative to |
 | **[varse-io/varse](https://github.com/varse-io/varse)** | `TypeScript` | A fast application config manager |
