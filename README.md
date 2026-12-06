@@ -8,7 +8,7 @@
 ![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1751-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--05-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--06-success.svg?style=flat-square)
 
 ---
 
@@ -305,7 +305,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agentic ASPM, the open source Snyk alternative. A full security audit in one command | *Remix with headless browser for end-to-end task automation* |
 | **[cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs. | *Remix with headless browser for end-to-end task automation* |
 | **[raroque/boop-agent](https://github.com/raroque/boop-agent)** | `Multi-Agent Coordination & Execution` | `TypeScript` | iMessage personal agent: choose Claude Agent SDK (Claude Code) or Codex app-server runtime (Codex/ChatGPT), with memory, sub-agents, automations, integrations. | *Remix with headless browser for end-to-end task automation* |
-| **[backnotprop/pstack](https://github.com/backnotprop/pstack)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Use pstack with claude, codex, pi - Skills and principles for rigorous AI-assisted engineering | *Remix with headless browser for end-to-end task automation* |
+| **[backnotprop/pstack](https://github.com/backnotprop/pstack)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering | *Remix with headless browser for end-to-end task automation* |
 | **[wong2/cf-mailroom](https://github.com/wong2/cf-mailroom)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Self-hosted email for humans and AI agents, entirely on Cloudflare | *Remix with headless browser for end-to-end task automation* |
 | **[dream-num/univer](https://github.com/dream-num/univer)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. | *Remix with headless browser for end-to-end task automation* |
 | **[BetterWright/betterwright](https://github.com/BetterWright/betterwright)** | `Multi-Agent Coordination & Execution` | `TypeScript` | A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. | *Remix with headless browser for end-to-end task automation* |
