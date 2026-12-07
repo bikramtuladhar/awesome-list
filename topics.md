@@ -2660,6 +2660,7 @@
 
 ## javascript 
 
+- [getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow) - The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.
 - [darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) - 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval,
 - [chenglou/pretext](https://github.com/chenglou/pretext) - Fast, accurate & comprehensive text measurement & layout
 - [aidenybai/react-scan](https://github.com/aidenybai/react-scan) - Scan and fix React performance issues
@@ -2940,6 +2941,9 @@
 
 ## laravel 
 
+- [getartisanflow/wireflow](https://github.com/getartisanflow/wireflow) - Livewire components for AlpineFlow — build interactive flow diagrams in Laravel with Blade components and server-side state sync.
+- [getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow) - The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.
+- [jakub-lipinski/oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel) - Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.
 - [guanguans/laravel-soar](https://github.com/guanguans/laravel-soar) - SQL optimizer and rewriter for laravel. - laravel 的 SQL 优化器和重写器。
 - [maxkhim/laravel-storage-dedupler](https://github.com/maxkhim/laravel-storage-dedupler) - Laravel package to prevent file duplications
 - [laravel/boost](https://github.com/laravel/boost) - Laravel-focused MCP server for augmenting your AI powered local development experience.
@@ -4446,6 +4450,8 @@
 
 ## php 
 
+- [getartisanflow/wireflow](https://github.com/getartisanflow/wireflow) - Livewire components for AlpineFlow — build interactive flow diagrams in Laravel with Blade components and server-side state sync.
+- [jakub-lipinski/oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel) - Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.
 - [shipfastlabs/pun](https://github.com/shipfastlabs/pun) - The ultrafast unified PHP toolchain
 - [xpf0000/FlyEnv](https://github.com/xpf0000/FlyEnv) - Native local development environment for Windows, macOS & Linux. A modern alternative to XAMPP, MAMP, Laragon and Laravel Herd, with runtimes, databases, web servers, local sites, HTTPS, AI coding too
 - [eXistenZNL/PermCheck](https://github.com/eXistenZNL/PermCheck) - PermCheck is a little tool that checks if the files in a PHP project have the executable bit set properly.
@@ -4556,7 +4562,7 @@
 - [Rudloff/alltube](https://github.com/Rudloff/alltube) - Web GUI for youtube-dl
 - [Xethron/migrations-generator](https://github.com/Xethron/migrations-generator) - Laravel Migrations Generator: Automatically generate your migrations from an existing database schema.
 - [spatie/laravel-view-models](https://github.com/spatie/laravel-view-models) - View models in Laravel
-- [grocy/grocy](https://github.com/grocy/grocy) - ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
+- [grocy/grocy](https://github.com/grocy/grocy) - ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
 - [laravel/laravel](https://github.com/laravel/laravel) - Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things.
 
 ## portfolio 
@@ -5104,6 +5110,7 @@
 
 ## rust 
 
+- [jakub-lipinski/oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel) - Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
 - [rustrak/rustrak](https://github.com/rustrak/rustrak) - Self-hosted, open-source Sentry alternative in Rust. Error tracking, performance, logs and AI agent traces in one small container that works with the Sentry SDKs. SQLite or PostgreSQL.
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
@@ -5357,7 +5364,7 @@
 - [MarceauKa/shaark](https://github.com/MarceauKa/shaark) - Self-hosted platform to keep and share your content: web links, posts, passwords and pictures.
 - [urlhum/UrlHum](https://github.com/urlhum/UrlHum) - The modern, privacy-aware URL Shortener built in PHP.
 - [metrue/fx](https://github.com/metrue/fx) - A Function as a Service tool makes a function as a  container-based service in seconds.
-- [grocy/grocy](https://github.com/grocy/grocy) - ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
+- [grocy/grocy](https://github.com/grocy/grocy) - ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
 
 ## server 
 
@@ -5787,6 +5794,7 @@
 
 ## typescript 
 
+- [getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow) - The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.
 - [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) - Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
 - [YusufCeng1z/ding](https://github.com/YusufCeng1z/ding) - Toasts with real spring physics. One toast that morphs in place. No dependencies. React, Svelte, Vue and plain DOM.
 - [ruvnet/RuView](https://github.com/ruvnet/RuView) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
@@ -6154,6 +6162,8 @@
 
 ## workflow 
 
+- [getartisanflow/wireflow](https://github.com/getartisanflow/wireflow) - Livewire components for AlpineFlow — build interactive flow diagrams in Laravel with Blade components and server-side state sync.
+- [getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow) - The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.
 - [automatisch/automatisch](https://github.com/automatisch/automatisch) - The open source Zapier alternative. Build workflow automation without spending time and money.
 - [kestra-io/kestra](https://github.com/kestra-io/kestra) - Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-version
 - [Netflix/maestro](https://github.com/Netflix/maestro) - Maestro: Netflix’s Workflow Orchestrator

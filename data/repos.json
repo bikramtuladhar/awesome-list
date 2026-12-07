@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T07:57:08.771482+00:00",
-  "total_count": 1751,
+  "generated_at": "2026-12-07T08:43:56.748797+00:00",
+  "total_count": 1754,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -201,7 +201,7 @@
       "name": "grocy",
       "full_name": "grocy/grocy",
       "url": "https://github.com/grocy/grocy",
-      "description": "ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+      "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
       "language": "Blade",
       "topics": [
         "php",
@@ -13221,6 +13221,25 @@
       ]
     },
     {
+      "id": "getartisanflow-wireflow",
+      "name": "wireflow",
+      "full_name": "getartisanflow/wireflow",
+      "url": "https://github.com/getartisanflow/wireflow",
+      "description": "Livewire components for AlpineFlow \u2014 build interactive flow diagrams in Laravel with Blade components and server-side state sync.",
+      "language": "PHP",
+      "topics": [
+        "laravel",
+        "php",
+        "workflow"
+      ],
+      "category_id": "ui-generative-ux",
+      "role": "UI Component Library",
+      "remix_ideas": [
+        "Style custom AI dashboards and widgets",
+        "Drop into Next.js/Laravel for rapid polished interfaces"
+      ]
+    },
+    {
       "id": "joshcirre-instruckt-laravel",
       "name": "instruckt-laravel",
       "full_name": "joshcirre/instruckt-laravel",
@@ -22389,6 +22408,25 @@
       ]
     },
     {
+      "id": "jakub-lipinski-oxidize-for-laravel",
+      "name": "oxidize-for-laravel",
+      "full_name": "jakub-lipinski/oxidize-for-laravel",
+      "url": "https://github.com/jakub-lipinski/oxidize-for-laravel",
+      "description": "Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.",
+      "language": "Rust",
+      "topics": [
+        "laravel",
+        "php",
+        "rust"
+      ],
+      "category_id": "saas-starters",
+      "role": "SaaS Foundation & Boilerplate",
+      "remix_ideas": [
+        "Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "anomalyco-opencode-rune",
       "name": "opencode-rune",
       "full_name": "anomalyco/opencode-rune",
@@ -26469,6 +26507,26 @@
       "remix_ideas": [
         "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "getartisanflow-alpineflow",
+      "name": "alpineflow",
+      "full_name": "getartisanflow/alpineflow",
+      "url": "https://github.com/getartisanflow/alpineflow",
+      "description": "The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.",
+      "language": "TypeScript",
+      "topics": [
+        "javascript",
+        "laravel",
+        "typescript",
+        "workflow"
+      ],
+      "category_id": "ui-generative-ux",
+      "role": "Interactive Flow & Canvas Editor",
+      "remix_ideas": [
+        "Build a visual agent workflow builder",
+        "Remix into visual data pipeline tool"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1751,
+  "total_repos_covered": 1754,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -3127,8 +3127,16 @@
       "id": "slot_laravel_core",
       "name": "Laravel Ecosystem, Starters & Packages",
       "icon": "\ud83e\uddf1",
-      "count": 181,
+      "count": 184,
       "repos": [
+        {
+          "full_name": "getartisanflow/wireflow",
+          "url": "https://github.com/getartisanflow/wireflow",
+          "description": "Livewire components for AlpineFlow \u2014 build interactive flow diagrams in Laravel with Blade components and server-side state sync.",
+          "language": "PHP",
+          "role": "UI Component Library",
+          "category_id": "ui-generative-ux"
+        },
         {
           "full_name": "hasinhayder/hydra",
           "url": "https://github.com/hasinhayder/hydra",
@@ -3490,6 +3498,14 @@
           "category_id": "devtools-terminal"
         },
         {
+          "full_name": "getartisanflow/alpineflow",
+          "url": "https://github.com/getartisanflow/alpineflow",
+          "description": "The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.",
+          "language": "TypeScript",
+          "role": "Interactive Flow & Canvas Editor",
+          "category_id": "ui-generative-ux"
+        },
+        {
           "full_name": "getcandy/candy-api",
           "url": "https://github.com/getcandy/candy-api",
           "description": "GetCandy v1 E-Commerce API",
@@ -3584,6 +3600,14 @@
           "language": "PHP",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "jakub-lipinski/oxidize-for-laravel",
+          "url": "https://github.com/jakub-lipinski/oxidize-for-laravel",
+          "description": "Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.",
+          "language": "Rust",
+          "role": "SaaS Foundation & Boilerplate",
+          "category_id": "saas-starters"
         },
         {
           "full_name": "Jimmy-JS/laravel-report-generator",
@@ -11716,7 +11740,7 @@
         {
           "full_name": "grocy/grocy",
           "url": "https://github.com/grocy/grocy",
-          "description": "ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+          "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
           "language": "Blade",
           "role": "Self-Hosted Business Product",
           "category_id": "ready-to-remix"
@@ -15039,14 +15063,14 @@
           "slot_id": "slot_laravel_core",
           "slot_name": "Laravel Ecosystem, Starters & Packages",
           "slot_icon": "\ud83e\uddf1",
-          "total_alternatives": 181,
+          "total_alternatives": 184,
           "default_repo": {
-            "full_name": "hasinhayder/hydra",
-            "url": "https://github.com/hasinhayder/hydra",
-            "description": "Hydra is a zero-config API boilerplate with Laravel 10x + Laravel Sanctum that comes with an excellent user and role management API out of the box",
+            "full_name": "getartisanflow/wireflow",
+            "url": "https://github.com/getartisanflow/wireflow",
+            "description": "Livewire components for AlpineFlow \u2014 build interactive flow diagrams in Laravel with Blade components and server-side state sync.",
             "language": "PHP",
-            "role": "Fullstack SaaS Boilerplate",
-            "category_id": "saas-starters"
+            "role": "UI Component Library",
+            "category_id": "ui-generative-ux"
           }
         },
         {
@@ -15080,20 +15104,20 @@
       "monetization": "$149 one-time developer boilerplate or agency starter kit.",
       "primary_slot_name": "Laravel Ecosystem, Starters & Packages",
       "primary_slot_icon": "\ud83e\uddf1",
-      "primary_repo_count": 181,
+      "primary_repo_count": 184,
       "slot_details": [
         {
           "slot_id": "slot_laravel_core",
           "slot_name": "Laravel Ecosystem, Starters & Packages",
           "slot_icon": "\ud83e\uddf1",
-          "total_alternatives": 181,
+          "total_alternatives": 184,
           "default_repo": {
-            "full_name": "hasinhayder/hydra",
-            "url": "https://github.com/hasinhayder/hydra",
-            "description": "Hydra is a zero-config API boilerplate with Laravel 10x + Laravel Sanctum that comes with an excellent user and role management API out of the box",
+            "full_name": "getartisanflow/wireflow",
+            "url": "https://github.com/getartisanflow/wireflow",
+            "description": "Livewire components for AlpineFlow \u2014 build interactive flow diagrams in Laravel with Blade components and server-side state sync.",
             "language": "PHP",
-            "role": "Fullstack SaaS Boilerplate",
-            "category_id": "saas-starters"
+            "role": "UI Component Library",
+            "category_id": "ui-generative-ux"
           }
         },
         {
@@ -15972,7 +15996,7 @@
           "default_repo": {
             "full_name": "grocy/grocy",
             "url": "https://github.com/grocy/grocy",
-            "description": "ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+            "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
             "language": "Blade",
             "role": "Self-Hosted Business Product",
             "category_id": "ready-to-remix"
@@ -16371,7 +16395,7 @@
           "default_repo": {
             "full_name": "grocy/grocy",
             "url": "https://github.com/grocy/grocy",
-            "description": "ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
+            "description": "ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home",
             "language": "Blade",
             "role": "Self-Hosted Business Product",
             "category_id": "ready-to-remix"
@@ -16442,14 +16466,14 @@
           "slot_id": "slot_laravel_core",
           "slot_name": "Laravel Ecosystem, Starters & Packages",
           "slot_icon": "\ud83e\uddf1",
-          "total_alternatives": 181,
+          "total_alternatives": 184,
           "default_repo": {
-            "full_name": "hasinhayder/hydra",
-            "url": "https://github.com/hasinhayder/hydra",
-            "description": "Hydra is a zero-config API boilerplate with Laravel 10x + Laravel Sanctum that comes with an excellent user and role management API out of the box",
+            "full_name": "getartisanflow/wireflow",
+            "url": "https://github.com/getartisanflow/wireflow",
+            "description": "Livewire components for AlpineFlow \u2014 build interactive flow diagrams in Laravel with Blade components and server-side state sync.",
             "language": "PHP",
-            "role": "Fullstack SaaS Boilerplate",
-            "category_id": "saas-starters"
+            "role": "UI Component Library",
+            "category_id": "ui-generative-ux"
           }
         },
         {

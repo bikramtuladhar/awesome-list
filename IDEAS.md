@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,751 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,754 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -23,7 +23,7 @@
 | 10 | **[Air-Gapped Enterprise Hybrid RAG & Knowledge Appliance](#idea-10)** | `Enterprise Search & RAG` | 🔍 Vector Database & Hybrid RAG Search | **19 repos** |
 | 11 | **[Encrypted Digital Contract Room & Graph Knowledge Vault](#idea-11)** | `Document Automation & PKM` | 📄 PDF, Document Processing & Knowledge Graphs | **28 repos** |
 | 12 | **[White-Label Vertical ERP, Invoicing & Property Management OS](#idea-12)** | `Vertical B2B SaaS` | 💼 Laravel Business App, Invoicing & CRM | **4 repos** |
-| 13 | **[Rapid Multi-Tenant Laravel SaaS Launchpad](#idea-13)** | `Full-Stack Boilerplates` | 🧱 Laravel Ecosystem, Starters & Packages | **181 repos** |
+| 13 | **[Rapid Multi-Tenant Laravel SaaS Launchpad](#idea-13)** | `Full-Stack Boilerplates` | 🧱 Laravel Ecosystem, Starters & Packages | **184 repos** |
 | 14 | **[Passkey-First Identity Broker & Multi-Tenant SSO Cloud](#idea-14)** | `Identity & Access Management` | 🔐 Authentication, Passkeys, OIDC & Multi-Tenancy | **5 repos** |
 | 15 | **[Usage-Based AI Token Metering, Billing & Feature Flag Engine](#idea-15)** | `FinTech & Monetization` | 💳 Usage Metering, Subscriptions & Billing | **3 repos** |
 | 16 | **[Generative UI Component Studio & Tailwind Theme Builder](#idea-16)** | `Frontend & Design Systems` | 🎨 Tailwind CSS, Component Kits & Design Systems | **39 repos** |
@@ -703,7 +703,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **💼 Laravel Business App, Invoicing & CRM (4 options):** [`aBillander/aBillander`](https://github.com/aBillander/aBillander), [`crater-invoice-inc/crater`](https://github.com/crater-invoice-inc/crater), [`faveosuite/faveo-invoicing-community`](https://github.com/faveosuite/faveo-invoicing-community), [`sudarakas/realproperty`](https://github.com/sudarakas/realproperty)
-- **🧱 Laravel Ecosystem, Starters & Packages (181 options):** [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite), [`snowfire/Beautymail`](https://github.com/snowfire/Beautymail) *(+176 more swappable options below)*
+- **🧱 Laravel Ecosystem, Starters & Packages (184 options):** [`getartisanflow/wireflow`](https://github.com/getartisanflow/wireflow), [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite) *(+179 more swappable options below)*
 - **🎨 Tailwind CSS, Component Kits & Design Systems (39 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+34 more swappable options below)*
 
 <details>
@@ -730,15 +730,16 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🧱 Laravel Ecosystem, Starters & Packages (181 options):** [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite), [`snowfire/Beautymail`](https://github.com/snowfire/Beautymail) *(+176 more swappable options below)*
+- **🧱 Laravel Ecosystem, Starters & Packages (184 options):** [`getartisanflow/wireflow`](https://github.com/getartisanflow/wireflow), [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite) *(+179 more swappable options below)*
 - **🔐 Authentication, Passkeys, OIDC & Multi-Tenancy (5 options):** [`pocket-id/pocket-id`](https://github.com/pocket-id/pocket-id), [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core), [`teamhanko/hanko`](https://github.com/teamhanko/hanko), [`kamax-matrix/mxisd`](https://github.com/kamax-matrix/mxisd), [`losfair/blueboat`](https://github.com/losfair/blueboat)
 - **🐘 PostgreSQL Extensions, Distributed SQL & Migrations (107 options):** [`prisma/orm`](https://github.com/prisma/orm), [`chartdb/chartdb`](https://github.com/chartdb/chartdb), [`directus/directus`](https://github.com/directus/directus), [`achristmascarl/rainfrog`](https://github.com/achristmascarl/rainfrog), [`drizzle-team/drizzle-orm`](https://github.com/drizzle-team/drizzle-orm) *(+102 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 181 Swappable Repositories for 🧱 Laravel Ecosystem, Starters & Packages</b></summary>
+<summary><b>📦 View all 184 Swappable Repositories for 🧱 Laravel Ecosystem, Starters & Packages</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
+| **[getartisanflow/wireflow](https://github.com/getartisanflow/wireflow)** | `PHP` | Livewire components for AlpineFlow — build interactive flow diagrams in Laravel with Blade components and server-side state sync. |
 | **[hasinhayder/hydra](https://github.com/hasinhayder/hydra)** | `PHP` | Hydra is a zero-config API boilerplate with Laravel 10x + Laravel Sanctum that comes with an excellent user and role management API out of the box |
 | **[HDInnovations/UNIT3D](https://github.com/HDInnovations/UNIT3D)** | `PHP` | UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS. |
 | **[laravel/sanctum](https://github.com/laravel/sanctum)** | `PHP` | Laravel Sanctum provides a featherweight authentication system for SPAs and simple APIs. |
@@ -784,6 +785,7 @@
 | **[freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout)** | `PHP` | FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / Help Scout alternative) |
 | **[fruitcake/laravel-debugbar](https://github.com/fruitcake/laravel-debugbar)** | `PHP` | Debugbar for Laravel (Integrates PHP Debug Bar) |
 | **[GaneshKhadka/Employee-management-system-in-laravel](https://github.com/GaneshKhadka/Employee-management-system-in-laravel)** | `HTML` | Employee management system.This is a project based on laravel framework.You can fork it and can download or clone it. |
+| **[getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow)** | `TypeScript` | The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration. |
 | **[getcandy/candy-api](https://github.com/getcandy/candy-api)** | `PHP` | GetCandy v1 E-Commerce API |
 | **[getspooky/yaldash](https://github.com/getspooky/yaldash)** | `PHP` | 👻 It's never been easier to build and customize admin panels. Yah! yaldash is a beautifully designed administration panel for Laravel. |
 | **[gobrightspot/nova-detached-actions](https://github.com/gobrightspot/nova-detached-actions)** | `Vue` | A Laravel Nova tool to allow for placing actions in the Nova toolbar detached from the checkbox selection mechanism. |
@@ -796,6 +798,7 @@
 | **[InfinetyEs/Nova-Filemanager](https://github.com/InfinetyEs/Nova-Filemanager)** | `Vue` | A Filemanager tool for Laravel Nova |
 | **[invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)** | `PHP` | A source-available invoice, quote, project and time-tracking app built with Laravel |
 | **[itsgoingd/clockwork](https://github.com/itsgoingd/clockwork)** | `PHP` | Clockwork - php dev tools in your browser - server-side component |
+| **[jakub-lipinski/oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel)** | `Rust` | Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time. |
 | **[Jimmy-JS/laravel-report-generator](https://github.com/Jimmy-JS/laravel-report-generator)** | `Blade` | Rapidly Generate Simple Pdf, CSV, & Excel Report Package on Laravel |
 | **[jsdecena/laracom](https://github.com/jsdecena/laracom)** | `PHP` | Laravel FREE E-Commerce Software |
 | **[KABBOUCHI/nova-impersonate](https://github.com/KABBOUCHI/nova-impersonate)** | `PHP` | A Laravel Nova field allows you to authenticate as your users. |
@@ -2295,7 +2298,7 @@
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
-| **[grocy/grocy](https://github.com/grocy/grocy)** | `Blade` | ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home |
+| **[grocy/grocy](https://github.com/grocy/grocy)** | `Blade` | ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home |
 | **[microfeed/microfeed](https://github.com/microfeed/microfeed)** | `TypeScript` | an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls. |
 | **[0x2E/fusion](https://github.com/0x2E/fusion)** | `Go` | A lightweight, self-hosted friendly RSS reader |
 | **[BerlinChan/askent](https://github.com/BerlinChan/askent)** | `TypeScript` | A simple interaction and presentation tool, a clone of Sli.do. |
@@ -2334,7 +2337,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🐘 PHP Frameworks, Profilers & Server Runtimes (26 options):** [`AbuseIO/AbuseIO`](https://github.com/AbuseIO/AbuseIO), [`akash-mitra/dployer`](https://github.com/akash-mitra/dployer), [`aman00323/email-checker`](https://github.com/aman00323/email-checker), [`amphp/amp`](https://github.com/amphp/amp), [`aralroca/default-composer`](https://github.com/aralroca/default-composer) *(+21 more swappable options below)*
-- **🧱 Laravel Ecosystem, Starters & Packages (181 options):** [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite), [`snowfire/Beautymail`](https://github.com/snowfire/Beautymail) *(+176 more swappable options below)*
+- **🧱 Laravel Ecosystem, Starters & Packages (184 options):** [`getartisanflow/wireflow`](https://github.com/getartisanflow/wireflow), [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite) *(+179 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (66 options):** [`project-copacetic/copacetic`](https://github.com/project-copacetic/copacetic), [`anchore/grype`](https://github.com/anchore/grype), [`clemcer/LoggiFly`](https://github.com/clemcer/LoggiFly), [`containrrr/watchtower`](https://github.com/containrrr/watchtower), [`Cyber-Duck/php-fpm-laravel`](https://github.com/Cyber-Duck/php-fpm-laravel) *(+61 more swappable options below)*
 
 <details>

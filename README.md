@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,751 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,754 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,751-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,754-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1751-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1754-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--06-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--07-success.svg?style=flat-square)
 
 ---
 
@@ -102,8 +102,8 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 - [🤖 AI & Autonomous Agents (249)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (36)](#rag-data-ingestion)
-- [🚀 SaaS Starters & App Boilerplates (32)](#saas-starters)
-- [🎨 UI Kits, Generative UX & Dashboards (160)](#ui-generative-ux)
+- [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
+- [🎨 UI Kits, Generative UX & Dashboards (162)](#ui-generative-ux)
 - [⚡ APIs, Workflow Automation & Webhooks (79)](#apis-automation)
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
@@ -414,7 +414,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[kyang6/llmparser](https://github.com/kyang6/llmparser)** | `Data Ingestion & Retrieval (RAG)` | `TypeScript` | Classify and extract structured data with LLMs | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
 
 
-## <a id="saas-starters"></a>🚀 SaaS Starters & App Boilerplates `(32)`
+## <a id="saas-starters"></a>🚀 SaaS Starters & App Boilerplates `(33)`
 
 > *Full-stack skeletons, auth/OAuth providers, Stripe/billing templates, and multitenant scaffolding.*
 
@@ -441,6 +441,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja)** | `SaaS Foundation & Boilerplate` | `PHP` | A source-available invoice, quote, project and time-tracking app built with Laravel | *Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI* |
 | **[rinvex/laravel-bookings](https://github.com/rinvex/laravel-bookings)** | `SaaS Foundation & Boilerplate` | `PHP` | ⚠️ [ABANDONED] Rinvex Bookable is a generic resource booking system for Laravel, with the required tools to run your SAAS like services efficiently. It's simple architecture, accompanied by powerful u | *Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI* |
 | **[RunaCapital/awesome-oss-alternatives](https://github.com/RunaCapital/awesome-oss-alternatives)** | `SaaS Foundation & Boilerplate` | `Python` | Awesome list of open-source startup alternatives to well-known SaaS products 🚀 | *Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI* |
+| **[jakub-lipinski/oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel)** | `SaaS Foundation & Boilerplate` | `Rust` | Run a Laravel PHP app and a Laravel for Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time. | *Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI* |
 | **[losfair/blueboat](https://github.com/losfair/blueboat)** | `SaaS Foundation & Boilerplate` | `Rust` | All-in-one, multi-tenant serverless JavaScript runtime. | *Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI* |
 | **[nilskj/editable-website](https://github.com/nilskj/editable-website)** | `Fullstack SaaS Boilerplate` | `Svelte` | A SvelteKit template for building CMS-free editable websites | *Launch a paid micro-SaaS in 48 hours* |
 | **[posquit0/Awesome-CV](https://github.com/posquit0/Awesome-CV)** | `Fullstack SaaS Boilerplate` | `TeX` | :page_facing_up: Awesome CV is LaTeX template for your outstanding job application | *Launch a paid micro-SaaS in 48 hours* |
@@ -454,7 +455,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ivanlori/Vuemmerce](https://github.com/ivanlori/Vuemmerce)** | `Fullstack SaaS Boilerplate` | `Vue` | Responsive ecommerce template built with Vue.js and Nuxt.js | *Launch a paid micro-SaaS in 48 hours* |
 
 
-## <a id="ui-generative-ux"></a>🎨 UI Kits, Generative UX & Dashboards `(160)`
+## <a id="ui-generative-ux"></a>🎨 UI Kits, Generative UX & Dashboards `(162)`
 
 > *Tailwind component kits, generative UI chat widgets, node/canvas editors, and analytics dashboards.*
 
@@ -506,6 +507,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[sergejcodes/flowrift](https://github.com/sergejcodes/flowrift)** | `UI Component Library` | `Others` | Beautifully designed Tailwind CSS UI blocks. | *Style custom AI dashboards and widgets* |
 | **[yudax42/vue-upload-drop-images](https://github.com/yudax42/vue-upload-drop-images)** | `UI & Presentation Layer` | `Others` | 🖼️ Drag-and-drop image upload component for Vue | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[unicodeveloper/awesome-opensource-apps](https://github.com/unicodeveloper/awesome-opensource-apps)** | `UI & Presentation Layer` | `Others` | :house::information_source: Curated list of awesome open source crafted web & mobile applications - Learn, Fork, Contribute & Most Importantly Enjoy! | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
+| **[getartisanflow/wireflow](https://github.com/getartisanflow/wireflow)** | `UI Component Library` | `PHP` | Livewire components for AlpineFlow — build interactive flow diagrams in Laravel with Blade components and server-side state sync. | *Style custom AI dashboards and widgets* |
 | **[solidtime-io/solidtime](https://github.com/solidtime-io/solidtime)** | `UI & Presentation Layer` | `PHP` | Modern open-source time-tracking app | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[johndavedecano/laragym](https://github.com/johndavedecano/laragym)** | `UI Component Library` | `PHP` | A laravel gym management system | *Style custom AI dashboards and widgets* |
 | **[canvasowl/ribbbon](https://github.com/canvasowl/ribbbon)** | `Interactive Flow & Canvas Editor` | `PHP` | A project management system for artisans. | *Build a visual agent workflow builder* |
@@ -537,6 +539,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[knative/docs](https://github.com/knative/docs)** | `UI Component Library` | `Shell` | User documentation for Knative components. | *Style custom AI dashboards and widgets* |
 | **[janikgar/boundary-chart](https://github.com/janikgar/boundary-chart)** | `UI & Presentation Layer` | `Smarty` | Helm chart for Hashicorp Boundary | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[andrew-waters/orchard](https://github.com/andrew-waters/orchard)** | `UI & Presentation Layer` | `Swift` | The native UI for Apple Containers and (o)MLX sandboxes, written in swift as a replacement for docker desktop | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
+| **[getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow)** | `Interactive Flow & Canvas Editor` | `TypeScript` | The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration. | *Build a visual agent workflow builder* |
 | **[YusufCeng1z/ding](https://github.com/YusufCeng1z/ding)** | `UI & Presentation Layer` | `TypeScript` | Toasts with real spring physics. One toast that morphs in place. No dependencies. React, Svelte, Vue and plain DOM. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[playcanvas/supersplat-viewer](https://github.com/playcanvas/supersplat-viewer)** | `Interactive Flow & Canvas Editor` | `TypeScript` | User-friendly, high-performance viewer for 3D Gaussian splats | *Build a visual agent workflow builder* |
 | **[vercel-labs/json-render](https://github.com/vercel-labs/json-render)** | `UI & Presentation Layer` | `TypeScript` | The Generative UI framework | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
@@ -1866,7 +1869,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | :--- | :--- | :--- | :--- | :--- |
 | **[aBillander/aBillander](https://github.com/aBillander/aBillander)** | `Self-Hosted Business Product` | `Blade` | Invoicing and Inventory System for SME's powered by &lt;º)♡&gt;&lt; and Laravel. | *Re-skin and adapt for specialized vertical industries* |
 | **[sudarakas/realproperty](https://github.com/sudarakas/realproperty)** | `Self-Hosted Business Product` | `Blade` | Real Estate Management Platform - Based on Laravel Framework | *Re-skin and adapt for specialized vertical industries* |
-| **[grocy/grocy](https://github.com/grocy/grocy)** | `Self-Hosted Business Product` | `Blade` | ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home | *Re-skin and adapt for specialized vertical industries* |
+| **[grocy/grocy](https://github.com/grocy/grocy)** | `Self-Hosted Business Product` | `Blade` | ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home | *Re-skin and adapt for specialized vertical industries* |
 | **[zotonic/zotonic](https://github.com/zotonic/zotonic)** | `Forkable Product Archetype` | `Erlang` | Zotonic - The Erlang Web Framework & CMS | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[sphireinc/Foundry](https://github.com/sphireinc/Foundry)** | `Forkable Product Archetype` | `Go` | A Markdown-first CMS written in Go with themes, plugins, and an integrated admin UI | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** | `Forkable Product Archetype` | `Go` | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
