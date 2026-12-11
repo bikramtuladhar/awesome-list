@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:40:00.296270+00:00",
-  "total_count": 1754,
+  "generated_at": "2026-12-11T15:31:47.551155+00:00",
+  "total_count": 1755,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -10571,7 +10571,7 @@
         "job-application",
         "job-hunting",
         "job-search",
-        "latex",
+        "job-search-tools",
         "open-source",
         "resume"
       ],
@@ -15099,23 +15099,6 @@
       "remix_ideas": [
         "Remix with headless browser for end-to-end task automation",
         "Combine with SaaS starter for specialized vertical agent"
-      ]
-    },
-    {
-      "id": "bikramtuladhar-task-mon",
-      "name": "task-mon",
-      "full_name": "bikramtuladhar/task-mon",
-      "url": "https://github.com/bikramtuladhar/task-mon",
-      "description": "CLI to execute commands and log results to healthchecks.io",
-      "language": "Others",
-      "topics": [
-        "others"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {
@@ -27763,6 +27746,28 @@
       ]
     },
     {
+      "id": "schniz-fnm",
+      "name": "fnm",
+      "full_name": "Schniz/fnm",
+      "url": "https://github.com/Schniz/fnm",
+      "description": "\ud83d\ude80 Fast and simple Node.js version manager, built in Rust",
+      "language": "Rust",
+      "topics": [
+        "hacktoberfest",
+        "javascript",
+        "nodejs",
+        "nvm",
+        "reasonml",
+        "version"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "jakub-lipinski-oxidize-for-laravel",
       "name": "oxidize-for-laravel",
       "full_name": "jakub-lipinski/oxidize-for-laravel",
@@ -29187,6 +29192,23 @@
         "healthchecksio",
         "heartbeat",
         "monitoring"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "bikramtuladhar-task-mon",
+      "name": "task-mon",
+      "full_name": "bikramtuladhar/task-mon",
+      "url": "https://github.com/bikramtuladhar/task-mon",
+      "description": "CLI to execute commands and log results to healthchecks.io",
+      "language": "Rust",
+      "topics": [
+        "others"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",

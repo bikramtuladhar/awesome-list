@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,754 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,755 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -47,7 +47,7 @@
 | 34 | **[One-Click Self-Hosted Business & Household Cloud Appliance](#idea-34)** | `Self-Hosted Products` | 🏠 Turn-Key Self-Hosted Apps, Media & Productivity | **23 repos** |
 | 35 | **[Zero-Overhead PHP Flamegraph Profiler & High-Speed Runtime](#idea-35)** | `PHP Performance & Tooling` | 🐘 PHP Frameworks, Profilers & Server Runtimes | **23 repos** |
 | 36 | **[Ultra-Low-Latency Go Microservice Chassis & Network Proxy](#idea-36)** | `Go Systems Engineering` | 🐹 High-Concurrency Go Libraries & Microservice Tools | **18 repos** |
-| 37 | **[Blazing-Fast Rust & Zig WebAssembly Compute Engine](#idea-37)** | `Rust, Zig & Systems` | 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks | **30 repos** |
+| 37 | **[Blazing-Fast Rust & Zig WebAssembly Compute Engine](#idea-37)** | `Rust, Zig & Systems` | 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks | **31 repos** |
 | 38 | **[Automated Python Data Engineering & Financial Quant Pipeline](#idea-38)** | `Python & Data Science` | 🐍 Python Data Science, Automation & Scripting Libraries | **39 repos** |
 | 39 | **[Universal TypeScript SDK Generator & Edge Runtime Toolkit](#idea-39)** | `TypeScript & Node.js Ecosystem` | 🟨 TypeScript / Node.js Runtime Utilities & SDKs | **66 repos** |
 | 40 | **[Interactive Engineering Playbook, System Design & Onboarding Portal](#idea-40)** | `Architecture & Developer Education` | 📚 Architecture Playbooks, Engineering Guides & Reference Stacks | **59 repos** |
@@ -1468,7 +1468,7 @@
 
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (13 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`earthstar-project/earthstar`](https://github.com/earthstar-project/earthstar), [`fireproof-storage/fireproof`](https://github.com/fireproof-storage/fireproof), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`deepseek-ai/smallpond`](https://github.com/deepseek-ai/smallpond) *(+8 more swappable options below)*
 - **📊 Interactive Canvas, 3D WebGL & Data Visualization (16 options):** [`BabylonJS/Babylon.js`](https://github.com/BabylonJS/Babylon.js), [`nomic-ai/deepscatter`](https://github.com/nomic-ai/deepscatter), [`ocornut/imgui`](https://github.com/ocornut/imgui), [`playcanvas/supersplat-viewer`](https://github.com/playcanvas/supersplat-viewer), [`chenglou/pretext`](https://github.com/chenglou/pretext) *(+11 more swappable options below)*
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (30 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+25 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (31 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+26 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 13 Swappable Repositories for 🗄️ SQLite Engines, Embedded DBs & Local Storage</b></summary>
@@ -1911,7 +1911,7 @@
 
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (65 options):** [`nanovms/nanos`](https://github.com/nanovms/nanos), [`drogus/jawsm`](https://github.com/drogus/jawsm), [`dylibso/chicory`](https://github.com/dylibso/chicory), [`gvisor/gvisor`](https://github.com/gvisor/gvisor), [`jameslittle230/stork`](https://github.com/jameslittle230/stork) *(+60 more swappable options below)*
 - **🛡️ Cybersecurity, Pentesting, Bot Defense & Auditing (46 options):** [`SentryPeer/SentryPeer`](https://github.com/SentryPeer/SentryPeer), [`cerberauth/vulnapi`](https://github.com/cerberauth/vulnapi), [`crowdsecurity/crowdsec`](https://github.com/crowdsecurity/crowdsec), [`complexorganizations/wireguard-manager`](https://github.com/complexorganizations/wireguard-manager), [`cybrota/whispr`](https://github.com/cybrota/whispr) *(+41 more swappable options below)*
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (30 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+25 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (31 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+26 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 65 Swappable Repositories for 📦 Docker, Unikernels, MicroVMs & Container Runtimes</b></summary>
@@ -2193,7 +2193,7 @@
 | **[TimeToogo/tunshell](https://github.com/TimeToogo/tunshell)** | `Rust` | Remote shell into ephemeral environments 🐚 🦀 |
 | **[TomWright/dasel](https://github.com/TomWright/dasel)** | `Go` | Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV. |
 | **[vitonsky/arrival-time](https://github.com/vitonsky/arrival-time)** | `TypeScript` | Simple and powerful progress time estimation (ETA) for JavaScript |
-| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Others` | CLI to execute commands and log results to healthchecks.io |
+| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Rust` | CLI to execute commands and log results to healthchecks.io |
 | **[charmbracelet/freeze](https://github.com/charmbracelet/freeze)** | `Go` | Generate images of code and terminal output 📸 |
 | **[ChrisBuilds/terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects)** | `Python` | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. |
 | **[crunchprank/dig-dug](https://github.com/crunchprank/dig-dug)** | `Shell` | Mass / Batch domain dig to .CSV bash script |
@@ -2219,7 +2219,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🍎 macOS, Linux Kernel, System Utilities & Hardware (43 options):** [`below/HelloSilicon`](https://github.com/below/HelloSilicon), [`canonical/multipass`](https://github.com/canonical/multipass), [`codesenberg/bombardier`](https://github.com/codesenberg/bombardier), [`GitSquared/edex-ui`](https://github.com/GitSquared/edex-ui), [`GyulyVGC/sniffnet`](https://github.com/GyulyVGC/sniffnet) *(+38 more swappable options below)*
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (30 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+25 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (31 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+26 more swappable options below)*
 - **⌨️ Modern Terminals, Web Shells & TUI Dashboards (69 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+64 more swappable options below)*
 
 <details>
@@ -2488,12 +2488,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (30 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+25 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (31 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+26 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (65 options):** [`nanovms/nanos`](https://github.com/nanovms/nanos), [`drogus/jawsm`](https://github.com/drogus/jawsm), [`dylibso/chicory`](https://github.com/dylibso/chicory), [`gvisor/gvisor`](https://github.com/gvisor/gvisor), [`jameslittle230/stork`](https://github.com/jameslittle230/stork) *(+60 more swappable options below)*
 - **🚀 In-Memory Cache, Redis/Valkey & KV Engines (7 options):** [`dragonflydb/dragonfly`](https://github.com/dragonflydb/dragonfly), [`dicedb/dicedb`](https://github.com/dicedb/dicedb), [`HeyPuter/kv.js`](https://github.com/HeyPuter/kv.js), [`danielealbano/cachegrand`](https://github.com/danielealbano/cachegrand), [`InterviewReady/system-design-resources`](https://github.com/InterviewReady/system-design-resources) *(+2 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 30 Swappable Repositories for 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks</b></summary>
+<summary><b>📦 View all 31 Swappable Repositories for 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -2517,6 +2517,7 @@
 | **[microsoft/openvmm](https://github.com/microsoft/openvmm)** | `Rust` | Home of OpenVMM and OpenHCL |
 | **[moghtech/komodo](https://github.com/moghtech/komodo)** | `Rust` | 🦎 a tool to build and deploy software on many servers 🦎 |
 | **[quickwit-oss/whichlang](https://github.com/quickwit-oss/whichlang)** | `Rust` | A blazingly fast and lightweight language detection library for Rust |
+| **[Schniz/fnm](https://github.com/Schniz/fnm)** | `Rust` | 🚀 Fast and simple Node.js version manager, built in Rust |
 | **[solana-labs/solana](https://github.com/solana-labs/solana)** | `Rust` | Web-Scale Blockchain for fast, secure, scalable, decentralized apps and marketplaces. |
 | **[splitbrain/clipscreen](https://github.com/splitbrain/clipscreen)** | `C` | Mirror a portion of your screen to a virtual monitor for easier screen sharing. |
 | **[storytold/photocraft](https://github.com/storytold/photocraft)** | `Rust` | PhotoCraft: An open-source photo editor written from scratch in pure Rust |

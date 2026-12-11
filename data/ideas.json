@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1754,
+  "total_repos_covered": 1755,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -11453,7 +11453,7 @@
           "full_name": "bikramtuladhar/task-mon",
           "url": "https://github.com/bikramtuladhar/task-mon",
           "description": "CLI to execute commands and log results to healthchecks.io",
-          "language": "Others",
+          "language": "Rust",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -12775,7 +12775,7 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 30,
+      "count": 31,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
@@ -12933,6 +12933,14 @@
           "full_name": "quickwit-oss/whichlang",
           "url": "https://github.com/quickwit-oss/whichlang",
           "description": "A blazingly fast and lightweight language detection library for Rust",
+          "language": "Rust",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "Schniz/fnm",
+          "url": "https://github.com/Schniz/fnm",
+          "description": "\ud83d\ude80 Fast and simple Node.js version manager, built in Rust",
           "language": "Rust",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -15687,7 +15695,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 30,
+          "total_alternatives": 31,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16053,7 +16061,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 30,
+          "total_alternatives": 31,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16283,7 +16291,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 30,
+          "total_alternatives": 31,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16568,13 +16576,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 30,
+      "primary_repo_count": 31,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 30,
+          "total_alternatives": 31,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
