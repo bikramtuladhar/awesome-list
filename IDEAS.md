@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,755 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,756 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -50,7 +50,7 @@
 | 37 | **[Blazing-Fast Rust & Zig WebAssembly Compute Engine](#idea-37)** | `Rust, Zig & Systems` | 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks | **31 repos** |
 | 38 | **[Automated Python Data Engineering & Financial Quant Pipeline](#idea-38)** | `Python & Data Science` | 🐍 Python Data Science, Automation & Scripting Libraries | **39 repos** |
 | 39 | **[Universal TypeScript SDK Generator & Edge Runtime Toolkit](#idea-39)** | `TypeScript & Node.js Ecosystem` | 🟨 TypeScript / Node.js Runtime Utilities & SDKs | **66 repos** |
-| 40 | **[Interactive Engineering Playbook, System Design & Onboarding Portal](#idea-40)** | `Architecture & Developer Education` | 📚 Architecture Playbooks, Engineering Guides & Reference Stacks | **59 repos** |
+| 40 | **[Interactive Engineering Playbook, System Design & Onboarding Portal](#idea-40)** | `Architecture & Developer Education` | 📚 Architecture Playbooks, Engineering Guides & Reference Stacks | **60 repos** |
 
 ---
 
@@ -626,7 +626,7 @@
 | **[milvus-io/milvus](https://github.com/milvus-io/milvus)** | `Go` | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
 | **[SeekStorm/SeekStorm](https://github.com/SeekStorm/SeekStorm)** | `Rust` | SeekStorm: vector & lexical search - in-process library & multi-tenancy server, in Rust. |
 | **[zincsearch/zincsearch](https://github.com/zincsearch/zincsearch)** | `Go` | ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go. |
-| **[SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R)** | `Python` | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. |
+| **[ehl-markets/R2R](https://github.com/ehl-markets/R2R)** | `Python` | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. |
 | **[ssrajadh/sentrysearch](https://github.com/ssrajadh/sentrysearch)** | `Python` | Semantic search over videos using Gemini Embedding 2 or Qwen3-VL. |
 | **[asg017/sqlite-vec](https://github.com/asg017/sqlite-vec)** | `C` | A vector search SQLite extension that runs anywhere! |
 | **[neondatabase/pg_embedding](https://github.com/neondatabase/pg_embedding)** | `C` | Hierarchical Navigable Small World (HNSW) algorithm for vector similarity search in PostgreSQL |
@@ -1426,7 +1426,7 @@
 | **[nocodb/nocodb](https://github.com/nocodb/nocodb)** | `TypeScript` | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
 | **[percona/percona-xtrabackup](https://github.com/percona/percona-xtrabackup)** | `C++` | Open source hot backup tool for InnoDB and XtraDB databases |
 | **[pgstack-io/pgstack](https://github.com/pgstack-io/pgstack)** | `TypeScript` | Temporary Postgres access for AI coding agents |
-| **[pgsty/pigsty](https://github.com/pgsty/pigsty)** | `Shell` | Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 kernel forks and 575 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro! |
+| **[pgsty/pigsty](https://github.com/pgsty/pigsty)** | `Shell` | Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro! |
 | **[supabase/supavisor](https://github.com/supabase/supavisor)** | `Elixir` | A cloud-native, multi-tenant Postgres connection pooler. |
 | **[Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python)** | `Python` | The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days. Follow your own pace. These videos |
 | **[axiomnext/faster-mysql-large-db-restore](https://github.com/axiomnext/faster-mysql-large-db-restore)** | `Others` | Restore large MySql database in one hour (which might take more than 10 hours otherwise) |
@@ -2193,7 +2193,7 @@
 | **[TimeToogo/tunshell](https://github.com/TimeToogo/tunshell)** | `Rust` | Remote shell into ephemeral environments 🐚 🦀 |
 | **[TomWright/dasel](https://github.com/TomWright/dasel)** | `Go` | Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV. |
 | **[vitonsky/arrival-time](https://github.com/vitonsky/arrival-time)** | `TypeScript` | Simple and powerful progress time estimation (ETA) for JavaScript |
-| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Rust` | CLI to execute commands and log results to healthchecks.io |
+| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Others` | CLI to execute commands and log results to healthchecks.io |
 | **[charmbracelet/freeze](https://github.com/charmbracelet/freeze)** | `Go` | Generate images of code and terminal output 📸 |
 | **[ChrisBuilds/terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects)** | `Python` | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. |
 | **[crunchprank/dig-dug](https://github.com/crunchprank/dig-dug)** | `Shell` | Mass / Batch domain dig to .CSV bash script |
@@ -2696,12 +2696,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **📚 Architecture Playbooks, Engineering Guides & Reference Stacks (59 options):** [`64robots/nova-fields`](https://github.com/64robots/nova-fields), [`abeleinin/Metal-Puzzles`](https://github.com/abeleinin/Metal-Puzzles), [`aftertheflood/sparks`](https://github.com/aftertheflood/sparks), [`basecamp/kamal`](https://github.com/basecamp/kamal), [`bearstech/pussh`](https://github.com/bearstech/pussh) *(+54 more swappable options below)*
+- **📚 Architecture Playbooks, Engineering Guides & Reference Stacks (60 options):** [`64robots/nova-fields`](https://github.com/64robots/nova-fields), [`abeleinin/Metal-Puzzles`](https://github.com/abeleinin/Metal-Puzzles), [`aftertheflood/sparks`](https://github.com/aftertheflood/sparks), [`basecamp/kamal`](https://github.com/basecamp/kamal), [`bearstech/pussh`](https://github.com/bearstech/pussh) *(+55 more swappable options below)*
 - **📄 PDF, Document Processing & Knowledge Graphs (43 options):** [`iamgio/quarkdown`](https://github.com/iamgio/quarkdown), [`opendatalab/MinerU`](https://github.com/opendatalab/MinerU), [`logseq/logseq`](https://github.com/logseq/logseq), [`Unstructured-IO/unstructured`](https://github.com/Unstructured-IO/unstructured), [`AppFlowy-IO/AppFlowy`](https://github.com/AppFlowy-IO/AppFlowy) *(+38 more swappable options below)*
 - **⌨️ Modern Terminals, Web Shells & TUI Dashboards (69 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+64 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 59 Swappable Repositories for 📚 Architecture Playbooks, Engineering Guides & Reference Stacks</b></summary>
+<summary><b>📦 View all 60 Swappable Repositories for 📚 Architecture Playbooks, Engineering Guides & Reference Stacks</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -2761,6 +2761,7 @@
 | **[fly-apps/live_beats](https://github.com/fly-apps/live_beats)** | `Elixir` | Open-source building block |
 | **[HomeEnterpriseInc/Home-Setup-Pub](https://github.com/HomeEnterpriseInc/Home-Setup-Pub)** | `Others` | Open-source building block |
 | **[jessequinn/hashicorp_series](https://github.com/jessequinn/hashicorp_series)** | `HCL` | Open-source building block |
+| **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** | `Others` | Open-source building block |
 | **[SimCoderYoutube/WhatsAppClone](https://github.com/SimCoderYoutube/WhatsAppClone)** | `Java` | Open-source building block |
 | **[snowfallorg/snowflakeos-iso](https://github.com/snowfallorg/snowflakeos-iso)** | `Nix` | Open-source building block |
 | **[srosro/deepspring-shellmate](https://github.com/srosro/deepspring-shellmate)** | `Swift` | Open-source building block |

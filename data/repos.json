@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T15:31:47.551155+00:00",
-  "total_count": 1755,
+  "generated_at": "2026-12-12T14:58:47.756508+00:00",
+  "total_count": 1756,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -14674,6 +14674,23 @@
       ]
     },
     {
+      "id": "qwenlm-qwen-svg",
+      "name": "Qwen-SVG",
+      "full_name": "QwenLM/Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": "",
+      "language": "Others",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "googlechrome-modern-web-guidance",
       "name": "modern-web-guidance",
       "full_name": "GoogleChrome/modern-web-guidance",
@@ -15099,6 +15116,23 @@
       "remix_ideas": [
         "Remix with headless browser for end-to-end task automation",
         "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
+      "id": "bikramtuladhar-task-mon",
+      "name": "task-mon",
+      "full_name": "bikramtuladhar/task-mon",
+      "url": "https://github.com/bikramtuladhar/task-mon",
+      "description": "CLI to execute commands and log results to healthchecks.io",
+      "language": "Others",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {
@@ -24813,10 +24847,10 @@
       ]
     },
     {
-      "id": "sciphi-ai-r2r",
+      "id": "ehl-markets-r2r",
       "name": "R2R",
-      "full_name": "SciPhi-AI/R2R",
-      "url": "https://github.com/SciPhi-AI/R2R",
+      "full_name": "ehl-markets/R2R",
+      "url": "https://github.com/ehl-markets/R2R",
       "description": "SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.",
       "language": "Python",
       "topics": [
@@ -29201,23 +29235,6 @@
       ]
     },
     {
-      "id": "bikramtuladhar-task-mon",
-      "name": "task-mon",
-      "full_name": "bikramtuladhar/task-mon",
-      "url": "https://github.com/bikramtuladhar/task-mon",
-      "description": "CLI to execute commands and log results to healthchecks.io",
-      "language": "Rust",
-      "topics": [
-        "others"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "openinterpreter-openinterpreter",
       "name": "openinterpreter",
       "full_name": "openinterpreter/openinterpreter",
@@ -31137,7 +31154,7 @@
       "name": "pigsty",
       "full_name": "pgsty/pigsty",
       "url": "https://github.com/pgsty/pigsty",
-      "description": "Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 kernel forks and 575 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!",
+      "description": "Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!",
       "language": "Shell",
       "topics": [
         "graphics",

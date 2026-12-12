@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,755 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,756 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,755-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,756-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1755-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1756-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--11-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--12-success.svg?style=flat-square)
 
 ---
 
@@ -108,7 +108,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (193)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (713)](#devtools-terminal)
+- [🛠️ Developer Tooling & Terminal Utilities (714)](#devtools-terminal)
 - [💡 Ready-to-Remix Products & Self-Hosted Apps (78)](#ready-to-remix)
 
 ---
@@ -243,7 +243,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[McGill-NLP/webllama](https://github.com/McGill-NLP/webllama)** | `Multi-Agent Coordination & Execution` | `Python` | Llama-3 agents that can browse the web by following instructions and talking to you | *Remix with headless browser for end-to-end task automation* |
 | **[pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat)** | `Multi-Agent Coordination & Execution` | `Python` | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community. | *Remix with headless browser for end-to-end task automation* |
 | **[phospho-app/text-analytics-legacy](https://github.com/phospho-app/text-analytics-legacy)** | `Autonomous Agent / LLM Runtime` | `Python` | Legacy project of an analytics platform for LLM-generated content | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
-| **[SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R)** | `Multi-Agent Coordination & Execution` | `Python` | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. | *Remix with headless browser for end-to-end task automation* |
+| **[ehl-markets/R2R](https://github.com/ehl-markets/R2R)** | `Multi-Agent Coordination & Execution` | `Python` | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. | *Remix with headless browser for end-to-end task automation* |
 | **[llmware-ai/llmware](https://github.com/llmware-ai/llmware)** | `Multi-Agent Coordination & Execution` | `Python` | Unified framework for building enterprise RAG pipelines with small, specialized models | *Remix with headless browser for end-to-end task automation* |
 | **[paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** | `Autonomous Agent / LLM Runtime` | `Python` | A community-supported supercharged document management system: scan, index and archive all your documents | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[ShishirPatil/gorilla](https://github.com/ShishirPatil/gorilla)** | `Autonomous Agent / LLM Runtime` | `Python` | Gorilla: Training and Evaluating LLMs for Function Calls (Tool Calls) | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -1141,7 +1141,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(713)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(714)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1383,6 +1383,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[sa4hnd/YouDash](https://github.com/sa4hnd/YouDash)** | `Developer Productivity & Tooling` | `Objective-C` | YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard. Open-source iOS integration. Formerly YouTube Car. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[opa334/TrollStore](https://github.com/opa334/TrollStore)** | `Developer Productivity & Tooling` | `Objective-C` | Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[darlinghq/darling](https://github.com/darlinghq/darling)** | `Developer Productivity & Tooling` | `Objective-C` | Darwin/macOS emulation layer for Linux | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** | `Developer Productivity & Tooling` | `Others` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)** | `Developer Productivity & Tooling` | `Others` | The Patterns of Scalable, Reliable, and Performant Large-Scale Systems | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)** | `Developer Productivity & Tooling` | `Others` | A list of Free Software network services and web applications which can be hosted on your own servers | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[noqa-ai/noqa](https://github.com/noqa-ai/noqa)** | `Developer Productivity & Tooling` | `Others` | Automated mobile testing tool with device CLI for apps and games - real devices iOS & Android. Supports native (swift, kotlin), react native, flutter, KMP, unity and any mobile apps and games. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1393,6 +1394,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[deepseek-ai/DeepSeek-Coder-V2](https://github.com/deepseek-ai/DeepSeek-Coder-V2)** | `Developer Productivity & Tooling` | `Others` | DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[superkoda/superkoda](https://github.com/superkoda/superkoda)** | `Developer Productivity & Tooling` | `Others` | Business apps you can change by asking. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[octoherd/octoherd](https://github.com/octoherd/octoherd)** | `Developer Productivity & Tooling` | `Others` | Manage multiple repository updates all at once. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Developer Productivity & Tooling` | `Others` | CLI to execute commands and log results to healthchecks.io | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[dtinth/superwhite](https://github.com/dtinth/superwhite)** | `Developer Productivity & Tooling` | `Others` | display a very bright white color on HDR-enabled displays | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line)** | `Developer Productivity & Tooling` | `Others` | Master the command line, in one page | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[coreruleset/google-oauth2-plugin](https://github.com/coreruleset/google-oauth2-plugin)** | `Developer Productivity & Tooling` | `Others` | Plugin to suppress false positives with Google OAuth2 online authorization service callbacks. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1685,7 +1687,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[cloudflare/pingora](https://github.com/cloudflare/pingora)** | `Developer Productivity & Tooling` | `Rust` | A library for building fast, reliable and evolvable network services. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[orf/gping](https://github.com/orf/gping)** | `Developer Productivity & Tooling` | `Rust` | Ping, but with a graph | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[dimo414/task-mon](https://github.com/dimo414/task-mon)** | `Developer Productivity & Tooling` | `Rust` | CLI to execute commands and log results to healthchecks.io | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Developer Productivity & Tooling` | `Rust` | CLI to execute commands and log results to healthchecks.io | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[oxc-project/oxc](https://github.com/oxc-project/oxc)** | `Developer Productivity & Tooling` | `Rust` | ⚓ A collection of high-performance JavaScript tools. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[awslabs/mountpoint-s3](https://github.com/awslabs/mountpoint-s3)** | `Developer Productivity & Tooling` | `Rust` | A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[samwho/spacer](https://github.com/samwho/spacer)** | `Developer Productivity & Tooling` | `Rust` | CLI tool to insert spacers when command output stops | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1927,7 +1928,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[jesse-ai/jesse](https://github.com/jesse-ai/jesse)** | `Forkable Product Archetype` | `Python` | An advanced trading bot written in Python | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[wasmi-labs/wasmi](https://github.com/wasmi-labs/wasmi)** | `Self-Hosted Business Product` | `Rust` | WebAssembly (Wasm) Interpreter - An efficient, lightweight, and deterministic WebAssembly interpreter for embedded systems and plug-in runtimes. | *Re-skin and adapt for specialized vertical industries* |
 | **[vapid/vapid](https://github.com/vapid/vapid)** | `Forkable Product Archetype` | `SCSS` | Vapid is an intentionally simple content management system built on the idea that you can create a custom dashboard without ever leaving the HTML. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
-| **[pgsty/pigsty](https://github.com/pgsty/pigsty)** | `Self-Hosted Business Product` | `Shell` | Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 kernel forks and 575 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro! | *Re-skin and adapt for specialized vertical industries* |
+| **[pgsty/pigsty](https://github.com/pgsty/pigsty)** | `Self-Hosted Business Product` | `Shell` | Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro! | *Re-skin and adapt for specialized vertical industries* |
 | **[tteck/Proxmox](https://github.com/tteck/Proxmox)** | `Forkable Product Archetype` | `Shell` | Proxmox VE Helper-Scripts | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[Makeshift/Marauder](https://github.com/Makeshift/Marauder)** | `Forkable Product Archetype` | `Shell` | A fully dockerized Media downloading solution utilising Google Drive as an unlimited disk backend | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[liketrek/TREK](https://github.com/liketrek/TREK)** | `Forkable Product Archetype` | `TypeScript` | The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routin | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |

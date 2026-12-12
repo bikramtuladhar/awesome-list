@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1755,
+  "total_repos_covered": 1756,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -2778,8 +2778,8 @@
           "category_id": "rag-data-ingestion"
         },
         {
-          "full_name": "SciPhi-AI/R2R",
-          "url": "https://github.com/SciPhi-AI/R2R",
+          "full_name": "ehl-markets/R2R",
+          "url": "https://github.com/ehl-markets/R2R",
           "description": "SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API.",
           "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
@@ -7156,7 +7156,7 @@
         {
           "full_name": "pgsty/pigsty",
           "url": "https://github.com/pgsty/pigsty",
-          "description": "Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 12 kernel forks and 575 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!",
+          "description": "Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!",
           "language": "Shell",
           "role": "Self-Hosted Business Product",
           "category_id": "ready-to-remix"
@@ -11453,7 +11453,7 @@
           "full_name": "bikramtuladhar/task-mon",
           "url": "https://github.com/bikramtuladhar/task-mon",
           "description": "CLI to execute commands and log results to healthchecks.io",
-          "language": "Rust",
+          "language": "Others",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -13887,7 +13887,7 @@
       "id": "slot_curated_playbooks",
       "name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
       "icon": "\ud83d\udcda",
-      "count": 59,
+      "count": 60,
       "repos": [
         {
           "full_name": "64robots/nova-fields",
@@ -14334,6 +14334,14 @@
           "url": "https://github.com/jessequinn/hashicorp_series",
           "description": "",
           "language": "HCL",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "QwenLM/Qwen-SVG",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "description": "",
+          "language": "Others",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -16759,13 +16767,13 @@
       "monetization": "$25/seat/mo engineering onboarding & internal developer portal.",
       "primary_slot_name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
       "primary_slot_icon": "\ud83d\udcda",
-      "primary_repo_count": 59,
+      "primary_repo_count": 60,
       "slot_details": [
         {
           "slot_id": "slot_curated_playbooks",
           "slot_name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
           "slot_icon": "\ud83d\udcda",
-          "total_alternatives": 59,
+          "total_alternatives": 60,
           "default_repo": {
             "full_name": "64robots/nova-fields",
             "url": "https://github.com/64robots/nova-fields",
