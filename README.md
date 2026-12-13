@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,756 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,758 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,756-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,758-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1756-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1758-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--12-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--13-success.svg?style=flat-square)
 
 ---
 
@@ -108,7 +108,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (193)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (714)](#devtools-terminal)
+- [🛠️ Developer Tooling & Terminal Utilities (716)](#devtools-terminal)
 - [💡 Ready-to-Remix Products & Self-Hosted Apps (78)](#ready-to-remix)
 
 ---
@@ -1141,7 +1141,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(714)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(716)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1169,6 +1169,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[shoshanimayan/AR-wall-hanger](https://github.com/shoshanimayan/AR-wall-hanger)** | `Developer Productivity & Tooling` | `C#` | Unity AR app for simulating what different images will look like hanging off walls | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[ReneLergner/WPinternals](https://github.com/ReneLergner/WPinternals)** | `Developer Productivity & Tooling` | `C#` | Tool to unlock the bootloader and enable Root Access on Windows Phones | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[0x90d/videoduplicatefinder](https://github.com/0x90d/videoduplicatefinder)** | `Developer Productivity & Tooling` | `C#` | Video Duplicate Finder - Crossplatform | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[tiann/iDroid](https://github.com/tiann/iDroid)** | `Developer Productivity & Tooling` | `C++` | Open an app. You're in iOS. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[ggerganov/ggwave](https://github.com/ggerganov/ggwave)** | `Developer Productivity & Tooling` | `C++` | Tiny data-over-sound library | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lights0123/hipscript](https://github.com/lights0123/hipscript)** | `Developer Productivity & Tooling` | `C++` | Online compiler for HIP and NVIDIA® CUDA® code to WebGPU | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lupinemachines/lupine](https://github.com/lupinemachines/lupine)** | `Developer Productivity & Tooling` | `C++` | LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached to CPU-only machines. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1383,6 +1384,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[sa4hnd/YouDash](https://github.com/sa4hnd/YouDash)** | `Developer Productivity & Tooling` | `Objective-C` | YouDash brings native YouTube to Apple CarPlay with YouMod ad blocking, responsive layouts, and an on-screen keyboard. Open-source iOS integration. Formerly YouTube Car. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[opa334/TrollStore](https://github.com/opa334/TrollStore)** | `Developer Productivity & Tooling` | `Objective-C` | Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[darlinghq/darling](https://github.com/darlinghq/darling)** | `Developer Productivity & Tooling` | `Objective-C` | Darwin/macOS emulation layer for Linux | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[anomalyco/blood](https://github.com/anomalyco/blood)** | `Developer Productivity & Tooling` | `Others` | A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG)** | `Developer Productivity & Tooling` | `Others` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)** | `Developer Productivity & Tooling` | `Others` | The Patterns of Scalable, Reliable, and Performant Large-Scale Systems | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)** | `Developer Productivity & Tooling` | `Others` | A list of Free Software network services and web applications which can be hosted on your own servers | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1871,7 +1873,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | :--- | :--- | :--- | :--- | :--- |
 | **[aBillander/aBillander](https://github.com/aBillander/aBillander)** | `Self-Hosted Business Product` | `Blade` | Invoicing and Inventory System for SME's powered by &lt;º)♡&gt;&lt; and Laravel. | *Re-skin and adapt for specialized vertical industries* |
 | **[sudarakas/realproperty](https://github.com/sudarakas/realproperty)** | `Self-Hosted Business Product` | `Blade` | Real Estate Management Platform - Based on Laravel Framework | *Re-skin and adapt for specialized vertical industries* |
-| **[grocy/grocy](https://github.com/grocy/grocy)** | `Self-Hosted Business Product` | `Blade` | ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home | *Re-skin and adapt for specialized vertical industries* |
 | **[zotonic/zotonic](https://github.com/zotonic/zotonic)** | `Forkable Product Archetype` | `Erlang` | Zotonic - The Erlang Web Framework & CMS | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[sphireinc/Foundry](https://github.com/sphireinc/Foundry)** | `Forkable Product Archetype` | `Go` | A Markdown-first CMS written in Go with themes, plugins, and an integrated admin UI | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** | `Forkable Product Archetype` | `Go` | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
@@ -1894,6 +1895,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ctf0/Laravel-Media-Manager](https://github.com/ctf0/Laravel-Media-Manager)** | `Forkable Product Archetype` | `JavaScript` | A "Vuejs & Laravel" Media Manager With Tons of Features | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[Rajan/lesspod](https://github.com/Rajan/lesspod)** | `Forkable Product Archetype` | `JavaScript` | Lesspod: Serverless CMS (Website + Blog Engine) | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[muety/http2-serverpush-proxy](https://github.com/muety/http2-serverpush-proxy)** | `Self-Hosted Business Product` | `JavaScript` | A simple standalone reverse proxy that automatically enables server-push for assets related to a HTTP response. | *Re-skin and adapt for specialized vertical industries* |
+| **[grocy/grocy](https://github.com/grocy/grocy)** | `Self-Hosted Business Product` | `JavaScript` | ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home | *Re-skin and adapt for specialized vertical industries* |
 | **[nlmatics/llmsherpa](https://github.com/nlmatics/llmsherpa)** | `Self-Hosted Business Product` | `Jupyter Notebook` | Developer APIs to Accelerate LLM Projects | *Re-skin and adapt for specialized vertical industries* |
 | **[iamgio/quarkdown](https://github.com/iamgio/quarkdown)** | `Self-Hosted Business Product` | `Kotlin` | 🪐 Markdown with superpowers: from ideas to papers, presentations, websites, books, and knowledge bases. | *Re-skin and adapt for specialized vertical industries* |
 | **[recloudstream/cloudstream](https://github.com/recloudstream/cloudstream)** | `Forkable Product Archetype` | `Kotlin` | Android app for streaming and downloading media. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
