@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1758,
+  "total_repos_covered": 1759,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -780,7 +780,7 @@
         {
           "full_name": "NangoHQ/nango",
           "url": "https://github.com/NangoHQ/nango",
-          "description": "Connect your agents to 1,600+ APIs.",
+          "description": "Connect your agents to 1,800+ APIs.",
           "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -12375,7 +12375,7 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 36,
+      "count": 37,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
@@ -12438,6 +12438,14 @@
           "url": "https://github.com/cloudwego/volo",
           "description": "Rust RPC framework with high-performance and strong-extensibility for building micro-services.",
           "language": "Rust",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "CTRLZer0/Mosaic",
+          "url": "https://github.com/CTRLZer0/Mosaic",
+          "description": "Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.",
+          "language": "C++",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -13210,6 +13218,14 @@
           "category_id": "devtools-terminal"
         },
         {
+          "full_name": "coworkinc/mailflare",
+          "url": "https://github.com/coworkinc/mailflare",
+          "description": "Email and Workspace, open-source for Professionals and Teams",
+          "language": "TypeScript",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
           "full_name": "cryptpad/cryptpad",
           "url": "https://github.com/cryptpad/cryptpad",
           "description": "Collaborative office suite, end-to-end encrypted and open-source.",
@@ -13336,14 +13352,6 @@
           "language": "JavaScript",
           "role": "Data Persistence & State Management",
           "category_id": "data-storage-cache"
-        },
-        {
-          "full_name": "hieunc229/mailflare",
-          "url": "https://github.com/hieunc229/mailflare",
-          "description": "Email and Workspace, open-source for Professionals and Teams",
-          "language": "TypeScript",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
         },
         {
           "full_name": "homebridge/homebridge",
@@ -15719,7 +15727,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 36,
+          "total_alternatives": 37,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16085,7 +16093,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 36,
+          "total_alternatives": 37,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16315,7 +16323,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 36,
+          "total_alternatives": 37,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16600,13 +16608,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 36,
+      "primary_repo_count": 37,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 36,
+          "total_alternatives": 37,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",

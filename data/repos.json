@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T13:42:28.184650+00:00",
-  "total_count": 1758,
+  "generated_at": "2026-12-14T14:38:58.563866+00:00",
+  "total_count": 1759,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -867,6 +867,23 @@
       "url": "https://github.com/0x90d/videoduplicatefinder",
       "description": "Video Duplicate Finder - Crossplatform",
       "language": "C#",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "ctrlzer0-mosaic",
+      "name": "Mosaic",
+      "full_name": "CTRLZer0/Mosaic",
+      "url": "https://github.com/CTRLZer0/Mosaic",
+      "description": "Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.",
+      "language": "C++",
       "topics": [
         "others"
       ],
@@ -11379,8 +11396,7 @@
       "topics": [
         "compiler",
         "documentation",
-        "markdown",
-        "static-site-generator"
+        "markdown"
       ],
       "category_id": "ready-to-remix",
       "role": "Self-Hosted Business Product",
@@ -26676,10 +26692,10 @@
       ]
     },
     {
-      "id": "hieunc229-mailflare",
+      "id": "coworkinc-mailflare",
       "name": "mailflare",
-      "full_name": "hieunc229/mailflare",
-      "url": "https://github.com/hieunc229/mailflare",
+      "full_name": "coworkinc/mailflare",
+      "url": "https://github.com/coworkinc/mailflare",
       "description": "Email and Workspace, open-source for Professionals and Teams",
       "language": "TypeScript",
       "topics": [
@@ -27644,8 +27660,7 @@
       "description": "\ud83c\udf1f Build beautiful, accessible, high-performance documentation websites with Astro",
       "language": "TypeScript",
       "topics": [
-        "documentation",
-        "static-site-generator"
+        "documentation"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -28140,7 +28155,6 @@
       "topics": [
         "hacktoberfest",
         "javascript",
-        "static-site-generator",
         "typescript",
         "web-components"
       ],
@@ -28699,8 +28713,7 @@
       "topics": [
         "markdown",
         "nextjs",
-        "react",
-        "static-site-generator"
+        "react"
       ],
       "category_id": "ui-generative-ux",
       "role": "UI & Presentation Layer",
@@ -29032,8 +29045,7 @@
       "language": "TypeScript",
       "topics": [
         "obsidian",
-        "obsidian-md",
-        "static-site-generator"
+        "obsidian-md"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -30651,7 +30663,7 @@
       "description": "Build static sites with interactive islands",
       "language": "TypeScript",
       "topics": [
-        "static-site-generator"
+        "others"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -32364,7 +32376,7 @@
       "name": "nango",
       "full_name": "NangoHQ/nango",
       "url": "https://github.com/NangoHQ/nango",
-      "description": "Connect your agents to 1,600+ APIs.",
+      "description": "Connect your agents to 1,800+ APIs.",
       "language": "TypeScript",
       "topics": [
         "agents",

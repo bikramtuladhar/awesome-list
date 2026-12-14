@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,758 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,759 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,758-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,759-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1758-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1759-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--13-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--14-success.svg?style=flat-square)
 
 ---
 
@@ -108,7 +108,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (193)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (716)](#devtools-terminal)
+- [🛠️ Developer Tooling & Terminal Utilities (717)](#devtools-terminal)
 - [💡 Ready-to-Remix Products & Self-Hosted Apps (78)](#ready-to-remix)
 
 ---
@@ -366,7 +366,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[novuhq/novu](https://github.com/novuhq/novu)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The open-source communication infrastructure for agents and products | *Remix with headless browser for end-to-end task automation* |
 | **[SigNoz/signoz](https://github.com/SigNoz/signoz)** | `Multi-Agent Coordination & Execution` | `TypeScript` | SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log mana | *Remix with headless browser for end-to-end task automation* |
 | **[appwrite/appwrite](https://github.com/appwrite/appwrite)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more | *Remix with headless browser for end-to-end task automation* |
-| **[NangoHQ/nango](https://github.com/NangoHQ/nango)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Connect your agents to 1,600+ APIs. | *Remix with headless browser for end-to-end task automation* |
+| **[NangoHQ/nango](https://github.com/NangoHQ/nango)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Connect your agents to 1,800+ APIs. | *Remix with headless browser for end-to-end task automation* |
 | **[leon-ai/leon](https://github.com/leon-ai/leon)** | `Multi-Agent Coordination & Execution` | `TypeScript` | 🧠 Leon is your open-source personal assistant. | *Remix with headless browser for end-to-end task automation* |
 
 
@@ -1141,7 +1141,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(716)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(717)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1169,6 +1169,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[shoshanimayan/AR-wall-hanger](https://github.com/shoshanimayan/AR-wall-hanger)** | `Developer Productivity & Tooling` | `C#` | Unity AR app for simulating what different images will look like hanging off walls | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[ReneLergner/WPinternals](https://github.com/ReneLergner/WPinternals)** | `Developer Productivity & Tooling` | `C#` | Tool to unlock the bootloader and enable Root Access on Windows Phones | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[0x90d/videoduplicatefinder](https://github.com/0x90d/videoduplicatefinder)** | `Developer Productivity & Tooling` | `C#` | Video Duplicate Finder - Crossplatform | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic)** | `Developer Productivity & Tooling` | `C++` | Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[tiann/iDroid](https://github.com/tiann/iDroid)** | `Developer Productivity & Tooling` | `C++` | Open an app. You're in iOS. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[ggerganov/ggwave](https://github.com/ggerganov/ggwave)** | `Developer Productivity & Tooling` | `C++` | Tiny data-over-sound library | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lights0123/hipscript](https://github.com/lights0123/hipscript)** | `Developer Productivity & Tooling` | `C++` | Online compiler for HIP and NVIDIA® CUDA® code to WebGPU | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1761,7 +1762,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ThasianX/ElegantTimeline-SwiftUI](https://github.com/ThasianX/ElegantTimeline-SwiftUI)** | `Developer Productivity & Tooling` | `Swift` | Elegant demonstration of a multi-faceted timeline view with interactions between the calendar, list, and app theme. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[vanshg/MacAssistant](https://github.com/vanshg/MacAssistant)** | `Developer Productivity & Tooling` | `Swift` | Google Assistant for macOS! | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[govCMS/GovCMS](https://github.com/govCMS/GovCMS)** | `Developer Productivity & Tooling` | `Twig` | Current Drupal release of the main GovCMS distribution, with releases mirrored at https://www.drupal.org/project/govcms | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[hieunc229/mailflare](https://github.com/hieunc229/mailflare)** | `Developer Productivity & Tooling` | `TypeScript` | Email and Workspace, open-source for Professionals and Teams | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[coworkinc/mailflare](https://github.com/coworkinc/mailflare)** | `Developer Productivity & Tooling` | `TypeScript` | Email and Workspace, open-source for Professionals and Teams | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[cloudflare/forge](https://github.com/cloudflare/forge)** | `Developer Productivity & Tooling` | `TypeScript` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[cloudflare/kumo](https://github.com/cloudflare/kumo)** | `Developer Productivity & Tooling` | `TypeScript` | Cloudflare's component library for building modern web applications. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)** | `Developer Productivity & Tooling` | `TypeScript` | The unified toolchain and entry point for web development. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
