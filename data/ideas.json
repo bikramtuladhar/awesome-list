@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1759,
+  "total_repos_covered": 1767,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -247,8 +247,16 @@
       "id": "slot_mcp_protocol",
       "name": "Model Context Protocol (MCP) & Agent Skills",
       "icon": "\ud83d\udd0c",
-      "count": 11,
+      "count": 14,
       "repos": [
+        {
+          "full_name": "doorlessai/explainer-video",
+          "url": "https://github.com/doorlessai/explainer-video",
+          "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, An",
+          "language": "HTML",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
         {
           "full_name": "reactive-resume/reactive-resume",
           "url": "https://github.com/reactive-resume/reactive-resume",
@@ -270,6 +278,14 @@
           "url": "https://github.com/bytedance/UI-TARS-desktop",
           "description": "The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra",
           "language": "TypeScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "maobao-ai/banana3-25d-parallax",
+          "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+          "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+          "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -314,6 +330,14 @@
           "category_id": "devops-infra"
         },
         {
+          "full_name": "anomalyco/baku",
+          "url": "https://github.com/anomalyco/baku",
+          "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+          "language": "Rust",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
           "full_name": "cloudflare/mcp-server-cloudflare",
           "url": "https://github.com/cloudflare/mcp-server-cloudflare",
           "description": "Product specific Cloudflare MCP servers",
@@ -343,7 +367,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 94,
+      "count": 95,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -882,6 +906,14 @@
           "category_id": "ai-agents"
         },
         {
+          "full_name": "cayden970207/nb3-pixel-character-craft",
+          "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+          "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+          "language": "Python",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
           "full_name": "CelestoAI/celesto",
           "url": "https://github.com/CelestoAI/celesto",
           "description": "Sandboxes for coding agents, CI runners and RL training",
@@ -1103,7 +1135,7 @@
       "id": "slot_ai_coding",
       "name": "AI Coding Copilot, PR Review & Code Gen",
       "icon": "\ud83d\udcbb",
-      "count": 11,
+      "count": 12,
       "repos": [
         {
           "full_name": "garrytan/gstack",
@@ -1192,6 +1224,14 @@
           "language": "Others",
           "role": "Workflow & Webhook Automation",
           "category_id": "apis-automation"
+        },
+        {
+          "full_name": "zhenbai123/GPT-code-video-skills",
+          "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+          "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
+          "language": "Python",
+          "role": "Autonomous Agent / LLM Runtime",
+          "category_id": "ai-agents"
         }
       ]
     },
@@ -1452,7 +1492,7 @@
         {
           "full_name": "unslothai/unsloth",
           "url": "https://github.com/unslothai/unsloth",
-          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
           "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -2074,8 +2114,8 @@
           "category_id": "ai-agents"
         },
         {
-          "full_name": "kuprel/min-dalle",
-          "url": "https://github.com/kuprel/min-dalle",
+          "full_name": "Kuprel/min-dalle",
+          "url": "https://github.com/Kuprel/min-dalle",
           "description": "min(DALL\u00b7E) is a fast, minimal port of DALL\u00b7E Mini to PyTorch",
           "language": "Python",
           "role": "Autonomous Agent / LLM Runtime",
@@ -4687,7 +4727,7 @@
       "id": "slot_tailwind_ui",
       "name": "Tailwind CSS, Component Kits & Design Systems",
       "icon": "\ud83c\udfa8",
-      "count": 39,
+      "count": 40,
       "repos": [
         {
           "full_name": "markmead/hyperui",
@@ -4930,6 +4970,14 @@
           "category_id": "ui-generative-ux"
         },
         {
+          "full_name": "anomalyco/rune",
+          "url": "https://github.com/anomalyco/rune",
+          "description": "Rune: Native UI framework",
+          "language": "Rust",
+          "role": "UI & Presentation Layer",
+          "category_id": "ui-generative-ux"
+        },
+        {
           "full_name": "coreui/coreui-icons",
           "url": "https://github.com/coreui/coreui-icons",
           "description": "CoreUI Free Icons -  Premium designed free icon set with marks in SVG, Webfont and raster formats",
@@ -5007,7 +5055,7 @@
       "id": "slot_react_nextjs",
       "name": "React, Next.js & Modern Frontend Stacks",
       "icon": "\u269b\ufe0f",
-      "count": 69,
+      "count": 70,
       "repos": [
         {
           "full_name": "boxyhq/saas-starter-kit",
@@ -5557,6 +5605,14 @@
           "full_name": "voidzero-dev/vite-plus",
           "url": "https://github.com/voidzero-dev/vite-plus",
           "description": "The unified toolchain and entry point for web development.",
+          "language": "TypeScript",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "voidzero-dev/void",
+          "url": "https://github.com/voidzero-dev/void",
+          "description": "Build with Vite. Deploy with Void.",
           "language": "TypeScript",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -6477,7 +6533,7 @@
           "full_name": "databasus/databasus",
           "url": "https://github.com/databasus/databasus",
           "description": "PostgreSQL backup tool with Point-In-Time-Recovery and restore verification",
-          "language": "TypeScript",
+          "language": "Go",
           "role": "Data Persistence & State Management",
           "category_id": "data-storage-cache"
         },
@@ -11772,7 +11828,7 @@
         {
           "full_name": "0x2E/fusion",
           "url": "https://github.com/0x2E/fusion",
-          "description": "A lightweight, self-hosted friendly RSS reader",
+          "description": "Clean, distraction-free RSS reader you can self-host in seconds",
           "language": "TypeScript",
           "role": "Forkable Product Archetype",
           "category_id": "ready-to-remix"
@@ -12375,7 +12431,7 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 37,
+      "count": 38,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
@@ -12389,6 +12445,14 @@
           "full_name": "anomalyco/opencode-rune",
           "url": "https://github.com/anomalyco/opencode-rune",
           "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+          "language": "Rust",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "anomalyco/psychoscript",
+          "url": "https://github.com/anomalyco/psychoscript",
+          "description": "A confined JavaScript runtime for programs that call schema-described tools",
           "language": "Rust",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -14534,18 +14598,18 @@
       "monetization": "$29/developer/mo team governance subscription.",
       "primary_slot_name": "Model Context Protocol (MCP) & Agent Skills",
       "primary_slot_icon": "\ud83d\udd0c",
-      "primary_repo_count": 11,
+      "primary_repo_count": 14,
       "slot_details": [
         {
           "slot_id": "slot_mcp_protocol",
           "slot_name": "Model Context Protocol (MCP) & Agent Skills",
           "slot_icon": "\ud83d\udd0c",
-          "total_alternatives": 11,
+          "total_alternatives": 14,
           "default_repo": {
-            "full_name": "reactive-resume/reactive-resume",
-            "url": "https://github.com/reactive-resume/reactive-resume",
-            "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
-            "language": "TypeScript",
+            "full_name": "doorlessai/explainer-video",
+            "url": "https://github.com/doorlessai/explainer-video",
+            "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, An",
+            "language": "HTML",
             "role": "Multi-Agent Coordination & Execution",
             "category_id": "ai-agents"
           }
@@ -14595,13 +14659,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 94,
+      "primary_repo_count": 95,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 94,
+          "total_alternatives": 95,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",
@@ -14656,13 +14720,13 @@
       "monetization": "$15/repo/mo or $99/mo unlimited self-hosted team license.",
       "primary_slot_name": "AI Coding Copilot, PR Review & Code Gen",
       "primary_slot_icon": "\ud83d\udcbb",
-      "primary_repo_count": 11,
+      "primary_repo_count": 12,
       "slot_details": [
         {
           "slot_id": "slot_ai_coding",
           "slot_name": "AI Coding Copilot, PR Review & Code Gen",
           "slot_icon": "\ud83d\udcbb",
-          "total_alternatives": 11,
+          "total_alternatives": 12,
           "default_repo": {
             "full_name": "garrytan/gstack",
             "url": "https://github.com/garrytan/gstack",
@@ -14934,7 +14998,7 @@
           "slot_id": "slot_tailwind_ui",
           "slot_name": "Tailwind CSS, Component Kits & Design Systems",
           "slot_icon": "\ud83c\udfa8",
-          "total_alternatives": 39,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "markmead/hyperui",
             "url": "https://github.com/markmead/hyperui",
@@ -15117,7 +15181,7 @@
           "slot_id": "slot_tailwind_ui",
           "slot_name": "Tailwind CSS, Component Kits & Design Systems",
           "slot_icon": "\ud83c\udfa8",
-          "total_alternatives": 39,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "markmead/hyperui",
             "url": "https://github.com/markmead/hyperui",
@@ -15239,7 +15303,7 @@
           "slot_id": "slot_react_nextjs",
           "slot_name": "React, Next.js & Modern Frontend Stacks",
           "slot_icon": "\u269b\ufe0f",
-          "total_alternatives": 69,
+          "total_alternatives": 70,
           "default_repo": {
             "full_name": "boxyhq/saas-starter-kit",
             "url": "https://github.com/boxyhq/saas-starter-kit",
@@ -15327,13 +15391,13 @@
       "monetization": "$79 lifetime all-access pass for indie hackers and frontend teams.",
       "primary_slot_name": "Tailwind CSS, Component Kits & Design Systems",
       "primary_slot_icon": "\ud83c\udfa8",
-      "primary_repo_count": 39,
+      "primary_repo_count": 40,
       "slot_details": [
         {
           "slot_id": "slot_tailwind_ui",
           "slot_name": "Tailwind CSS, Component Kits & Design Systems",
           "slot_icon": "\ud83c\udfa8",
-          "total_alternatives": 39,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "markmead/hyperui",
             "url": "https://github.com/markmead/hyperui",
@@ -15347,7 +15411,7 @@
           "slot_id": "slot_react_nextjs",
           "slot_name": "React, Next.js & Modern Frontend Stacks",
           "slot_icon": "\u269b\ufe0f",
-          "total_alternatives": 69,
+          "total_alternatives": 70,
           "default_repo": {
             "full_name": "boxyhq/saas-starter-kit",
             "url": "https://github.com/boxyhq/saas-starter-kit",
@@ -15361,7 +15425,7 @@
           "slot_id": "slot_ai_coding",
           "slot_name": "AI Coding Copilot, PR Review & Code Gen",
           "slot_icon": "\ud83d\udcbb",
-          "total_alternatives": 11,
+          "total_alternatives": 12,
           "default_repo": {
             "full_name": "garrytan/gstack",
             "url": "https://github.com/garrytan/gstack",
@@ -15388,13 +15452,13 @@
       "monetization": "$29/mo hosted storefront or commercial template license.",
       "primary_slot_name": "React, Next.js & Modern Frontend Stacks",
       "primary_slot_icon": "\u269b\ufe0f",
-      "primary_repo_count": 69,
+      "primary_repo_count": 70,
       "slot_details": [
         {
           "slot_id": "slot_react_nextjs",
           "slot_name": "React, Next.js & Modern Frontend Stacks",
           "slot_icon": "\u269b\ufe0f",
-          "total_alternatives": 69,
+          "total_alternatives": 70,
           "default_repo": {
             "full_name": "boxyhq/saas-starter-kit",
             "url": "https://github.com/boxyhq/saas-starter-kit",
@@ -15408,7 +15472,7 @@
           "slot_id": "slot_tailwind_ui",
           "slot_name": "Tailwind CSS, Component Kits & Design Systems",
           "slot_icon": "\ud83c\udfa8",
-          "total_alternatives": 39,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "markmead/hyperui",
             "url": "https://github.com/markmead/hyperui",
@@ -15727,7 +15791,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16093,7 +16157,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16323,7 +16387,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16398,7 +16462,7 @@
           "slot_id": "slot_ai_coding",
           "slot_name": "AI Coding Copilot, PR Review & Code Gen",
           "slot_icon": "\ud83d\udcbb",
-          "total_alternatives": 11,
+          "total_alternatives": 12,
           "default_repo": {
             "full_name": "garrytan/gstack",
             "url": "https://github.com/garrytan/gstack",
@@ -16608,13 +16672,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 37,
+      "primary_repo_count": 38,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16750,7 +16814,7 @@
           "slot_id": "slot_react_nextjs",
           "slot_name": "React, Next.js & Modern Frontend Stacks",
           "slot_icon": "\u269b\ufe0f",
-          "total_alternatives": 69,
+          "total_alternatives": 70,
           "default_repo": {
             "full_name": "boxyhq/saas-starter-kit",
             "url": "https://github.com/boxyhq/saas-starter-kit",

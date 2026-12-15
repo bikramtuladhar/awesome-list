@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:38:58.563866+00:00",
-  "total_count": 1759,
+  "generated_at": "2026-12-15T19:45:12.970564+00:00",
+  "total_count": 1767,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -2401,6 +2401,31 @@
       "role": "Developer Productivity & Tooling",
       "remix_ideas": [
         "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "databasus-databasus",
+      "name": "databasus",
+      "full_name": "databasus/databasus",
+      "url": "https://github.com/databasus/databasus",
+      "description": "PostgreSQL backup tool with Point-In-Time-Recovery and restore verification",
+      "language": "Go",
+      "topics": [
+        "database",
+        "devops",
+        "docker",
+        "golang",
+        "kubernetes",
+        "mongodb",
+        "mysql",
+        "postgresql",
+        "self-hosted"
+      ],
+      "category_id": "data-storage-cache",
+      "role": "Data Persistence & State Management",
+      "remix_ideas": [
+        "Combine this Data Persistence & State Management with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
@@ -7278,6 +7303,27 @@
       "remix_ideas": [
         "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "doorlessai-explainer-video",
+      "name": "explainer-video",
+      "full_name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, An",
+      "language": "HTML",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "data-visualization",
+        "mcp-server"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
       ]
     },
     {
@@ -17408,6 +17454,60 @@
       ]
     },
     {
+      "id": "cayden970207-nb3-pixel-character-craft",
+      "name": "nb3-pixel-character-craft",
+      "full_name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+      "language": "Python",
+      "topics": [
+        "gamedev",
+        "godot",
+        "pixel-art"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
+      "id": "zhenbai123-gpt-code-video-skills",
+      "name": "GPT-code-video-skills",
+      "full_name": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
+      "language": "Python",
+      "topics": [
+        "others"
+      ],
+      "category_id": "ai-agents",
+      "role": "Autonomous Agent / LLM Runtime",
+      "remix_ideas": [
+        "Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "maobao-ai-banana3-25d-parallax",
+      "name": "banana3-25d-parallax",
+      "full_name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "opencv"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
       "id": "google-research-harness2",
       "name": "harness2",
       "full_name": "google-research/harness2",
@@ -17621,7 +17721,7 @@
       "name": "unsloth",
       "full_name": "unslothai/unsloth",
       "url": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "topics": [
         "agent",
@@ -21168,8 +21268,8 @@
     {
       "id": "kuprel-min-dalle",
       "name": "min-dalle",
-      "full_name": "kuprel/min-dalle",
-      "url": "https://github.com/kuprel/min-dalle",
+      "full_name": "Kuprel/min-dalle",
+      "url": "https://github.com/Kuprel/min-dalle",
       "description": "min(DALL\u00b7E) is a fast, minimal port of DALL\u00b7E Mini to PyTorch",
       "language": "Python",
       "topics": [
@@ -22450,6 +22550,57 @@
         "angular",
         "project-management",
         "ruby"
+      ],
+      "category_id": "ui-generative-ux",
+      "role": "UI & Presentation Layer",
+      "remix_ideas": [
+        "Combine this UI & Presentation Layer with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "anomalyco-psychoscript",
+      "name": "psychoscript",
+      "full_name": "anomalyco/psychoscript",
+      "url": "https://github.com/anomalyco/psychoscript",
+      "description": "A confined JavaScript runtime for programs that call schema-described tools",
+      "language": "Rust",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "anomalyco-baku",
+      "name": "baku",
+      "full_name": "anomalyco/baku",
+      "url": "https://github.com/anomalyco/baku",
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "language": "Rust",
+      "topics": [
+        "others"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
+      "id": "anomalyco-rune",
+      "name": "rune",
+      "full_name": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "topics": [
+        "others"
       ],
       "category_id": "ui-generative-ux",
       "role": "UI & Presentation Layer",
@@ -26610,6 +26761,23 @@
       ]
     },
     {
+      "id": "voidzero-dev-void",
+      "name": "void",
+      "full_name": "voidzero-dev/void",
+      "url": "https://github.com/voidzero-dev/void",
+      "description": "Build with Vite. Deploy with Void.",
+      "language": "TypeScript",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "getartisanflow-alpineflow",
       "name": "alpineflow",
       "full_name": "getartisanflow/alpineflow",
@@ -27299,31 +27467,6 @@
       "remix_ideas": [
         "Remix with headless browser for end-to-end task automation",
         "Combine with SaaS starter for specialized vertical agent"
-      ]
-    },
-    {
-      "id": "databasus-databasus",
-      "name": "databasus",
-      "full_name": "databasus/databasus",
-      "url": "https://github.com/databasus/databasus",
-      "description": "PostgreSQL backup tool with Point-In-Time-Recovery and restore verification",
-      "language": "TypeScript",
-      "topics": [
-        "database",
-        "devops",
-        "docker",
-        "golang",
-        "kubernetes",
-        "mongodb",
-        "mysql",
-        "postgresql",
-        "self-hosted"
-      ],
-      "category_id": "data-storage-cache",
-      "role": "Data Persistence & State Management",
-      "remix_ideas": [
-        "Combine this Data Persistence & State Management with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {
@@ -28173,7 +28316,6 @@
       "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together \u5f00\u6e90\u3001\u9690\u79c1\u4f18\u5148\u3001\u81ea\u6258\u7ba1\u7684\u77e5\u8bc6\u5de5\u4f5c\u7a7a\u95f4\uff0c\u8ba9\u4eba\u4e0e\u667a\u80fd\u4f53\u5728\u6b64\u534f\u4f5c",
       "language": "TypeScript",
       "topics": [
-        "agentic-ai",
         "ai-agent",
         "markdown",
         "mcp",
@@ -29151,7 +29293,7 @@
       "name": "fusion",
       "full_name": "0x2E/fusion",
       "url": "https://github.com/0x2E/fusion",
-      "description": "A lightweight, self-hosted friendly RSS reader",
+      "description": "Clean, distraction-free RSS reader you can self-host in seconds",
       "language": "TypeScript",
       "topics": [
         "self-hosted"
@@ -29191,7 +29333,8 @@
       "language": "TypeScript",
       "topics": [
         "ai",
-        "open-source"
+        "open-source",
+        "self-hosted"
       ],
       "category_id": "ai-agents",
       "role": "Autonomous Agent / LLM Runtime",

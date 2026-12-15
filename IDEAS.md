@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,759 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,767 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -13,9 +13,9 @@
 | :--- | :--- | :--- | :--- | :---: |
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **20 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **8 repos** |
-| 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **11 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **94 repos** |
-| 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **11 repos** |
+| 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **14 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **95 repos** |
+| 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **12 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **27 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **64 repos** |
 | 8 | **[No-Code Domain LLM Fine-Tuning & Evaluation Workbench](#idea-08)** | `ML & Fine-Tuning` | 🔬 Deep Learning, Fine-Tuning & ML Framework | **88 repos** |
@@ -26,8 +26,8 @@
 | 13 | **[Rapid Multi-Tenant Laravel SaaS Launchpad](#idea-13)** | `Full-Stack Boilerplates` | 🧱 Laravel Ecosystem, Starters & Packages | **184 repos** |
 | 14 | **[Passkey-First Identity Broker & Multi-Tenant SSO Cloud](#idea-14)** | `Identity & Access Management` | 🔐 Authentication, Passkeys, OIDC & Multi-Tenancy | **5 repos** |
 | 15 | **[Usage-Based AI Token Metering, Billing & Feature Flag Engine](#idea-15)** | `FinTech & Monetization` | 💳 Usage Metering, Subscriptions & Billing | **3 repos** |
-| 16 | **[Generative UI Component Studio & Tailwind Theme Builder](#idea-16)** | `Frontend & Design Systems` | 🎨 Tailwind CSS, Component Kits & Design Systems | **39 repos** |
-| 17 | **[Edge-Rendered Next.js E-Commerce & Content Engine](#idea-17)** | `Modern Web & Jamstack` | ⚛️ React, Next.js & Modern Frontend Stacks | **69 repos** |
+| 16 | **[Generative UI Component Studio & Tailwind Theme Builder](#idea-16)** | `Frontend & Design Systems` | 🎨 Tailwind CSS, Component Kits & Design Systems | **40 repos** |
+| 17 | **[Edge-Rendered Next.js E-Commerce & Content Engine](#idea-17)** | `Modern Web & Jamstack` | ⚛️ React, Next.js & Modern Frontend Stacks | **70 repos** |
 | 18 | **[Reactive Real-Time Collaborative Whiteboards & Micro-Apps](#idea-18)** | `Reactive Frontend` | ✨ Vue, Svelte & Reactive UI Frameworks | **41 repos** |
 | 19 | **[Visual Node-Graph Workflow Builder & 3D Data Explorer](#idea-19)** | `Visual Programming & 3D` | 📊 Interactive Canvas, 3D WebGL & Data Visualization | **12 repos** |
 | 20 | **[Cross-Platform Offline-First Field Service Mobile Suite](#idea-20)** | `Mobile & Desktop Apps` | 📱 Mobile, iOS, Android & Cross-Platform Apps | **45 repos** |
@@ -47,7 +47,7 @@
 | 34 | **[One-Click Self-Hosted Business & Household Cloud Appliance](#idea-34)** | `Self-Hosted Products` | 🏠 Turn-Key Self-Hosted Apps, Media & Productivity | **23 repos** |
 | 35 | **[Zero-Overhead PHP Flamegraph Profiler & High-Speed Runtime](#idea-35)** | `PHP Performance & Tooling` | 🐘 PHP Frameworks, Profilers & Server Runtimes | **26 repos** |
 | 36 | **[Ultra-Low-Latency Go Microservice Chassis & Network Proxy](#idea-36)** | `Go Systems Engineering` | 🐹 High-Concurrency Go Libraries & Microservice Tools | **26 repos** |
-| 37 | **[Blazing-Fast Rust & Zig WebAssembly Compute Engine](#idea-37)** | `Rust, Zig & Systems` | 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks | **37 repos** |
+| 37 | **[Blazing-Fast Rust & Zig WebAssembly Compute Engine](#idea-37)** | `Rust, Zig & Systems` | 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks | **38 repos** |
 | 38 | **[Automated Python Data Engineering & Financial Quant Pipeline](#idea-38)** | `Python & Data Science` | 🐍 Python Data Science, Automation & Scripting Libraries | **52 repos** |
 | 39 | **[Universal TypeScript SDK Generator & Edge Runtime Toolkit](#idea-39)** | `TypeScript & Node.js Ecosystem` | 🟨 TypeScript / Node.js Runtime Utilities & SDKs | **89 repos** |
 | 40 | **[Interactive Engineering Playbook, System Design & Onboarding Portal](#idea-40)** | `Architecture & Developer Education` | 📚 Architecture Playbooks, Engineering Guides & Reference Stacks | **71 repos** |
@@ -140,23 +140,26 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🔌 Model Context Protocol (MCP) & Agent Skills (11 options):** [`reactive-resume/reactive-resume`](https://github.com/reactive-resume/reactive-resume), [`alibaba/open-code-review`](https://github.com/alibaba/open-code-review), [`bytedance/UI-TARS-desktop`](https://github.com/bytedance/UI-TARS-desktop), [`mastra-ai/mastra`](https://github.com/mastra-ai/mastra), [`microsoft/playwright-mcp`](https://github.com/microsoft/playwright-mcp) *(+6 more swappable options below)*
+- **🔌 Model Context Protocol (MCP) & Agent Skills (14 options):** [`doorlessai/explainer-video`](https://github.com/doorlessai/explainer-video), [`reactive-resume/reactive-resume`](https://github.com/reactive-resume/reactive-resume), [`alibaba/open-code-review`](https://github.com/alibaba/open-code-review), [`bytedance/UI-TARS-desktop`](https://github.com/bytedance/UI-TARS-desktop), [`maobao-ai/banana3-25d-parallax`](https://github.com/maobao-ai/banana3-25d-parallax) *(+9 more swappable options below)*
 - **🔐 Authentication, Passkeys, OIDC & Multi-Tenancy (5 options):** [`pocket-id/pocket-id`](https://github.com/pocket-id/pocket-id), [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core), [`teamhanko/hanko`](https://github.com/teamhanko/hanko), [`kamax-matrix/mxisd`](https://github.com/kamax-matrix/mxisd), [`losfair/blueboat`](https://github.com/losfair/blueboat)
 - **🐘 PostgreSQL Extensions, Distributed SQL & Migrations (107 options):** [`prisma/orm`](https://github.com/prisma/orm), [`chartdb/chartdb`](https://github.com/chartdb/chartdb), [`directus/directus`](https://github.com/directus/directus), [`achristmascarl/rainfrog`](https://github.com/achristmascarl/rainfrog), [`drizzle-team/drizzle-orm`](https://github.com/drizzle-team/drizzle-orm) *(+102 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 11 Swappable Repositories for 🔌 Model Context Protocol (MCP) & Agent Skills</b></summary>
+<summary><b>📦 View all 14 Swappable Repositories for 🔌 Model Context Protocol (MCP) & Agent Skills</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
+| **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | `HTML` | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An |
 | **[reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)** | `TypeScript` | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
 | **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, |
 | **[bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)** | `TypeScript` | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
+| **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** | `Python` | Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets. |
 | **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** | `TypeScript` | Mastra is the modern TypeScript framework for AI-powered applications and agents. |
 | **[microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp)** | `TypeScript` | Playwright MCP server |
 | **[mindsdb/mindshub](https://github.com/mindsdb/mindshub)** | `Makefile` | The unified workspace where open-source models get things done for you. |
 | **[openberth/openberth](https://github.com/openberth/openberth)** | `Go` | Self-hosted deployment platform. Give it code, get a live HTTPS URL. Supports Node.js, Python, Go, and static sites. Every    deployment runs sandboxed in gVisor. Three static Go binaries, zero runtim |
 | **[openstatusHQ/openstatus](https://github.com/openstatusHQ/openstatus)** | `TypeScript` | Open-source status page, incident response and uptime monitoring |
+| **[anomalyco/baku](https://github.com/anomalyco/baku)** | `Rust` | Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python) |
 | **[cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare)** | `TypeScript` | Product specific Cloudflare MCP servers |
 | **[taybenlor/runno](https://github.com/taybenlor/runno)** | `TypeScript` | Sandboxed runtime for programming languages and WASI binaries. Works in the browser, on your server, or via MCP. |
 | **[stuzero/pg-mcp-server](https://github.com/stuzero/pg-mcp-server)** | `Python` | Open-source building block |
@@ -175,12 +178,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (94 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+89 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (95 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+90 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (4 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit)
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (16 options):** [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`automatisch/automatisch`](https://github.com/automatisch/automatisch), [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect) *(+11 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 94 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 95 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -251,6 +254,7 @@
 | **[AutoCodeRoverSG/auto-code-rover](https://github.com/AutoCodeRoverSG/auto-code-rover)** | `Python` | A project structure aware autonomous software engineer aiming for autonomous program improvement. Resolved 37.3% tasks (pass@1) in SWE-bench lite and 46.2% tasks (pass@1) in SWE-bench verified with ea |
 | **[BetterWright/betterwright](https://github.com/BetterWright/betterwright)** | `TypeScript` | A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. |
 | **[bytedance/UI-TARS](https://github.com/bytedance/UI-TARS)** | `Python` | Pioneering Automated GUI Interaction with Native Agents |
+| **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** | `Python` | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au |
 | **[CelestoAI/celesto](https://github.com/CelestoAI/celesto)** | `Python` | Sandboxes for coding agents, CI runners and RL training |
 | **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | `JavaScript` | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
 | **[dream-num/univer](https://github.com/dream-num/univer)** | `TypeScript` | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. |
@@ -293,12 +297,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **💻 AI Coding Copilot, PR Review & Code Gen (11 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+6 more swappable options below)*
+- **💻 AI Coding Copilot, PR Review & Code Gen (12 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+7 more swappable options below)*
 - **🛠️ Git Workflows, Compilers, Linters & Dev Productivity (37 options):** [`lindell/multi-gitter`](https://github.com/lindell/multi-gitter), [`usebruno/bruno`](https://github.com/usebruno/bruno), [`artzub/GitHubVisualizer`](https://github.com/artzub/GitHubVisualizer), [`garden-io/garden`](https://github.com/garden-io/garden), [`px0-ai/px0`](https://github.com/px0-ai/px0) *(+32 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (66 options):** [`project-copacetic/copacetic`](https://github.com/project-copacetic/copacetic), [`anchore/grype`](https://github.com/anchore/grype), [`clemcer/LoggiFly`](https://github.com/clemcer/LoggiFly), [`containrrr/watchtower`](https://github.com/containrrr/watchtower), [`Cyber-Duck/php-fpm-laravel`](https://github.com/Cyber-Duck/php-fpm-laravel) *(+61 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 11 Swappable Repositories for 💻 AI Coding Copilot, PR Review & Code Gen</b></summary>
+<summary><b>📦 View all 12 Swappable Repositories for 💻 AI Coding Copilot, PR Review & Code Gen</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -313,6 +317,7 @@
 | **[fauxpilot/fauxpilot](https://github.com/fauxpilot/fauxpilot)** | `Python` | FauxPilot - an open-source alternative to GitHub Copilot server |
 | **[opslane/opslane_old](https://github.com/opslane/opslane_old)** | `TypeScript` | Run multiple Claude Code sessions in parallel |
 | **[unlearndev/skills](https://github.com/unlearndev/skills)** | `Others` | A collection of Claude Code skills for product development workflows by unlearn.dev |
+| **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** | `Python` | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本 |
 
 </details>
 
@@ -391,7 +396,7 @@
 | **[ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel)** | `Go` | AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative wi |
 | **[nlkitai/nlux](https://github.com/nlkitai/nlux)** | `TypeScript` | The 𝗣𝗼𝘄𝗲𝗿𝗳𝘂𝗹 Conversational AI JavaScript Library 💬 — UI for any LLM, supporting LangChain / HuggingFace / Vercel AI, and more 🧡 React, Next.js, and plain JavaScript ⭐️ |
 | **[OpenHands/OpenHands](https://github.com/OpenHands/OpenHands)** | `TypeScript` | 🙌 OpenHands: AI-Driven Development |
-| **[unslothai/unsloth](https://github.com/unslothai/unsloth)** | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
+| **[unslothai/unsloth](https://github.com/unslothai/unsloth)** | `Python` | Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. |
 | **[yamadashy/repomix](https://github.com/yamadashy/repomix)** | `TypeScript` | 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C |
 | **[di-sukharev/opencommit](https://github.com/di-sukharev/opencommit)** | `JavaScript` | top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports local Ollama models too |
 | **[FlowTestAI/FlowTest](https://github.com/FlowTestAI/FlowTest)** | `JavaScript` | GenAI powered OpenSource IDE for API first workflows |
@@ -492,7 +497,7 @@
 | **[deepfakes/faceswap](https://github.com/deepfakes/faceswap)** | `Python` | Deepfakes Software For All |
 | **[flyteorg/flyte](https://github.com/flyteorg/flyte)** | `Go` | Type-safe, distributed orchestration of agents, ML pipelines, and real-time inference on your k8s — in pure Python with async/await, also other languages (rust, go and ts) |
 | **[google/magika](https://github.com/google/magika)** | `Rust` | Fast and accurate AI powered file content types detection |
-| **[kuprel/min-dalle](https://github.com/kuprel/min-dalle)** | `Python` | min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch |
+| **[Kuprel/min-dalle](https://github.com/Kuprel/min-dalle)** | `Python` | min(DALL·E) is a fast, minimal port of DALL·E Mini to PyTorch |
 | **[LAION-AI/Open-Assistant](https://github.com/LAION-AI/Open-Assistant)** | `Python` | OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically to do so. |
 | **[mlfoundations/open_clip](https://github.com/mlfoundations/open_clip)** | `Python` | An open source implementation of CLIP. |
 | **[OptimalScale/LMFlow](https://github.com/OptimalScale/LMFlow)** | `Python` | An Extensible Toolkit for Finetuning and Inference of Large Foundation Models. Large Models for All. |
@@ -581,7 +586,7 @@
 
 - **🕷️ Web Scraper, Headless Browser & Crawler (4 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit)
 - **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (53 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`go-chi/chi`](https://github.com/go-chi/chi), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma), [`hasura/graphql-engine`](https://github.com/hasura/graphql-engine), [`artilleryio/artillery`](https://github.com/artilleryio/artillery) *(+48 more swappable options below)*
-- **🎨 Tailwind CSS, Component Kits & Design Systems (39 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+34 more swappable options below)*
+- **🎨 Tailwind CSS, Component Kits & Design Systems (40 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+35 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 4 Swappable Repositories for 🕷️ Web Scraper, Headless Browser & Crawler</b></summary>
@@ -704,7 +709,7 @@
 
 - **💼 Laravel Business App, Invoicing & CRM (4 options):** [`aBillander/aBillander`](https://github.com/aBillander/aBillander), [`crater-invoice-inc/crater`](https://github.com/crater-invoice-inc/crater), [`faveosuite/faveo-invoicing-community`](https://github.com/faveosuite/faveo-invoicing-community), [`sudarakas/realproperty`](https://github.com/sudarakas/realproperty)
 - **🧱 Laravel Ecosystem, Starters & Packages (184 options):** [`getartisanflow/wireflow`](https://github.com/getartisanflow/wireflow), [`hasinhayder/hydra`](https://github.com/hasinhayder/hydra), [`HDInnovations/UNIT3D`](https://github.com/HDInnovations/UNIT3D), [`laravel/sanctum`](https://github.com/laravel/sanctum), [`laravel/socialite`](https://github.com/laravel/socialite) *(+179 more swappable options below)*
-- **🎨 Tailwind CSS, Component Kits & Design Systems (39 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+34 more swappable options below)*
+- **🎨 Tailwind CSS, Component Kits & Design Systems (40 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+35 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 4 Swappable Repositories for 💼 Laravel Business App, Invoicing & CRM</b></summary>
@@ -940,7 +945,7 @@
 
 - **🔐 Authentication, Passkeys, OIDC & Multi-Tenancy (5 options):** [`pocket-id/pocket-id`](https://github.com/pocket-id/pocket-id), [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core), [`teamhanko/hanko`](https://github.com/teamhanko/hanko), [`kamax-matrix/mxisd`](https://github.com/kamax-matrix/mxisd), [`losfair/blueboat`](https://github.com/losfair/blueboat)
 - **🚀 In-Memory Cache, Redis/Valkey & KV Engines (3 options):** [`dragonflydb/dragonfly`](https://github.com/dragonflydb/dragonfly), [`RedisLabs/redisraft`](https://github.com/RedisLabs/redisraft), [`paypal/junodb`](https://github.com/paypal/junodb)
-- **⚛️ React, Next.js & Modern Frontend Stacks (69 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+64 more swappable options below)*
+- **⚛️ React, Next.js & Modern Frontend Stacks (70 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+65 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 5 Swappable Repositories for 🔐 Authentication, Passkeys, OIDC & Multi-Tenancy</b></summary>
@@ -994,12 +999,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🎨 Tailwind CSS, Component Kits & Design Systems (39 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+34 more swappable options below)*
-- **⚛️ React, Next.js & Modern Frontend Stacks (69 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+64 more swappable options below)*
-- **💻 AI Coding Copilot, PR Review & Code Gen (11 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+6 more swappable options below)*
+- **🎨 Tailwind CSS, Component Kits & Design Systems (40 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+35 more swappable options below)*
+- **⚛️ React, Next.js & Modern Frontend Stacks (70 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+65 more swappable options below)*
+- **💻 AI Coding Copilot, PR Review & Code Gen (12 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+7 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 39 Swappable Repositories for 🎨 Tailwind CSS, Component Kits & Design Systems</b></summary>
+<summary><b>📦 View all 40 Swappable Repositories for 🎨 Tailwind CSS, Component Kits & Design Systems</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -1033,6 +1038,7 @@
 | **[weaveworks/weave-gitops](https://github.com/weaveworks/weave-gitops)** | `MDX` | Weave GitOps is transitioning to a community driven project! It provides insights into your application deployments, and makes continuous delivery with GitOps easier to adopt and scale across your tea |
 | **[abi/screenshot-to-code](https://github.com/abi/screenshot-to-code)** | `Python` | Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue) |
 | **[AccessKit/accesskit](https://github.com/AccessKit/accesskit)** | `Rust` | Accessibility infrastructure for UI toolkits |
+| **[anomalyco/rune](https://github.com/anomalyco/rune)** | `Rust` | Rune: Native UI framework |
 | **[coreui/coreui-icons](https://github.com/coreui/coreui-icons)** | `TypeScript` | CoreUI Free Icons -  Premium designed free icon set with marks in SVG, Webfont and raster formats |
 | **[gokhanmeteerturk/HeadwindHTML](https://github.com/gokhanmeteerturk/HeadwindHTML)** | `JavaScript` | Create HTML from CSS! A modern javascript library you'd expect Facebook to invent. Slowly build modern websites without ever leaving your CSS, with HeadwindHTML |
 | **[GriffinJohnston/ldrs](https://github.com/GriffinJohnston/ldrs)** | `TypeScript` | Modern, minimalist loaders & spinners. Made with CSS, HTML and SVG. https://uiball.com/ldrs |
@@ -1057,12 +1063,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **⚛️ React, Next.js & Modern Frontend Stacks (69 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+64 more swappable options below)*
-- **🎨 Tailwind CSS, Component Kits & Design Systems (39 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+34 more swappable options below)*
+- **⚛️ React, Next.js & Modern Frontend Stacks (70 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+65 more swappable options below)*
+- **🎨 Tailwind CSS, Component Kits & Design Systems (40 options):** [`markmead/hyperui`](https://github.com/markmead/hyperui), [`sailboatui/sailboatui`](https://github.com/sailboatui/sailboatui), [`sergejcodes/flowrift`](https://github.com/sergejcodes/flowrift), [`heroui-inc/tailwind-variants`](https://github.com/heroui-inc/tailwind-variants), [`bernaferrari/FigmaToCode`](https://github.com/bernaferrari/FigmaToCode) *(+35 more swappable options below)*
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (11 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`pubkey/rxdb`](https://github.com/pubkey/rxdb), [`glommer/pgmicro`](https://github.com/glommer/pgmicro), [`thevahidal/soul`](https://github.com/thevahidal/soul) *(+6 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 69 Swappable Repositories for ⚛️ React, Next.js & Modern Frontend Stacks</b></summary>
+<summary><b>📦 View all 70 Swappable Repositories for ⚛️ React, Next.js & Modern Frontend Stacks</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -1135,6 +1141,7 @@
 | **[twopluszero/next-images](https://github.com/twopluszero/next-images)** | `JavaScript` | Import images in Next.js (supports jpg, jpeg, svg, png and gif images) |
 | **[vitejs/vite](https://github.com/vitejs/vite)** | `TypeScript` | Next generation frontend tooling. It's fast! |
 | **[voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)** | `TypeScript` | The unified toolchain and entry point for web development. |
+| **[voidzero-dev/void](https://github.com/voidzero-dev/void)** | `TypeScript` | Build with Vite. Deploy with Void. |
 
 </details>
 
@@ -1341,7 +1348,7 @@
 | **[cloudnative-pg/cloudnative-pg](https://github.com/cloudnative-pg/cloudnative-pg)** | `Go` | The most popular Kubernetes Operator for PostgreSQL. |
 | **[cube-js/cube](https://github.com/cube-js/cube)** | `Rust` | 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics |
 | **[danielme85/laravel-log-to-db](https://github.com/danielme85/laravel-log-to-db)** | `PHP` | Custom Laravel and Lumen 5.6+ Log channel handler that can store log events to SQL or MongoDB databases.  Uses Laravel/Monolog native logging functionality. |
-| **[databasus/databasus](https://github.com/databasus/databasus)** | `TypeScript` | PostgreSQL backup tool with Point-In-Time-Recovery and restore verification |
+| **[databasus/databasus](https://github.com/databasus/databasus)** | `Go` | PostgreSQL backup tool with Point-In-Time-Recovery and restore verification |
 | **[dcgadmin/pg_sqltxplain](https://github.com/dcgadmin/pg_sqltxplain)** | `PLpgSQL` | pg_sqltxplain - Simplifying PostgreSQL Execution Plan Analysis by curating underlying stats in a single html report. |
 | **[dolthub/dolt](https://github.com/dolthub/dolt)** | `Go` | Dolt – Git for Data |
 | **[drawdb-io/drawdb](https://github.com/drawdb-io/drawdb)** | `JavaScript` | Free, simple, and intuitive online database diagram editor and SQL generator. |
@@ -1453,7 +1460,7 @@
 
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (11 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`pubkey/rxdb`](https://github.com/pubkey/rxdb), [`glommer/pgmicro`](https://github.com/glommer/pgmicro), [`thevahidal/soul`](https://github.com/thevahidal/soul) *(+6 more swappable options below)*
 - **📊 Interactive Canvas, 3D WebGL & Data Visualization (12 options):** [`BabylonJS/Babylon.js`](https://github.com/BabylonJS/Babylon.js), [`mckinsey/vizro`](https://github.com/mckinsey/vizro), [`NoiseByNorthwest/php-spx`](https://github.com/NoiseByNorthwest/php-spx), [`nomic-ai/deepscatter`](https://github.com/nomic-ai/deepscatter), [`reorx/httpstat`](https://github.com/reorx/httpstat) *(+7 more swappable options below)*
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (37 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+32 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (38 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`anomalyco/psychoscript`](https://github.com/anomalyco/psychoscript), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop) *(+33 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 11 Swappable Repositories for 🗄️ SQLite Engines, Embedded DBs & Local Storage</b></summary>
@@ -1862,7 +1869,7 @@
 
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (66 options):** [`project-copacetic/copacetic`](https://github.com/project-copacetic/copacetic), [`anchore/grype`](https://github.com/anchore/grype), [`clemcer/LoggiFly`](https://github.com/clemcer/LoggiFly), [`containrrr/watchtower`](https://github.com/containrrr/watchtower), [`Cyber-Duck/php-fpm-laravel`](https://github.com/Cyber-Duck/php-fpm-laravel) *(+61 more swappable options below)*
 - **🛡️ Cybersecurity, Pentesting, Bot Defense & Auditing (47 options):** [`cerberauth/vulnapi`](https://github.com/cerberauth/vulnapi), [`SentryPeer/SentryPeer`](https://github.com/SentryPeer/SentryPeer), [`cybrota/whispr`](https://github.com/cybrota/whispr), [`rfc-st/humble`](https://github.com/rfc-st/humble), [`aquasecurity/trivy`](https://github.com/aquasecurity/trivy) *(+42 more swappable options below)*
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (37 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+32 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (38 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`anomalyco/psychoscript`](https://github.com/anomalyco/psychoscript), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop) *(+33 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 66 Swappable Repositories for 📦 Docker, Unikernels, MicroVMs & Container Runtimes</b></summary>
@@ -2164,7 +2171,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🍎 macOS, Linux Kernel, System Utilities & Hardware (43 options):** [`canonical/multipass`](https://github.com/canonical/multipass), [`codesenberg/bombardier`](https://github.com/codesenberg/bombardier), [`GitSquared/edex-ui`](https://github.com/GitSquared/edex-ui), [`GyulyVGC/sniffnet`](https://github.com/GyulyVGC/sniffnet), [`jlevy/the-art-of-command-line`](https://github.com/jlevy/the-art-of-command-line) *(+38 more swappable options below)*
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (37 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+32 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (38 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`anomalyco/psychoscript`](https://github.com/anomalyco/psychoscript), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop) *(+33 more swappable options below)*
 - **⌨️ Modern Terminals, Web Shells & TUI Dashboards (72 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+67 more swappable options below)*
 
 <details>
@@ -2232,7 +2239,7 @@
 
 - **🛠️ Git Workflows, Compilers, Linters & Dev Productivity (37 options):** [`lindell/multi-gitter`](https://github.com/lindell/multi-gitter), [`usebruno/bruno`](https://github.com/usebruno/bruno), [`artzub/GitHubVisualizer`](https://github.com/artzub/GitHubVisualizer), [`garden-io/garden`](https://github.com/garden-io/garden), [`px0-ai/px0`](https://github.com/px0-ai/px0) *(+32 more swappable options below)*
 - **⌨️ Modern Terminals, Web Shells & TUI Dashboards (72 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+67 more swappable options below)*
-- **💻 AI Coding Copilot, PR Review & Code Gen (11 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+6 more swappable options below)*
+- **💻 AI Coding Copilot, PR Review & Code Gen (12 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+7 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 37 Swappable Repositories for 🛠️ Git Workflows, Compilers, Linters & Dev Productivity</b></summary>
@@ -2302,7 +2309,7 @@
 | :--- | :--- | :--- |
 | **[grocy/grocy](https://github.com/grocy/grocy)** | `JavaScript` | ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home |
 | **[microfeed/microfeed](https://github.com/microfeed/microfeed)** | `TypeScript` | an agentic cms self-hosted on cloudflare, for podcasts, blogs, photos, videos, documents, and curated urls. |
-| **[0x2E/fusion](https://github.com/0x2E/fusion)** | `TypeScript` | A lightweight, self-hosted friendly RSS reader |
+| **[0x2E/fusion](https://github.com/0x2E/fusion)** | `TypeScript` | Clean, distraction-free RSS reader you can self-host in seconds |
 | **[BerlinChan/askent](https://github.com/BerlinChan/askent)** | `TypeScript` | A simple interaction and presentation tool, a clone of Sli.do. |
 | **[emdash-cms/emdash](https://github.com/emdash-cms/emdash)** | `TypeScript` | EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress |
 | **[kha7iq/selfhosted](https://github.com/kha7iq/selfhosted)** | `Others` | Selfhosted services docker-compose manifests |
@@ -2438,17 +2445,18 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (37 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop), [`astral-sh/rye`](https://github.com/astral-sh/rye) *(+32 more swappable options below)*
+- **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (38 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`anomalyco/psychoscript`](https://github.com/anomalyco/psychoscript), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop) *(+33 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (66 options):** [`project-copacetic/copacetic`](https://github.com/project-copacetic/copacetic), [`anchore/grype`](https://github.com/anchore/grype), [`clemcer/LoggiFly`](https://github.com/clemcer/LoggiFly), [`containrrr/watchtower`](https://github.com/containrrr/watchtower), [`Cyber-Duck/php-fpm-laravel`](https://github.com/Cyber-Duck/php-fpm-laravel) *(+61 more swappable options below)*
 - **🚀 In-Memory Cache, Redis/Valkey & KV Engines (3 options):** [`dragonflydb/dragonfly`](https://github.com/dragonflydb/dragonfly), [`RedisLabs/redisraft`](https://github.com/RedisLabs/redisraft), [`paypal/junodb`](https://github.com/paypal/junodb)
 
 <details>
-<summary><b>📦 View all 37 Swappable Repositories for 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks</b></summary>
+<summary><b>📦 View all 38 Swappable Repositories for 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
 | **[adamritter/fastgron](https://github.com/adamritter/fastgron)** | `C++` | High-performance JSON to GRON (greppable, flattened JSON) converter |
 | **[anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune)** | `Rust` | OpenCode (Rune) desktop client and embeddable Rune session crates |
+| **[anomalyco/psychoscript](https://github.com/anomalyco/psychoscript)** | `Rust` | A confined JavaScript runtime for programs that call schema-described tools |
 | **[AnswerDotAI/gpu.cpp](https://github.com/AnswerDotAI/gpu.cpp)** | `C++` | A lightweight library for portable low-level GPU computation using WebGPU. |
 | **[aristocratos/btop](https://github.com/aristocratos/btop)** | `C++` | A monitor of resources |
 | **[astral-sh/rye](https://github.com/astral-sh/rye)** | `Rust` | a Hassle-Free Python Experience |
@@ -2576,7 +2584,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🟨 TypeScript / Node.js Runtime Utilities & SDKs (89 options):** [`algolia/autocomplete`](https://github.com/algolia/autocomplete), [`alias-rahil/handwritten.js`](https://github.com/alias-rahil/handwritten.js), [`alyssaxuu/flowy`](https://github.com/alyssaxuu/flowy), [`andreimargeloiu/Hospital-management-nodejs`](https://github.com/andreimargeloiu/Hospital-management-nodejs), [`arianrhodsandlot/nostalgist`](https://github.com/arianrhodsandlot/nostalgist) *(+84 more swappable options below)*
-- **⚛️ React, Next.js & Modern Frontend Stacks (69 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+64 more swappable options below)*
+- **⚛️ React, Next.js & Modern Frontend Stacks (70 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+65 more swappable options below)*
 - **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (53 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`go-chi/chi`](https://github.com/go-chi/chi), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma), [`hasura/graphql-engine`](https://github.com/hasura/graphql-engine), [`artilleryio/artillery`](https://github.com/artilleryio/artillery) *(+48 more swappable options below)*
 
 <details>
