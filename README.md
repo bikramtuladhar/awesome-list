@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,771 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,774 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,771-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,774-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1771-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1774-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--17-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--18-success.svg?style=flat-square)
 
 ---
 
@@ -100,7 +100,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ## 📑 Table of Contents
 
-- [🤖 AI & Autonomous Agents (256)](#ai-agents)
+- [🤖 AI & Autonomous Agents (257)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (36)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (164)](#ui-generative-ux)
@@ -108,12 +108,12 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (193)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (720)](#devtools-terminal)
+- [🛠️ Developer Tooling & Terminal Utilities (722)](#devtools-terminal)
 - [💡 Ready-to-Remix Products & Self-Hosted Apps (78)](#ready-to-remix)
 
 ---
 
-## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(256)`
+## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(257)`
 
 > *Agent frameworks, LLM orchestrators, local inference runtimes, multi-agent swarms, and AI coding assistants.*
 
@@ -133,7 +133,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[google/ax](https://github.com/google/ax)** | `Multi-Agent Coordination & Execution` | `Go` | Agent Executor (AX) is Google's open agentic orchestration runtime | *Remix with headless browser for end-to-end task automation* |
 | **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** | `Multi-Agent Coordination & Execution` | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, | *Remix with headless browser for end-to-end task automation* |
 | **[labring/sealos](https://github.com/labring/sealos)** | `Multi-Agent Coordination & Execution` | `Go` | Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations. | *Remix with headless browser for end-to-end task automation* |
-| **[ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel)** | `Local LLM Inference Runtime` | `Go` | AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative wi | *Power an on-premise private AI assistant* |
+| **[ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel)** | `Local LLM Inference Runtime` | `Go` | AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse | *Power an on-premise private AI assistant* |
 | **[openberth/openberth](https://github.com/openberth/openberth)** | `Autonomous Agent / LLM Runtime` | `Go` | Self-hosted deployment platform. Give it code, get a live HTTPS URL. Supports Node.js, Python, Go, and static sites. Every    deployment runs sandboxed in gVisor. Three static Go binaries, zero runtim | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[hypermodeinc/modus](https://github.com/hypermodeinc/modus)** | `Multi-Agent Coordination & Execution` | `Go` | modus: a framework for building agentic flows powered by WebAssembly | *Remix with headless browser for end-to-end task automation* |
 | **[bomfather/minefield](https://github.com/bomfather/minefield)** | `Autonomous Agent / LLM Runtime` | `Go` | Graphing SBOM's Fast. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -309,6 +309,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)** | `Multi-Agent Coordination & Execution` | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift. | *Remix with headless browser for end-to-end task automation* |
 | **[johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)** | `Multi-Agent Coordination & Execution` | `Swift` | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp | *Remix with headless browser for end-to-end task automation* |
 | **[singe/tidcli](https://github.com/singe/tidcli)** | `Autonomous Agent / LLM Runtime` | `Swift` | A simple touchID prompt'er for use in shell scripts. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
+| **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Let's use AI to Earn! | *Remix with headless browser for end-to-end task automation* |
 | **[cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems. | *Remix with headless browser for end-to-end task automation* |
 | **[CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agentic ASPM, the open source Snyk alternative. A full security audit in one command | *Remix with headless browser for end-to-end task automation* |
 | **[cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs. | *Remix with headless browser for end-to-end task automation* |
@@ -889,7 +890,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[gravitational/teleport](https://github.com/gravitational/teleport)** | `Security, SIP & Audit Protection` | `Go` | The easiest, and most secure way to access and protect all of your infrastructure. | *Integrate into compliance SaaS for automated audit reports* |
 | **[aquasecurity/starboard](https://github.com/aquasecurity/starboard)** | `Security, SIP & Audit Protection` | `Go` | Superseded by https://github.com/aquasecurity/trivy-operator | *Integrate into compliance SaaS for automated audit reports* |
 | **[seashell/drago](https://github.com/seashell/drago)** | `Security, SIP & Audit Protection` | `Go` | ☁️ Securely connect anything with WireGuard® and manage all your networks from a single place. | *Integrate into compliance SaaS for automated audit reports* |
-| **[liamg/traitor](https://github.com/liamg/traitor)** | `Security, SIP & Audit Protection` | `Go` | :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, pwnkit, dirty pipe, +w docker.sock | *Integrate into compliance SaaS for automated audit reports* |
+| **[liamg/traitor](https://github.com/liamg/traitor)** | `Security, SIP & Audit Protection` | `Go` | :arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock | *Integrate into compliance SaaS for automated audit reports* |
 | **[gitleaks/gitleaks](https://github.com/gitleaks/gitleaks)** | `Security, SIP & Audit Protection` | `Go` | Find secrets with Gitleaks 🔑 | *Integrate into compliance SaaS for automated audit reports* |
 | **[aquasecurity/tracee](https://github.com/aquasecurity/tracee)** | `Security, SIP & Audit Protection` | `Go` | Linux Runtime Security and Forensics using eBPF | *Integrate into compliance SaaS for automated audit reports* |
 | **[slackhq/nebula](https://github.com/slackhq/nebula)** | `Security, SIP & Audit Protection` | `Go` | A scalable overlay networking tool with a focus on performance, simplicity and security | *Integrate into compliance SaaS for automated audit reports* |
@@ -1150,7 +1151,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(720)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(722)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1282,7 +1283,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[taypo/multipass-images](https://github.com/taypo/multipass-images)** | `Developer Productivity & Tooling` | `HCL` | My custom multipass images for local development and testing use | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[phil-opp/blog_os](https://github.com/phil-opp/blog_os)** | `Developer Productivity & Tooling` | `HTML` | Writing an OS in Rust | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[thoughtspot/pdom](https://github.com/thoughtspot/pdom)** | `Developer Productivity & Tooling` | `HTML` | Multithreaded DOM is possible. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[IonicaBizau/git-stats](https://github.com/IonicaBizau/git-stats)** | `Developer Productivity & Tooling` | `HTML` | 🍀 Local git statistics including GitHub-like contributions calendars. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[IonicaBizau/git-stats](https://github.com/IonicaBizau/git-stats)** | `Developer Productivity & Tooling` | `HTML` | 🍀 Local git statistics with GitHub-like calendars. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[re-data/re-data](https://github.com/re-data/re-data)** | `Developer Productivity & Tooling` | `HTML` | re_data - fix data issues before your users & CEO would discover them 😊 | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[ira-design/ira-illustrations](https://github.com/ira-design/ira-illustrations)** | `Developer Productivity & Tooling` | `HTML` | Build your own amazing illustrations | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[smaranjitghose/awesome-portfolio-websites](https://github.com/smaranjitghose/awesome-portfolio-websites)** | `Developer Productivity & Tooling` | `HTML` | A community maintained open source project aimed at making a personal portfolio for researchers, developers, and analysts simple, fast, and less cumbersome. We make sure you have a full-fledged websit | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1436,6 +1437,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[younginnovations/nepal-locallevel-map](https://github.com/younginnovations/nepal-locallevel-map)** | `Developer Productivity & Tooling` | `Others` | Local level map data of Nepal | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[fpereiro/backendlore](https://github.com/fpereiro/backendlore)** | `Developer Productivity & Tooling` | `Others` | How I write backends | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[anaibol/awesome-serverless](https://github.com/anaibol/awesome-serverless)** | `Developer Productivity & Tooling` | `Others` | :cloud: A curated list of awesome services, solutions and resources for serverless / nobackend applications. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[chrisoprea/laravel-polyglot](https://github.com/chrisoprea/laravel-polyglot)** | `Developer Productivity & Tooling` | `PHP` | Move a Laravel monolith to Laravel Go and Laravel Rust one operation at a time, behind protobuf contracts, with canaries, shadow comparison and fallbacks. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[laravel/boost](https://github.com/laravel/boost)** | `Developer Productivity & Tooling` | `PHP` | Laravel-focused MCP server for augmenting your AI powered local development experience. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[Sti3bas/laravel-scout-array-driver](https://github.com/Sti3bas/laravel-scout-array-driver)** | `Developer Productivity & Tooling` | `PHP` | Array driver for Laravel Scout | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[benbjurstrom/otpz](https://github.com/benbjurstrom/otpz)** | `Developer Productivity & Tooling` | `PHP` | 🔒 First Factor One-Time Passwords for Laravel (Passwordless OTP Login) | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1575,6 +1577,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[frictionlessdata/tableschema-php](https://github.com/frictionlessdata/tableschema-php)** | `Developer Productivity & Tooling` | `PHP` | A php library for working with Table Schema. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[younginnovations/aidstream](https://github.com/younginnovations/aidstream)** | `Developer Productivity & Tooling` | `PHP` | AidStream is a platform for small and medium size NGOs to publish their aid data in IATI standard. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[curl/trurl](https://github.com/curl/trurl)** | `Developer Productivity & Tooling` | `Perl` | a command line tool for URL parsing and manipulation. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[google-research/harness2](https://github.com/google-research/harness2)** | `Developer Productivity & Tooling` | `Python` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lucasforster1108-boop/oracle-snatch](https://github.com/lucasforster1108-boop/oracle-snatch)** | `Developer Productivity & Tooling` | `Python` | Keep asking OCI for a free-tier A1.Flex ARM instance until capacity shows up. One Python file, official API only. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[PetarV-/deepmersion](https://github.com/PetarV-/deepmersion)** | `Developer Productivity & Tooling` | `Python` | own your surroundings | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |

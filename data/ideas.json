@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1771,
+  "total_repos_covered": 1774,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -255,13 +255,21 @@
       "id": "slot_mcp_protocol",
       "name": "Model Context Protocol (MCP) & Agent Skills",
       "icon": "\ud83d\udd0c",
-      "count": 15,
+      "count": 16,
       "repos": [
         {
           "full_name": "career-ops-hq/career-ops",
           "url": "https://github.com/career-ops-hq/career-ops",
           "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie",
           "language": "JavaScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "yikart/AiToEarn",
+          "url": "https://github.com/yikart/AiToEarn",
+          "description": "Let's use AI to Earn!",
+          "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -1492,7 +1500,7 @@
         {
           "full_name": "ENTERPILOT/GoModel",
           "url": "https://github.com/ENTERPILOT/GoModel",
-          "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative wi",
+          "description": "AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse",
           "language": "Go",
           "role": "Local LLM Inference Runtime",
           "category_id": "ai-agents"
@@ -3191,7 +3199,7 @@
       "id": "slot_laravel_core",
       "name": "Laravel Ecosystem, Starters & Packages",
       "icon": "\ud83e\uddf1",
-      "count": 184,
+      "count": 185,
       "repos": [
         {
           "full_name": "getartisanflow/wireflow",
@@ -3414,6 +3422,14 @@
           "url": "https://github.com/chiraggude/awesome-laravel",
           "description": "A curated list of bookmarks, packages, tutorials, videos and other cool resources from the Laravel ecosystem",
           "language": "Others",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "chrisoprea/laravel-polyglot",
+          "url": "https://github.com/chrisoprea/laravel-polyglot",
+          "description": "Move a Laravel monolith to Laravel Go and Laravel Rust one operation at a time, behind protobuf contracts, with canaries, shadow comparison and fallbacks.",
+          "language": "PHP",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -9487,7 +9503,7 @@
       "id": "slot_docker_sandbox",
       "name": "Docker, Unikernels, MicroVMs & Container Runtimes",
       "icon": "\ud83d\udce6",
-      "count": 66,
+      "count": 67,
       "repos": [
         {
           "full_name": "project-copacetic/copacetic",
@@ -9946,6 +9962,14 @@
           "category_id": "devops-infra"
         },
         {
+          "full_name": "liamg/traitor",
+          "url": "https://github.com/liamg/traitor",
+          "description": ":arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock",
+          "language": "Go",
+          "role": "Security, SIP & Audit Protection",
+          "category_id": "security-privacy"
+        },
+        {
           "full_name": "lima-vm/sshocker",
           "url": "https://github.com/lima-vm/sshocker",
           "description": "ssh + reverse sshfs + port forwarder, in Docker-like CLI (predecessor of Lima)",
@@ -10215,7 +10239,7 @@
       "id": "slot_app_security",
       "name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
       "icon": "\ud83d\udee1\ufe0f",
-      "count": 47,
+      "count": 46,
       "repos": [
         {
           "full_name": "cerberauth/vulnapi",
@@ -10464,14 +10488,6 @@
           "language": "TypeScript",
           "role": "Fullstack SaaS Boilerplate",
           "category_id": "saas-starters"
-        },
-        {
-          "full_name": "liamg/traitor",
-          "url": "https://github.com/liamg/traitor",
-          "description": ":arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, pwnkit, dirty pipe, +w docker.sock",
-          "language": "Go",
-          "role": "Security, SIP & Audit Protection",
-          "category_id": "security-privacy"
         },
         {
           "full_name": "qeeqbox/social-analyzer",
@@ -11183,7 +11199,7 @@
       "id": "slot_macos_linux",
       "name": "macOS, Linux Kernel, System Utilities & Hardware",
       "icon": "\ud83c\udf4e",
-      "count": 43,
+      "count": 44,
       "repos": [
         {
           "full_name": "canonical/multipass",
@@ -11498,6 +11514,14 @@
           "category_id": "devtools-terminal"
         },
         {
+          "full_name": "nfzerox/macOSOniPad",
+          "url": "https://github.com/nfzerox/macOSOniPad",
+          "description": "Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
+          "language": "Python",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
           "full_name": "omacom/omarchy",
           "url": "https://github.com/omacom/omarchy",
           "description": "Beautiful, Modern & Opinionated Linux",
@@ -11610,6 +11634,14 @@
           "category_id": "apis-automation"
         },
         {
+          "full_name": "IonicaBizau/git-stats",
+          "url": "https://github.com/IonicaBizau/git-stats",
+          "description": "\ud83c\udf40 Local git statistics with GitHub-like calendars.",
+          "language": "HTML",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
           "full_name": "521xueweihan/HelloGitHub",
           "url": "https://github.com/521xueweihan/HelloGitHub",
           "description": ":octocat: \u5206\u4eab GitHub \u4e0a\u6709\u8da3\u3001\u5165\u95e8\u7ea7\u7684\u5f00\u6e90\u9879\u76ee\u3002Share interesting, entry-level open source projects on GitHub.",
@@ -11656,14 +11688,6 @@
           "language": "Go",
           "role": "Security, SIP & Audit Protection",
           "category_id": "security-privacy"
-        },
-        {
-          "full_name": "IonicaBizau/git-stats",
-          "url": "https://github.com/IonicaBizau/git-stats",
-          "description": "\ud83c\udf40 Local git statistics including GitHub-like contributions calendars.",
-          "language": "HTML",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
         },
         {
           "full_name": "miekg/gitopper",
@@ -14528,7 +14552,7 @@
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 47,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -14630,13 +14654,13 @@
       "monetization": "$29/developer/mo team governance subscription.",
       "primary_slot_name": "Model Context Protocol (MCP) & Agent Skills",
       "primary_slot_icon": "\ud83d\udd0c",
-      "primary_repo_count": 15,
+      "primary_repo_count": 16,
       "slot_details": [
         {
           "slot_id": "slot_mcp_protocol",
           "slot_name": "Model Context Protocol (MCP) & Agent Skills",
           "slot_icon": "\ud83d\udd0c",
-          "total_alternatives": 15,
+          "total_alternatives": 16,
           "default_repo": {
             "full_name": "career-ops-hq/career-ops",
             "url": "https://github.com/career-ops-hq/career-ops",
@@ -14786,7 +14810,7 @@
           "slot_id": "slot_docker_sandbox",
           "slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
           "slot_icon": "\ud83d\udce6",
-          "total_alternatives": 66,
+          "total_alternatives": 67,
           "default_repo": {
             "full_name": "project-copacetic/copacetic",
             "url": "https://github.com/project-copacetic/copacetic",
@@ -14884,7 +14908,7 @@
           "default_repo": {
             "full_name": "ENTERPILOT/GoModel",
             "url": "https://github.com/ENTERPILOT/GoModel",
-            "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative wi",
+            "description": "AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse",
             "language": "Go",
             "role": "Local LLM Inference Runtime",
             "category_id": "ai-agents"
@@ -14908,7 +14932,7 @@
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 47,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -15199,7 +15223,7 @@
           "slot_id": "slot_laravel_core",
           "slot_name": "Laravel Ecosystem, Starters & Packages",
           "slot_icon": "\ud83e\uddf1",
-          "total_alternatives": 184,
+          "total_alternatives": 185,
           "default_repo": {
             "full_name": "getartisanflow/wireflow",
             "url": "https://github.com/getartisanflow/wireflow",
@@ -15240,13 +15264,13 @@
       "monetization": "$149 one-time developer boilerplate or agency starter kit.",
       "primary_slot_name": "Laravel Ecosystem, Starters & Packages",
       "primary_slot_icon": "\ud83e\uddf1",
-      "primary_repo_count": 184,
+      "primary_repo_count": 185,
       "slot_details": [
         {
           "slot_id": "slot_laravel_core",
           "slot_name": "Laravel Ecosystem, Starters & Packages",
           "slot_icon": "\ud83e\uddf1",
-          "total_alternatives": 184,
+          "total_alternatives": 185,
           "default_repo": {
             "full_name": "getartisanflow/wireflow",
             "url": "https://github.com/getartisanflow/wireflow",
@@ -16071,7 +16095,7 @@
           "default_repo": {
             "full_name": "ENTERPILOT/GoModel",
             "url": "https://github.com/ENTERPILOT/GoModel",
-            "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative wi",
+            "description": "AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse",
             "language": "Go",
             "role": "Local LLM Inference Runtime",
             "category_id": "ai-agents"
@@ -16114,7 +16138,7 @@
           "slot_id": "slot_docker_sandbox",
           "slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
           "slot_icon": "\ud83d\udce6",
-          "total_alternatives": 66,
+          "total_alternatives": 67,
           "default_repo": {
             "full_name": "project-copacetic/copacetic",
             "url": "https://github.com/project-copacetic/copacetic",
@@ -16155,13 +16179,13 @@
       "monetization": "$249/mo DevSecOps automated patching & AI code sandbox API.",
       "primary_slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
       "primary_slot_icon": "\ud83d\udce6",
-      "primary_repo_count": 66,
+      "primary_repo_count": 67,
       "slot_details": [
         {
           "slot_id": "slot_docker_sandbox",
           "slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
           "slot_icon": "\ud83d\udce6",
-          "total_alternatives": 66,
+          "total_alternatives": 67,
           "default_repo": {
             "full_name": "project-copacetic/copacetic",
             "url": "https://github.com/project-copacetic/copacetic",
@@ -16175,7 +16199,7 @@
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 47,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -16277,13 +16301,13 @@
       "monetization": "$199/mo automated security & compliance readiness suite.",
       "primary_slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
       "primary_slot_icon": "\ud83d\udee1\ufe0f",
-      "primary_repo_count": 47,
+      "primary_repo_count": 46,
       "slot_details": [
         {
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 47,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -16372,7 +16396,7 @@
           "slot_id": "slot_docker_sandbox",
           "slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
           "slot_icon": "\ud83d\udce6",
-          "total_alternatives": 66,
+          "total_alternatives": 67,
           "default_repo": {
             "full_name": "project-copacetic/copacetic",
             "url": "https://github.com/project-copacetic/copacetic",
@@ -16399,13 +16423,13 @@
       "monetization": "$29 pro power-user system utility bundle.",
       "primary_slot_name": "macOS, Linux Kernel, System Utilities & Hardware",
       "primary_slot_icon": "\ud83c\udf4e",
-      "primary_repo_count": 43,
+      "primary_repo_count": 44,
       "slot_details": [
         {
           "slot_id": "slot_macos_linux",
           "slot_name": "macOS, Linux Kernel, System Utilities & Hardware",
           "slot_icon": "\ud83c\udf4e",
-          "total_alternatives": 43,
+          "total_alternatives": 44,
           "default_repo": {
             "full_name": "canonical/multipass",
             "url": "https://github.com/canonical/multipass",
@@ -16602,7 +16626,7 @@
           "slot_id": "slot_laravel_core",
           "slot_name": "Laravel Ecosystem, Starters & Packages",
           "slot_icon": "\ud83e\uddf1",
-          "total_alternatives": 184,
+          "total_alternatives": 185,
           "default_repo": {
             "full_name": "getartisanflow/wireflow",
             "url": "https://github.com/getartisanflow/wireflow",
@@ -16616,7 +16640,7 @@
           "slot_id": "slot_docker_sandbox",
           "slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
           "slot_icon": "\ud83d\udce6",
-          "total_alternatives": 66,
+          "total_alternatives": 67,
           "default_repo": {
             "full_name": "project-copacetic/copacetic",
             "url": "https://github.com/project-copacetic/copacetic",
@@ -16724,7 +16748,7 @@
           "slot_id": "slot_docker_sandbox",
           "slot_name": "Docker, Unikernels, MicroVMs & Container Runtimes",
           "slot_icon": "\ud83d\udce6",
-          "total_alternatives": 66,
+          "total_alternatives": 67,
           "default_repo": {
             "full_name": "project-copacetic/copacetic",
             "url": "https://github.com/project-copacetic/copacetic",

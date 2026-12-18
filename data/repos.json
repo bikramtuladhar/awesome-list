@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:17:39.898230+00:00",
-  "total_count": 1771,
+  "generated_at": "2026-12-18T05:44:17.828473+00:00",
+  "total_count": 1774,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -2291,9 +2291,11 @@
       "name": "GoModel",
       "full_name": "ENTERPILOT/GoModel",
       "url": "https://github.com/ENTERPILOT/GoModel",
-      "description": "AI gateway / AI control plane / AI proxy written in Go. Unified OpenAI-compatible and Anthropic-compatible API for OpenAI, Anthropic, Gemini, Groq, xAI, Ollama, vLLM and more. A LiteLLM alternative wi",
+      "description": "AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse",
       "language": "Go",
       "topics": [
+        "agents",
+        "ai-agents",
         "go",
         "golang",
         "llm",
@@ -6413,10 +6415,12 @@
       "name": "traitor",
       "full_name": "liamg/traitor",
       "url": "https://github.com/liamg/traitor",
-      "description": ":arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, pwnkit, dirty pipe, +w docker.sock",
+      "description": ":arrow_up: :skull_and_crossbones: :fire: Automatic Linux privesc via exploitation of low-hanging fruit e.g. gtfobins, dirty wrap, +w docker.sock",
       "language": "Go",
       "topics": [
-        "security-tools"
+        "hacking",
+        "pentesting",
+        "redteam"
       ],
       "category_id": "security-privacy",
       "role": "Security, SIP & Audit Protection",
@@ -7517,10 +7521,12 @@
       "name": "git-stats",
       "full_name": "IonicaBizau/git-stats",
       "url": "https://github.com/IonicaBizau/git-stats",
-      "description": "\ud83c\udf40 Local git statistics including GitHub-like contributions calendars.",
+      "description": "\ud83c\udf40 Local git statistics with GitHub-like calendars.",
       "language": "HTML",
       "topics": [
-        "hacktoberfest",
+        "cli",
+        "git",
+        "nodejs",
         "statistics"
       ],
       "category_id": "devtools-terminal",
@@ -13330,6 +13336,26 @@
       ]
     },
     {
+      "id": "chrisoprea-laravel-polyglot",
+      "name": "laravel-polyglot",
+      "full_name": "chrisoprea/laravel-polyglot",
+      "url": "https://github.com/chrisoprea/laravel-polyglot",
+      "description": "Move a Laravel monolith to Laravel Go and Laravel Rust one operation at a time, behind protobuf contracts, with canaries, shadow comparison and fallbacks.",
+      "language": "PHP",
+      "topics": [
+        "go",
+        "laravel",
+        "php",
+        "rust"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "getartisanflow-wireflow",
       "name": "wireflow",
       "full_name": "getartisanflow/wireflow",
@@ -17444,6 +17470,23 @@
       "remix_ideas": [
         "Re-skin and adapt for specialized vertical industries",
         "Add AI copilot layer to open-source business apps"
+      ]
+    },
+    {
+      "id": "nfzerox-macosonipad",
+      "name": "macOSOniPad",
+      "full_name": "nfzerox/macOSOniPad",
+      "url": "https://github.com/nfzerox/macOSOniPad",
+      "description": "Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
+      "language": "Python",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {
@@ -26785,6 +26828,26 @@
       "remix_ideas": [
         "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "yikart-aitoearn",
+      "name": "AiToEarn",
+      "full_name": "yikart/AiToEarn",
+      "url": "https://github.com/yikart/AiToEarn",
+      "description": "Let's use AI to Earn!",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "dsh-plugin",
+        "mcp",
+        "mcp-server"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
       ]
     },
     {
