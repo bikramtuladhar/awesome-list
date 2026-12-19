@@ -366,6 +366,7 @@
 
 ## agents 
 
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 - [pingdotgg/t3code](https://github.com/pingdotgg/t3code) - The best way to control Claude Code, Codex and more from any computer or phone
 - [oblien/openship](https://github.com/oblien/openship) - Self-hosted deployment platform
@@ -402,6 +403,9 @@
 
 ## ai 
 
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [thePM001/AEP-agent-element-protocol](https://github.com/thePM001/AEP-agent-element-protocol) - AEP (Agent Element Protocol) v2.9 | Deterministic zero-trust total control and governance protocol for AI agents. | Reduce hallucinations to zero through architecture in all constrained domains of app
 - [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) - 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG
 - [unslothai/unsloth](https://github.com/unslothai/unsloth) - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
@@ -504,6 +508,7 @@
 
 ## ai-agents 
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) - Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 - [cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail) - Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.
 - [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) - Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda
@@ -730,6 +735,7 @@
 
 ## automation 
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 - [darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent) - 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval,
 - [moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI) - CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️
@@ -1042,6 +1048,7 @@
 
 ## claude-code 
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An
 - [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) - Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
@@ -1077,6 +1084,8 @@
 
 ## cli 
 
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
 - [cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail) - Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
@@ -1343,6 +1352,7 @@
 
 ## cybersecurity 
 
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 - [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) - Hunt down social media accounts by username across social networks
 - [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) - Comfortably monitor your network traffic 🕵️‍♂️
 - [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) - Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.
@@ -2140,6 +2150,7 @@
 
 ## go 
 
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.
 - [chrisoprea/laravel-polyglot](https://github.com/chrisoprea/laravel-polyglot) - Move a Laravel monolith to Laravel Go and Laravel Rust one operation at a time, behind protobuf contracts, with canaries, shadow comparison and fallbacks.
 - [px0-ai/px0](https://github.com/px0-ai/px0) - px0 is a review workbench and speed-first IDE built for AI-generated code. It turns your browser into a zero-latency console with native Git and GitHub integrations, instant search across massive code
 - [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) - AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse
@@ -2224,6 +2235,7 @@
 
 ## golang 
 
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.
 - [sandialabs/wiretap](https://github.com/sandialabs/wiretap) - Wiretap is a transparent, VPN-like proxy server that tunnels traffic via WireGuard and requires no special privileges to run.
 - [spicetify/cli](https://github.com/spicetify/cli) - Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux.
 - [labring/sealos](https://github.com/labring/sealos) - Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.
@@ -2391,6 +2403,7 @@
 
 ## hacking 
 
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 - [e-m-b-a/emba](https://github.com/e-m-b-a/emba) - EMBA - The firmware security analyzer
 - [kac89/vulnrepo](https://github.com/kac89/vulnrepo) - VULNRΞPO - Free vulnerability report generator and repository, end-to-end encrypted! Templates of issues, CWE,CVE,MITRE ATT&CK,PCI DSS, import Nmap/Nessus/Burp/OpenVAS/Bugcrowd/Trivy, Jira export, TXT
 - [Fadi002/unshackle](https://github.com/Fadi002/unshackle) - Open-source tool to bypass windows and linux passwords from bootable usb
@@ -3220,6 +3233,8 @@
 
 ## llm 
 
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) - Open-source plugin for designing and reviewing software with agents
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents
 - [google/mantis](https://github.com/google/mantis) - A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.
@@ -3950,6 +3965,8 @@
 
 ## others 
 
+- [JulioJPinto/trench-coat-gpu](https://github.com/JulioJPinto/trench-coat-gpu) - Zero GPUs. Qwen2.5-0.5B-Instruct on 12 Cloudflare Durable Objects.
+- [anthropics/rattle](https://github.com/anthropics/rattle) - 
 - [nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad) - Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.
 - [cloudflare/cloudflare-os](https://github.com/cloudflare/cloudflare-os) - Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.
 - [PostHog/tastelab](https://github.com/PostHog/tastelab) - Interactive design, motion, and UI copy calibration server for humans and AI coding agents
@@ -4739,6 +4756,7 @@
 
 ## productivity 
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) - Experience-Driven Black-Box Cost Control for Coding Agents
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [furybee/chrome-tab-modifier](https://github.com/furybee/chrome-tab-modifier) - Tabee: rename, re-icon, pin, group and mute Chrome tabs automatically with URL rules. Free and open source.
@@ -5182,6 +5200,7 @@
 
 ## rust 
 
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [chrisoprea/laravel-polyglot](https://github.com/chrisoprea/laravel-polyglot) - Move a Laravel monolith to Laravel Go and Laravel Rust one operation at a time, behind protobuf contracts, with canaries, shadow comparison and fallbacks.
 - [jakub-lipinski/oxidize-for-laravel](https://github.com/jakub-lipinski/oxidize-for-laravel) - Run a Laravel PHP app and a Laravel Rust app on one domain, with shared sessions, auth and queues. Move routes to Rust one at a time.
 - [xerj-org/xerj](https://github.com/xerj-org/xerj) - AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory a
@@ -5262,6 +5281,7 @@
 
 ## security 
 
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) - Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 - [google/mantis](https://github.com/google/mantis) - A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.
 - [aquasecurity/trivy](https://github.com/aquasecurity/trivy) - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
@@ -5838,6 +5858,7 @@
 
 ## tui 
 
+- [unstablebuild/rune](https://github.com/unstablebuild/rune) - a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.
 - [maria-rcks/t1code](https://github.com/maria-rcks/t1code) - T3Code, but in your terminal
 - [antoniorodr/cronboard](https://github.com/antoniorodr/cronboard) - A terminal-based dashboard for managing cron jobs locally and on servers.
 - [termkit/gama](https://github.com/termkit/gama) - Manage your GitHub Actions from Terminal with great UI 🧪

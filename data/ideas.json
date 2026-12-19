@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1774,
+  "total_repos_covered": 1779,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -391,7 +391,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 96,
+      "count": 97,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -646,6 +646,14 @@
           "url": "https://github.com/daytonaio/daytona",
           "description": "Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code",
           "language": "Others",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "erkamyaman/sleepytoken",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "language": "Rust",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -2325,7 +2333,7 @@
           "full_name": "LibrePhotos/librephotos",
           "url": "https://github.com/LibrePhotos/librephotos",
           "description": "A self-hosted open source photo management service.",
-          "language": "Python",
+          "language": "TypeScript",
           "role": "Forkable Product Archetype",
           "category_id": "ready-to-remix"
         },
@@ -7037,7 +7045,7 @@
           "full_name": "supabase/etl",
           "url": "https://github.com/supabase/etl",
           "description": "A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary.",
-          "language": "Rust",
+          "language": "Others",
           "role": "Data Persistence & State Management",
           "category_id": "data-storage-cache"
         },
@@ -9135,7 +9143,7 @@
       "id": "slot_terraform_iac",
       "name": "Terraform, Proxmox, IaC & Server Provisioning",
       "icon": "\ud83c\udfd7\ufe0f",
-      "count": 45,
+      "count": 46,
       "repos": [
         {
           "full_name": "bregman-arie/devops-exercises",
@@ -9440,6 +9448,14 @@
           "language": "HCL",
           "role": "Infrastructure & Execution Sandbox",
           "category_id": "devops-infra"
+        },
+        {
+          "full_name": "JulioJPinto/trench-coat-gpu",
+          "url": "https://github.com/JulioJPinto/trench-coat-gpu",
+          "description": "Zero GPUs. Qwen2.5-0.5B-Instruct on 12 Cloudflare Durable Objects.",
+          "language": "JavaScript",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
         },
         {
           "full_name": "jwhited/wgsd",
@@ -10239,7 +10255,7 @@
       "id": "slot_app_security",
       "name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
       "icon": "\ud83d\udee1\ufe0f",
-      "count": 46,
+      "count": 47,
       "repos": [
         {
           "full_name": "cerberauth/vulnapi",
@@ -10304,6 +10320,14 @@
           "language": "Python",
           "role": "Security, SIP & Audit Protection",
           "category_id": "security-privacy"
+        },
+        {
+          "full_name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "description": "The #1 Open Source Pentest Harness",
+          "language": "TypeScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
         },
         {
           "full_name": "smicallef/spiderfoot",
@@ -10615,7 +10639,7 @@
       "id": "slot_terminal_tui",
       "name": "Modern Terminals, Web Shells & TUI Dashboards",
       "icon": "\u2328\ufe0f",
-      "count": 72,
+      "count": 73,
       "repos": [
         {
           "full_name": "Slackadays/Clipboard",
@@ -10829,6 +10853,14 @@
           "full_name": "termkit/gama",
           "url": "https://github.com/termkit/gama",
           "description": "Manage your GitHub Actions from Terminal with great UI \ud83e\uddea",
+          "language": "Go",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "unstablebuild/rune",
+          "url": "https://github.com/unstablebuild/rune",
+          "description": "a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.",
           "language": "Go",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -11125,7 +11157,7 @@
           "full_name": "bikramtuladhar/task-mon",
           "url": "https://github.com/bikramtuladhar/task-mon",
           "description": "CLI to execute commands and log results to healthchecks.io",
-          "language": "Rust",
+          "language": "Others",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -12487,7 +12519,7 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 38,
+      "count": 39,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
@@ -12773,6 +12805,14 @@
           "full_name": "Wilfred/difftastic",
           "url": "https://github.com/Wilfred/difftastic",
           "description": "a structural diff that understands syntax \ud83d\udfe5\ud83d\udfe9",
+          "language": "Rust",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle",
+          "description": "",
           "language": "Rust",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -14552,7 +14592,7 @@
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 46,
+          "total_alternatives": 47,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -14715,13 +14755,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 96,
+      "primary_repo_count": 97,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 96,
+          "total_alternatives": 97,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",
@@ -14932,7 +14972,7 @@
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 46,
+          "total_alternatives": 47,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -15786,7 +15826,7 @@
           "slot_id": "slot_terraform_iac",
           "slot_name": "Terraform, Proxmox, IaC & Server Provisioning",
           "slot_icon": "\ud83c\udfd7\ufe0f",
-          "total_alternatives": 45,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "bregman-arie/devops-exercises",
             "url": "https://github.com/bregman-arie/devops-exercises",
@@ -15847,7 +15887,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 38,
+          "total_alternatives": 39,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16118,13 +16158,13 @@
       "monetization": "$59/mo indie cloud control panel (Coolify / Terraform Cloud alternative).",
       "primary_slot_name": "Terraform, Proxmox, IaC & Server Provisioning",
       "primary_slot_icon": "\ud83c\udfd7\ufe0f",
-      "primary_repo_count": 45,
+      "primary_repo_count": 46,
       "slot_details": [
         {
           "slot_id": "slot_terraform_iac",
           "slot_name": "Terraform, Proxmox, IaC & Server Provisioning",
           "slot_icon": "\ud83c\udfd7\ufe0f",
-          "total_alternatives": 45,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "bregman-arie/devops-exercises",
             "url": "https://github.com/bregman-arie/devops-exercises",
@@ -16199,7 +16239,7 @@
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 46,
+          "total_alternatives": 47,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -16213,7 +16253,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 38,
+          "total_alternatives": 39,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16301,13 +16341,13 @@
       "monetization": "$199/mo automated security & compliance readiness suite.",
       "primary_slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
       "primary_slot_icon": "\ud83d\udee1\ufe0f",
-      "primary_repo_count": 46,
+      "primary_repo_count": 47,
       "slot_details": [
         {
           "slot_id": "slot_app_security",
           "slot_name": "Cybersecurity, Pentesting, Bot Defense & Auditing",
           "slot_icon": "\ud83d\udee1\ufe0f",
-          "total_alternatives": 46,
+          "total_alternatives": 47,
           "default_repo": {
             "full_name": "cerberauth/vulnapi",
             "url": "https://github.com/cerberauth/vulnapi",
@@ -16362,13 +16402,13 @@
       "monetization": "$15/seat/mo cloud bastion & pair-debugging workspace.",
       "primary_slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
       "primary_slot_icon": "\u2328\ufe0f",
-      "primary_repo_count": 72,
+      "primary_repo_count": 73,
       "slot_details": [
         {
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 72,
+          "total_alternatives": 73,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",
@@ -16443,7 +16483,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 38,
+          "total_alternatives": 39,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16457,7 +16497,7 @@
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 72,
+          "total_alternatives": 73,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",
@@ -16504,7 +16544,7 @@
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 72,
+          "total_alternatives": 73,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",
@@ -16565,7 +16605,7 @@
           "slot_id": "slot_terraform_iac",
           "slot_name": "Terraform, Proxmox, IaC & Server Provisioning",
           "slot_icon": "\ud83c\udfd7\ufe0f",
-          "total_alternatives": 45,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "bregman-arie/devops-exercises",
             "url": "https://github.com/bregman-arie/devops-exercises",
@@ -16728,13 +16768,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 38,
+      "primary_repo_count": 39,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 38,
+          "total_alternatives": 39,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16945,7 +16985,7 @@
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 72,
+          "total_alternatives": 73,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",

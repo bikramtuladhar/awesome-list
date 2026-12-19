@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T05:44:17.828473+00:00",
-  "total_count": 1774,
+  "generated_at": "2026-12-19T05:33:57.329375+00:00",
+  "total_count": 1779,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -2138,6 +2138,27 @@
       "role": "Infrastructure & Execution Sandbox",
       "remix_ideas": [
         "Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "unstablebuild-rune",
+      "name": "rune",
+      "full_name": "unstablebuild/rune",
+      "url": "https://github.com/unstablebuild/rune",
+      "description": "a fast, GPU-accelerated, full-featured IDE and terminal multiplexer, suitable both for automatic and manual programming.",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "cli",
+        "go",
+        "golang",
+        "tui"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
@@ -8293,6 +8314,23 @@
       ]
     },
     {
+      "id": "juliojpinto-trench-coat-gpu",
+      "name": "trench-coat-gpu",
+      "full_name": "JulioJPinto/trench-coat-gpu",
+      "url": "https://github.com/JulioJPinto/trench-coat-gpu",
+      "description": "Zero GPUs. Qwen2.5-0.5B-Instruct on 12 Cloudflare Durable Objects.",
+      "language": "JavaScript",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "cloudflare-security-audit-skill",
       "name": "security-audit-skill",
       "full_name": "cloudflare/security-audit-skill",
@@ -12098,6 +12136,24 @@
       ]
     },
     {
+      "id": "supabase-etl",
+      "name": "etl",
+      "full_name": "supabase/etl",
+      "url": "https://github.com/supabase/etl",
+      "description": "A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary.",
+      "language": "Others",
+      "topics": [
+        "postgresql",
+        "rust"
+      ],
+      "category_id": "data-storage-cache",
+      "role": "Data Persistence & State Management",
+      "remix_ideas": [
+        "Combine this Data Persistence & State Management with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "summitroute-aws_breaking_changes",
       "name": "aws_breaking_changes",
       "full_name": "SummitRoute/aws_breaking_changes",
@@ -12255,6 +12311,23 @@
       "remix_ideas": [
         "Remix with headless browser for end-to-end task automation",
         "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
+      "id": "bikramtuladhar-task-mon",
+      "name": "task-mon",
+      "full_name": "bikramtuladhar/task-mon",
+      "url": "https://github.com/bikramtuladhar/task-mon",
+      "description": "CLI to execute commands and log results to healthchecks.io",
+      "language": "Others",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {
@@ -21376,25 +21449,6 @@
       ]
     },
     {
-      "id": "librephotos-librephotos",
-      "name": "librephotos",
-      "full_name": "LibrePhotos/librephotos",
-      "url": "https://github.com/LibrePhotos/librephotos",
-      "description": "A self-hosted open source photo management service.",
-      "language": "Python",
-      "topics": [
-        "django",
-        "machine-learning",
-        "python"
-      ],
-      "category_id": "ready-to-remix",
-      "role": "Forkable Product Archetype",
-      "remix_ideas": [
-        "Combine this Forkable Product Archetype with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "quru-qis",
       "name": "qis",
       "full_name": "quru/qis",
@@ -22595,6 +22649,47 @@
       ]
     },
     {
+      "id": "anthropics-rattle",
+      "name": "rattle",
+      "full_name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "language": "Rust",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "erkamyaman-sleepytoken",
+      "name": "sleepytoken",
+      "full_name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "automation",
+        "claude-code",
+        "cli",
+        "llm",
+        "productivity",
+        "rust"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
       "id": "posthog-tastelab",
       "name": "tastelab",
       "full_name": "PostHog/tastelab",
@@ -23405,24 +23500,6 @@
       ]
     },
     {
-      "id": "supabase-etl",
-      "name": "etl",
-      "full_name": "supabase/etl",
-      "url": "https://github.com/supabase/etl",
-      "description": "A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary.",
-      "language": "Rust",
-      "topics": [
-        "postgresql",
-        "rust"
-      ],
-      "category_id": "data-storage-cache",
-      "role": "Data Persistence & State Management",
-      "remix_ideas": [
-        "Combine this Data Persistence & State Management with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "tellerops-teller",
       "name": "teller",
       "full_name": "tellerops/teller",
@@ -23773,23 +23850,6 @@
       "topics": [
         "cli",
         "monitoring"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
-      "id": "bikramtuladhar-task-mon",
-      "name": "task-mon",
-      "full_name": "bikramtuladhar/task-mon",
-      "url": "https://github.com/bikramtuladhar/task-mon",
-      "description": "CLI to execute commands and log results to healthchecks.io",
-      "language": "Rust",
-      "topics": [
-        "others"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -26828,6 +26888,28 @@
       "remix_ideas": [
         "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "openhackai-openhack",
+      "name": "OpenHack",
+      "full_name": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "security"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
       ]
     },
     {
@@ -31329,6 +31411,25 @@
       "role": "Developer Productivity & Tooling",
       "remix_ideas": [
         "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "librephotos-librephotos",
+      "name": "librephotos",
+      "full_name": "LibrePhotos/librephotos",
+      "url": "https://github.com/LibrePhotos/librephotos",
+      "description": "A self-hosted open source photo management service.",
+      "language": "TypeScript",
+      "topics": [
+        "django",
+        "machine-learning",
+        "python"
+      ],
+      "category_id": "ready-to-remix",
+      "role": "Forkable Product Archetype",
+      "remix_ideas": [
+        "Combine this Forkable Product Archetype with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
