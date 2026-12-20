@@ -14,7 +14,7 @@
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **21 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **8 repos** |
 | 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **16 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **97 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **98 repos** |
 | 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **12 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **27 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **64 repos** |
@@ -41,7 +41,7 @@
 | 28 | **[Self-Healing Container Patcher & Unikernel Sandbox Cloud](#idea-28)** | `Containers & Sandboxes` | 📦 Docker, Unikernels, MicroVMs & Container Runtimes | **67 repos** |
 | 29 | **[Zero-Instrumentation eBPF Observability & Privacy Analytics Suite](#idea-29)** | `Observability & Telemetry` | 📈 Observability, eBPF Telemetry, Logs & Analytics | **23 repos** |
 | 30 | **[Continuous API Pentesting, Bot Firewall & SOC2 Audit Appliance](#idea-30)** | `Cybersecurity & Compliance` | 🛡️ Cybersecurity, Pentesting, Bot Defense & Auditing | **47 repos** |
-| 31 | **[Collaborative Browser Terminal Workbench & TUI Command Center](#idea-31)** | `Terminal & CLI Power Tools` | ⌨️ Modern Terminals, Web Shells & TUI Dashboards | **73 repos** |
+| 31 | **[Collaborative Browser Terminal Workbench & TUI Command Center](#idea-31)** | `Terminal & CLI Power Tools` | ⌨️ Modern Terminals, Web Shells & TUI Dashboards | **72 repos** |
 | 32 | **[Apple Silicon / Linux Hardware Telemetry & Embedded AI Lab](#idea-32)** | `Systems, OS & Embedded` | 🍎 macOS, Linux Kernel, System Utilities & Hardware | **44 repos** |
 | 33 | **[Local GitHub Actions Runner, Code Quality & Polyglot Compiler Suite](#idea-33)** | `Developer Productivity` | 🛠️ Git Workflows, Compilers, Linters & Dev Productivity | **37 repos** |
 | 34 | **[One-Click Self-Hosted Business & Household Cloud Appliance](#idea-34)** | `Self-Hosted Products` | 🏠 Turn-Key Self-Hosted Apps, Media & Productivity | **23 repos** |
@@ -181,12 +181,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (97 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+92 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (98 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+93 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (4 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit)
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (16 options):** [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`automatisch/automatisch`](https://github.com/automatisch/automatisch), [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect) *(+11 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 97 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 98 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -209,6 +209,7 @@
 | **[johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)** | `Swift` | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp |
 | **[mem0ai/mem0](https://github.com/mem0ai/mem0)** | `Python` | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. |
 | **[metalbear-co/mirrord](https://github.com/metalbear-co/mirrord)** | `Rust` | Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic. |
+| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | `Python` | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
 | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | `Python` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
 | **[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)** | `TypeScript` | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
 | **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** | `TypeScript` | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. |
@@ -2083,12 +2084,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (73 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+68 more swappable options below)*
+- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (72 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+67 more swappable options below)*
 - **🛠️ Git Workflows, Compilers, Linters & Dev Productivity (37 options):** [`lindell/multi-gitter`](https://github.com/lindell/multi-gitter), [`usebruno/bruno`](https://github.com/usebruno/bruno), [`artzub/GitHubVisualizer`](https://github.com/artzub/GitHubVisualizer), [`garden-io/garden`](https://github.com/garden-io/garden), [`px0-ai/px0`](https://github.com/px0-ai/px0) *(+32 more swappable options below)*
 - **📦 Docker, Unikernels, MicroVMs & Container Runtimes (67 options):** [`project-copacetic/copacetic`](https://github.com/project-copacetic/copacetic), [`anchore/grype`](https://github.com/anchore/grype), [`clemcer/LoggiFly`](https://github.com/clemcer/LoggiFly), [`containrrr/watchtower`](https://github.com/containrrr/watchtower), [`Cyber-Duck/php-fpm-laravel`](https://github.com/Cyber-Duck/php-fpm-laravel) *(+62 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 73 Swappable Repositories for ⌨️ Modern Terminals, Web Shells & TUI Dashboards</b></summary>
+<summary><b>📦 View all 72 Swappable Repositories for ⌨️ Modern Terminals, Web Shells & TUI Dashboards</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -2128,7 +2129,6 @@
 | **[charmbracelet/gum](https://github.com/charmbracelet/gum)** | `Go` | A tool for glamorous shell scripts 🎀 |
 | **[dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible)** | `Shell` | 📖 A collection of pure bash alternatives to external processes. |
 | **[jessfraz/dockerfiles](https://github.com/jessfraz/dockerfiles)** | `Dockerfile` | Various Dockerfiles I use on the desktop and on servers. |
-| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | `Python` | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
 | **[pls-rs/pls](https://github.com/pls-rs/pls)** | `Rust` | pls is a prettier and powerful ls(1) for the pros, designed to spark joy. |
 | **[yassinebenaid/bunster](https://github.com/yassinebenaid/bunster)** | `Go` | Compile shell scripts to static binaries. |
 | **[maria-rcks/t1code](https://github.com/maria-rcks/t1code)** | `TypeScript` | T3Code, but in your terminal |
@@ -2156,7 +2156,7 @@
 | **[TimeToogo/tunshell](https://github.com/TimeToogo/tunshell)** | `Rust` | Remote shell into ephemeral environments 🐚 🦀 |
 | **[TomWright/dasel](https://github.com/TomWright/dasel)** | `Go` | Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV. |
 | **[vitonsky/arrival-time](https://github.com/vitonsky/arrival-time)** | `TypeScript` | Simple and powerful progress time estimation (ETA) for JavaScript |
-| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Others` | CLI to execute commands and log results to healthchecks.io |
+| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Rust` | CLI to execute commands and log results to healthchecks.io |
 | **[charmbracelet/freeze](https://github.com/charmbracelet/freeze)** | `Go` | Generate images of code and terminal output 📸 |
 | **[ChrisBuilds/terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects)** | `Python` | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. |
 | **[crunchprank/dig-dug](https://github.com/crunchprank/dig-dug)** | `Shell` | Mass / Batch domain dig to .CSV bash script |
@@ -2182,7 +2182,7 @@
 
 - **🍎 macOS, Linux Kernel, System Utilities & Hardware (44 options):** [`canonical/multipass`](https://github.com/canonical/multipass), [`codesenberg/bombardier`](https://github.com/codesenberg/bombardier), [`GitSquared/edex-ui`](https://github.com/GitSquared/edex-ui), [`GyulyVGC/sniffnet`](https://github.com/GyulyVGC/sniffnet), [`jlevy/the-art-of-command-line`](https://github.com/jlevy/the-art-of-command-line) *(+39 more swappable options below)*
 - **🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks (39 options):** [`adamritter/fastgron`](https://github.com/adamritter/fastgron), [`anomalyco/opencode-rune`](https://github.com/anomalyco/opencode-rune), [`anomalyco/psychoscript`](https://github.com/anomalyco/psychoscript), [`AnswerDotAI/gpu.cpp`](https://github.com/AnswerDotAI/gpu.cpp), [`aristocratos/btop`](https://github.com/aristocratos/btop) *(+34 more swappable options below)*
-- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (73 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+68 more swappable options below)*
+- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (72 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+67 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 44 Swappable Repositories for 🍎 macOS, Linux Kernel, System Utilities & Hardware</b></summary>
@@ -2206,10 +2206,10 @@
 | **[openrecall/openrecall](https://github.com/openrecall/openrecall)** | `Python` | OpenRecall is a fully open-source, privacy-first alternative to proprietary solutions like Microsoft's Windows Recall. With OpenRecall, you can easily access your digital history, enhancing your memor |
 | **[orbstack/orbstack](https://github.com/orbstack/orbstack)** | `Shell` | Fast, light, simple Docker containers & Linux machines |
 | **[Swordfish90/cool-retro-term](https://github.com/Swordfish90/cool-retro-term)** | `QML` | A good looking terminal emulator which mimics the old cathode display... |
-| **[derekross/omamobile](https://github.com/derekross/omamobile)** | `Shell` | Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress) |
 | **[FelixKratz/SketchyBar](https://github.com/FelixKratz/SketchyBar)** | `C` | A highly customizable macOS status bar replacement |
 | **[gvisor/gvisor](https://github.com/gvisor/gvisor)** | `Go` | Application Kernel for Containers |
 | **[lima-vm/lima](https://github.com/lima-vm/lima)** | `Go` | Linux virtual machines, with a focus on running containers |
+| **[omamobile/omamobile](https://github.com/omamobile/omamobile)** | `Shell` | Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress) |
 | **[openai/tart](https://github.com/openai/tart)** | `Swift` | macOS and Linux VMs on Apple Silicon to use in CI and other automations |
 | **[AsahiLinux/linux](https://github.com/AsahiLinux/linux)** | `C` | Linux kernel source tree |
 | **[bottlerocket-os/bottlerocket](https://github.com/bottlerocket-os/bottlerocket)** | `Rust` | An operating system designed for hosting containers |
@@ -2228,7 +2228,7 @@
 | **[hackclub/some-assembly-required](https://github.com/hackclub/some-assembly-required)** | `Assembly` | 📖 An approachable introduction to Assembly. |
 | **[hyperlight-dev/hyperlight](https://github.com/hyperlight-dev/hyperlight)** | `Rust` | Hyperlight is a lightweight Virtual Machine Manager (VMM) designed to be embedded within applications. It enables safe execution of untrusted code within micro virtual machines with very low latency a |
 | **[lxc/incus-os](https://github.com/lxc/incus-os)** | `Go` | Immutable Linux OS to run Incus |
-| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Python` | Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing. |
+| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Python` | Early developer preview of macOS Golden Gate 27 running natively (bare metal) on iPad Pro 11-inch (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and addition |
 | **[omacom/omarchy](https://github.com/omacom/omarchy)** | `Shell` | Beautiful, Modern & Opinionated Linux |
 | **[Overv/outrun](https://github.com/Overv/outrun)** | `Python` | Execute a local command using the processing power of another Linux machine. |
 | **[ReneLergner/WPinternals](https://github.com/ReneLergner/WPinternals)** | `C#` | Tool to unlock the bootloader and enable Root Access on Windows Phones |
@@ -2249,7 +2249,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🛠️ Git Workflows, Compilers, Linters & Dev Productivity (37 options):** [`lindell/multi-gitter`](https://github.com/lindell/multi-gitter), [`usebruno/bruno`](https://github.com/usebruno/bruno), [`artzub/GitHubVisualizer`](https://github.com/artzub/GitHubVisualizer), [`garden-io/garden`](https://github.com/garden-io/garden), [`px0-ai/px0`](https://github.com/px0-ai/px0) *(+32 more swappable options below)*
-- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (73 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+68 more swappable options below)*
+- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (72 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+67 more swappable options below)*
 - **💻 AI Coding Copilot, PR Review & Code Gen (12 options):** [`garrytan/gstack`](https://github.com/garrytan/gstack), [`pingdotgg/t3code`](https://github.com/pingdotgg/t3code), [`ruvnet/RuView`](https://github.com/ruvnet/RuView), [`onlook-dev/onlook`](https://github.com/onlook-dev/onlook), [`rtk-ai/rtk`](https://github.com/rtk-ai/rtk) *(+7 more swappable options below)*
 
 <details>
@@ -2710,7 +2710,7 @@
 
 - **📚 Architecture Playbooks, Engineering Guides & Reference Stacks (71 options):** [`64robots/nova-fields`](https://github.com/64robots/nova-fields), [`abeleinin/Metal-Puzzles`](https://github.com/abeleinin/Metal-Puzzles), [`aftertheflood/sparks`](https://github.com/aftertheflood/sparks), [`ALEEEHU/World-Simulator`](https://github.com/ALEEEHU/World-Simulator), [`basecamp/kamal`](https://github.com/basecamp/kamal) *(+66 more swappable options below)*
 - **📄 PDF, Document Processing & Knowledge Graphs (28 options):** [`iamgio/quarkdown`](https://github.com/iamgio/quarkdown), [`jackyzha0/quartz`](https://github.com/jackyzha0/quartz), [`logseq/logseq`](https://github.com/logseq/logseq), [`AppFlowy-IO/AppFlowy`](https://github.com/AppFlowy-IO/AppFlowy), [`avriq/signature-pdf`](https://github.com/avriq/signature-pdf) *(+23 more swappable options below)*
-- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (73 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+68 more swappable options below)*
+- **⌨️ Modern Terminals, Web Shells & TUI Dashboards (72 options):** [`Slackadays/Clipboard`](https://github.com/Slackadays/Clipboard), [`faressoft/terminalizer`](https://github.com/faressoft/terminalizer), [`withfig/autocomplete`](https://github.com/withfig/autocomplete), [`alebcay/awesome-shell`](https://github.com/alebcay/awesome-shell), [`barthr/redo`](https://github.com/barthr/redo) *(+67 more swappable options below)*
 
 <details>
 <summary><b>📦 View all 71 Swappable Repositories for 📚 Architecture Playbooks, Engineering Guides & Reference Stacks</b></summary>

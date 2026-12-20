@@ -391,7 +391,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 97,
+      "count": 98,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -542,6 +542,14 @@
           "url": "https://github.com/metalbear-co/mirrord",
           "description": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.",
           "language": "Rust",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -10639,7 +10647,7 @@
       "id": "slot_terminal_tui",
       "name": "Modern Terminals, Web Shells & TUI Dashboards",
       "icon": "\u2328\ufe0f",
-      "count": 73,
+      "count": 72,
       "repos": [
         {
           "full_name": "Slackadays/Clipboard",
@@ -10930,14 +10938,6 @@
           "category_id": "devops-infra"
         },
         {
-          "full_name": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-          "language": "Python",
-          "role": "Multi-Agent Coordination & Execution",
-          "category_id": "ai-agents"
-        },
-        {
           "full_name": "pls-rs/pls",
           "url": "https://github.com/pls-rs/pls",
           "description": "pls is a prettier and powerful ls(1) for the pros, designed to spark joy.",
@@ -11157,7 +11157,7 @@
           "full_name": "bikramtuladhar/task-mon",
           "url": "https://github.com/bikramtuladhar/task-mon",
           "description": "CLI to execute commands and log results to healthchecks.io",
-          "language": "Others",
+          "language": "Rust",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -11370,14 +11370,6 @@
           "category_id": "devtools-terminal"
         },
         {
-          "full_name": "derekross/omamobile",
-          "url": "https://github.com/derekross/omamobile",
-          "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
-          "language": "Shell",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
-        },
-        {
           "full_name": "FelixKratz/SketchyBar",
           "url": "https://github.com/FelixKratz/SketchyBar",
           "description": "A highly customizable macOS status bar replacement",
@@ -11400,6 +11392,14 @@
           "language": "Go",
           "role": "Infrastructure & Execution Sandbox",
           "category_id": "devops-infra"
+        },
+        {
+          "full_name": "omamobile/omamobile",
+          "url": "https://github.com/omamobile/omamobile",
+          "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
+          "language": "Shell",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
         },
         {
           "full_name": "openai/tart",
@@ -11548,7 +11548,7 @@
         {
           "full_name": "nfzerox/macOSOniPad",
           "url": "https://github.com/nfzerox/macOSOniPad",
-          "description": "Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
+          "description": "Early developer preview of macOS Golden Gate 27 running natively (bare metal) on iPad Pro 11-inch (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and addition",
           "language": "Python",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -14755,13 +14755,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 97,
+      "primary_repo_count": 98,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 97,
+          "total_alternatives": 98,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",
@@ -16402,13 +16402,13 @@
       "monetization": "$15/seat/mo cloud bastion & pair-debugging workspace.",
       "primary_slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
       "primary_slot_icon": "\u2328\ufe0f",
-      "primary_repo_count": 73,
+      "primary_repo_count": 72,
       "slot_details": [
         {
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 73,
+          "total_alternatives": 72,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",
@@ -16497,7 +16497,7 @@
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 73,
+          "total_alternatives": 72,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",
@@ -16544,7 +16544,7 @@
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 73,
+          "total_alternatives": 72,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",
@@ -16985,7 +16985,7 @@
           "slot_id": "slot_terminal_tui",
           "slot_name": "Modern Terminals, Web Shells & TUI Dashboards",
           "slot_icon": "\u2328\ufe0f",
-          "total_alternatives": 73,
+          "total_alternatives": 72,
           "default_repo": {
             "full_name": "Slackadays/Clipboard",
             "url": "https://github.com/Slackadays/Clipboard",

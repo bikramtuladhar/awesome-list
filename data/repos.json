@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:33:57.329375+00:00",
+  "generated_at": "2026-12-20T05:27:52.464751+00:00",
   "total_count": 1779,
   "repos": [
     {
@@ -12314,23 +12314,6 @@
       ]
     },
     {
-      "id": "bikramtuladhar-task-mon",
-      "name": "task-mon",
-      "full_name": "bikramtuladhar/task-mon",
-      "url": "https://github.com/bikramtuladhar/task-mon",
-      "description": "CLI to execute commands and log results to healthchecks.io",
-      "language": "Others",
-      "topics": [
-        "others"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "awesome-foss-awesome-sysadmin",
       "name": "awesome-sysadmin",
       "full_name": "awesome-foss/awesome-sysadmin",
@@ -17550,7 +17533,7 @@
       "name": "macOSOniPad",
       "full_name": "nfzerox/macOSOniPad",
       "url": "https://github.com/nfzerox/macOSOniPad",
-      "description": "Early developer preview of macOS Golden Gate 27 on iPad Pro (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and additional driver implementation are ongoing.",
+      "description": "Early developer preview of macOS Golden Gate 27 running natively (bare metal) on iPad Pro 11-inch (A12Z). Currently boots to macOS desktop with Metal acceleration and multi-touch. Bringup and addition",
       "language": "Python",
       "topics": [
         "others"
@@ -17803,18 +17786,16 @@
       "language": "Python",
       "topics": [
         "agent-skills",
+        "ai-agents",
         "artificial-intelligence",
         "automation",
-        "bot",
-        "command-line",
-        "data-science",
-        "dsh-plugin",
-        "golang",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills",
         "instagram",
-        "nlp",
+        "mcp-server",
         "osint",
         "python3",
-        "terminal",
         "twitter",
         "youtube"
       ],
@@ -23859,6 +23840,23 @@
       ]
     },
     {
+      "id": "bikramtuladhar-task-mon",
+      "name": "task-mon",
+      "full_name": "bikramtuladhar/task-mon",
+      "url": "https://github.com/bikramtuladhar/task-mon",
+      "description": "CLI to execute commands and log results to healthchecks.io",
+      "language": "Rust",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "openinterpreter-openinterpreter",
       "name": "openinterpreter",
       "full_name": "openinterpreter/openinterpreter",
@@ -25150,10 +25148,10 @@
       ]
     },
     {
-      "id": "derekross-omamobile",
+      "id": "omamobile-omamobile",
       "name": "omamobile",
-      "full_name": "derekross/omamobile",
-      "url": "https://github.com/derekross/omamobile",
+      "full_name": "omamobile/omamobile",
+      "url": "https://github.com/omamobile/omamobile",
       "description": "Omamobile: an independent community project running Omarchy on phones. Arch Linux ARM, Hyprland and Omarchy on a mainline kernel (work in progress)",
       "language": "Shell",
       "topics": [
@@ -32570,7 +32568,6 @@
       "topics": [
         "ai",
         "database",
-        "no-code",
         "postgresql",
         "rust",
         "tailwindcss"
