@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1779,
+  "total_repos_covered": 1780,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -391,7 +391,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 98,
+      "count": 99,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -526,6 +526,14 @@
           "url": "https://github.com/johnbean393/Sidekick",
           "description": "A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp",
           "language": "Swift",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "Leonxlnx/taste-skill",
+          "url": "https://github.com/Leonxlnx/taste-skill",
+          "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+          "language": "JavaScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -1813,7 +1821,7 @@
           "full_name": "openeverest/openeverest",
           "url": "https://github.com/openeverest/openeverest",
           "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th",
-          "language": "TypeScript",
+          "language": "Go",
           "role": "Autonomous Agent / LLM Runtime",
           "category_id": "ai-agents"
         },
@@ -8980,7 +8988,7 @@
         {
           "full_name": "welldone-cloud/aws-summarize-account-activity",
           "url": "https://github.com/welldone-cloud/aws-summarize-account-activity",
-          "description": "Analyzes CloudTrail data of a given AWS account and generates a summary of recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used.",
+          "description": "Analyzes CloudTrail data of a given AWS account and collects recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used.",
           "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -14755,13 +14763,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 98,
+      "primary_repo_count": 99,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 98,
+          "total_alternatives": 99,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",

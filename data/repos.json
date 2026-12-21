@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T05:27:52.464751+00:00",
-  "total_count": 1779,
+  "generated_at": "2026-12-21T06:01:28.814982+00:00",
+  "total_count": 1780,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -3063,6 +3063,25 @@
       "role": "Infrastructure & Execution Sandbox",
       "remix_ideas": [
         "Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "openeverest-openeverest",
+      "name": "openeverest",
+      "full_name": "openeverest/openeverest",
+      "url": "https://github.com/openeverest/openeverest",
+      "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th",
+      "language": "Go",
+      "topics": [
+        "kubernetes",
+        "llm",
+        "open-source"
+      ],
+      "category_id": "ai-agents",
+      "role": "Autonomous Agent / LLM Runtime",
+      "remix_ideas": [
+        "Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
@@ -8311,6 +8330,27 @@
       "remix_ideas": [
         "Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "leonxlnx-taste-skill",
+      "name": "taste-skill",
+      "full_name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "frontend",
+        "ui-design"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
       ]
     },
     {
@@ -19845,7 +19885,7 @@
       "name": "aws-summarize-account-activity",
       "full_name": "welldone-cloud/aws-summarize-account-activity",
       "url": "https://github.com/welldone-cloud/aws-summarize-account-activity",
-      "description": "Analyzes CloudTrail data of a given AWS account and generates a summary of recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used.",
+      "description": "Analyzes CloudTrail data of a given AWS account and collects recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used.",
       "language": "Python",
       "topics": [
         "others"
@@ -28530,25 +28570,6 @@
       "remix_ideas": [
         "Remix with headless browser for end-to-end task automation",
         "Combine with SaaS starter for specialized vertical agent"
-      ]
-    },
-    {
-      "id": "openeverest-openeverest",
-      "name": "openeverest",
-      "full_name": "openeverest/openeverest",
-      "url": "https://github.com/openeverest/openeverest",
-      "description": "OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th",
-      "language": "TypeScript",
-      "topics": [
-        "kubernetes",
-        "llm",
-        "open-source"
-      ],
-      "category_id": "ai-agents",
-      "role": "Autonomous Agent / LLM Runtime",
-      "remix_ideas": [
-        "Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {

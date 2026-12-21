@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,779 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,780 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -14,7 +14,7 @@
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **21 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **8 repos** |
 | 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **16 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **98 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **99 repos** |
 | 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **12 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **27 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **64 repos** |
@@ -181,12 +181,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (98 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+93 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (99 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+94 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (4 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit)
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (16 options):** [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`automatisch/automatisch`](https://github.com/automatisch/automatisch), [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect) *(+11 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 98 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 99 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -207,6 +207,7 @@
 | **[Infisical/infisical](https://github.com/Infisical/infisical)** | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. |
 | **[johannesjo/parallel-code](https://github.com/johannesjo/parallel-code)** | `TypeScript` | Run Claude Code, Codex, Copilot and other agent CLIs in parallel worktrees, then check what each one did before you merge. |
 | **[johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)** | `Swift` | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp |
+| **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** | `JavaScript` | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages |
 | **[mem0ai/mem0](https://github.com/mem0ai/mem0)** | `Python` | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. |
 | **[metalbear-co/mirrord](https://github.com/metalbear-co/mirrord)** | `Rust` | Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic. |
 | **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | `Python` | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
@@ -436,7 +437,7 @@
 | **[microsoft/markitdown](https://github.com/microsoft/markitdown)** | `Python` | Python tool for converting files and office documents to Markdown. |
 | **[microsoft/TypeChat](https://github.com/microsoft/TypeChat)** | `JavaScript` | TypeChat is a library that makes it easy to build natural language interfaces using types. |
 | **[mpociot/llamero](https://github.com/mpociot/llamero)** | `JavaScript` | A GUI application to easily try out Facebook's LLaMA models. |
-| **[openeverest/openeverest](https://github.com/openeverest/openeverest)** | `TypeScript` | OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th |
+| **[openeverest/openeverest](https://github.com/openeverest/openeverest)** | `Go` | OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th |
 | **[protectai/vulnhuntr](https://github.com/protectai/vulnhuntr)** | `Python` | Zero shot vulnerability discovery using LLMs |
 | **[pytorch/torchchat](https://github.com/pytorch/torchchat)** | `Python` | Run PyTorch LLMs locally on servers, desktop and mobile |
 | **[qualcomm/GenieX](https://github.com/qualcomm/GenieX)** | `Go` | Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code |
@@ -1769,7 +1770,7 @@
 | **[ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)** | `HTML` | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Cla |
 | **[vmware-archive/octant](https://github.com/vmware-archive/octant)** | `Go` | Highly extensible platform for developers to better understand the complexity of Kubernetes clusters. |
 | **[vmware-tanzu/kubeapps](https://github.com/vmware-tanzu/kubeapps)** | `Go` | A web-based UI for deploying and managing applications in Kubernetes clusters |
-| **[welldone-cloud/aws-summarize-account-activity](https://github.com/welldone-cloud/aws-summarize-account-activity)** | `Python` | Analyzes CloudTrail data of a given AWS account and generates a summary of recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used. |
+| **[welldone-cloud/aws-summarize-account-activity](https://github.com/welldone-cloud/aws-summarize-account-activity)** | `Python` | Analyzes CloudTrail data of a given AWS account and collects recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used. |
 | **[jobilla/laravel-cloud-native-utilities](https://github.com/jobilla/laravel-cloud-native-utilities)** | `PHP` | Open-source building block |
 | **[cdk8s-team/cdk8s](https://github.com/cdk8s-team/cdk8s)** | `JavaScript` | Define Kubernetes native apps and abstractions using object-oriented programming |
 | **[derailed/popeye](https://github.com/derailed/popeye)** | `Go` | 👀 A Kubernetes cluster resource sanitizer |

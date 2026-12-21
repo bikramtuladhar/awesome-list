@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,779 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,780 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,779-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,780-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1779-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1780-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--20-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--21-success.svg?style=flat-square)
 
 ---
 
@@ -100,7 +100,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ## 📑 Table of Contents
 
-- [🤖 AI & Autonomous Agents (259)](#ai-agents)
+- [🤖 AI & Autonomous Agents (260)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (36)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (164)](#ui-generative-ux)
@@ -113,7 +113,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ---
 
-## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(259)`
+## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(260)`
 
 > *Agent frameworks, LLM orchestrators, local inference runtimes, multi-agent swarms, and AI coding assistants.*
 
@@ -138,6 +138,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[hypermodeinc/modus](https://github.com/hypermodeinc/modus)** | `Multi-Agent Coordination & Execution` | `Go` | modus: a framework for building agentic flows powered by WebAssembly | *Remix with headless browser for end-to-end task automation* |
 | **[bomfather/minefield](https://github.com/bomfather/minefield)** | `Autonomous Agent / LLM Runtime` | `Go` | Graphing SBOM's Fast. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[netbirdio/netbird](https://github.com/netbirdio/netbird)** | `Multi-Agent Coordination & Execution` | `Go` | NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard® | *Remix with headless browser for end-to-end task automation* |
+| **[openeverest/openeverest](https://github.com/openeverest/openeverest)** | `Autonomous Agent / LLM Runtime` | `Go` | OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[qualcomm/GenieX](https://github.com/qualcomm/GenieX)** | `Autonomous Agent / LLM Runtime` | `Go` | Run frontier LLMs and VLMs locally on Qualcomm devices across NPU, GPU, and CPU with a few lines of code | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[shivasurya/code-pathfinder](https://github.com/shivasurya/code-pathfinder)** | `Multi-Agent Coordination & Execution` | `Go` | Static Code Analysis for security teams with Inter file taint analysis. Built for finding vulnerabilities, advanced structural search, derive insights and supports MCP | *Remix with headless browser for end-to-end task automation* |
 | **[clidey/whodb](https://github.com/clidey/whodb)** | `Multi-Agent Coordination & Execution` | `Go` | Where data access meets operational intelligence | *Remix with headless browser for end-to-end task automation* |
@@ -160,6 +161,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[Unstructured-IO/unstructured](https://github.com/Unstructured-IO/unstructured)** | `Autonomous Agent / LLM Runtime` | `HTML` | Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for transforming complex documents into clean, structured formats for language models.  Visit our website to | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[ToolJet/ToolJet](https://github.com/ToolJet/ToolJet)** | `Multi-Agent Coordination & Execution` | `HTML` | Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Cla | *Remix with headless browser for end-to-end task automation* |
 | **[kestra-io/kestra](https://github.com/kestra-io/kestra)** | `Multi-Agent Coordination & Execution` | `Java` | Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-version | *Remix with headless browser for end-to-end task automation* |
+| **[Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)** | `Multi-Agent Coordination & Execution` | `JavaScript` | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages | *Remix with headless browser for end-to-end task automation* |
 | **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | `Multi-Agent Coordination & Execution` | `JavaScript` | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | *Remix with headless browser for end-to-end task automation* |
 | **[tt-a1i/archify](https://github.com/tt-a1i/archify)** | `Multi-Agent Coordination & Execution` | `JavaScript` | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso | *Remix with headless browser for end-to-end task automation* |
 | **[darkzOGx/youtube-automation-agent](https://github.com/darkzOGx/youtube-automation-agent)** | `Multi-Agent Coordination & Execution` | `JavaScript` | 🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, | *Remix with headless browser for end-to-end task automation* |
@@ -238,7 +240,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[patched-codes/patchwork](https://github.com/patched-codes/patchwork)** | `Multi-Agent Coordination & Execution` | `Python` | Agentic AI framework for enterprise workflow automation. | *Remix with headless browser for end-to-end task automation* |
 | **[randombk/llm2sh](https://github.com/randombk/llm2sh)** | `Autonomous Agent / LLM Runtime` | `Python` | Ask GPT to run a command | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[AutoCodeRoverSG/auto-code-rover](https://github.com/AutoCodeRoverSG/auto-code-rover)** | `Autonomous Agent / LLM Runtime` | `Python` | A project structure aware autonomous software engineer aiming for autonomous program improvement. Resolved 37.3% tasks (pass@1) in SWE-bench lite and 46.2% tasks (pass@1) in SWE-bench verified with ea | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
-| **[welldone-cloud/aws-summarize-account-activity](https://github.com/welldone-cloud/aws-summarize-account-activity)** | `Multi-Agent Coordination & Execution` | `Python` | Analyzes CloudTrail data of a given AWS account and generates a summary of recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used. | *Remix with headless browser for end-to-end task automation* |
+| **[welldone-cloud/aws-summarize-account-activity](https://github.com/welldone-cloud/aws-summarize-account-activity)** | `Multi-Agent Coordination & Execution` | `Python` | Analyzes CloudTrail data of a given AWS account and collects recently active IAM principals, API calls they made, as well as regions, IP addresses and user agents they used. | *Remix with headless browser for end-to-end task automation* |
 | **[jiacai2050/shellgpt](https://github.com/jiacai2050/shellgpt)** | `Autonomous Agent / LLM Runtime` | `Python` | Chat with LLM in your terminal, be it shell generator, story teller, linux-terminal, etc. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[lavague-ai/LaVague](https://github.com/lavague-ai/LaVague)** | `Multi-Agent Coordination & Execution` | `Python` | Large Action Model framework to develop AI Web Agents | *Remix with headless browser for end-to-end task automation* |
 | **[Dataherald/dataherald](https://github.com/Dataherald/dataherald)** | `Autonomous Agent / LLM Runtime` | `Python` | Interact with your SQL database, Natural Language to SQL using LLMs | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -342,7 +344,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[transitive-bullshit/openai-realtime-api](https://github.com/transitive-bullshit/openai-realtime-api)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | TypeScript client for OpenAI's realtime voice API. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[yamadashy/repomix](https://github.com/yamadashy/repomix)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like C | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)** | `Multi-Agent Coordination & Execution` | `TypeScript` | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 | *Remix with headless browser for end-to-end task automation* |
-| **[openeverest/openeverest](https://github.com/openeverest/openeverest)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | OpenEverest is an open-source platform for automated database, storage and LLMs provisioning and management. It supports multiple technologies and can be hosted on any Kubernetes infrastructure, in th | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | Evolution API is an open-source WhatsApp integration API | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[RamiAwar/dataline](https://github.com/RamiAwar/dataline)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | Chat with your data - AI data analysis and visualization on CSV, Postgres, MySQL, Snowflake, SQLite... | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[cline/cline](https://github.com/cline/cline)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Autonomous coding agent as an SDK, IDE extension, or CLI assistant. | *Remix with headless browser for end-to-end task automation* |
