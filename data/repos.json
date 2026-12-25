@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:31:06.585266+00:00",
+  "generated_at": "2026-12-25T06:39:43.958642+00:00",
   "total_count": 1786,
   "repos": [
     {
@@ -12340,23 +12340,6 @@
       ]
     },
     {
-      "id": "bikramtuladhar-task-mon",
-      "name": "task-mon",
-      "full_name": "bikramtuladhar/task-mon",
-      "url": "https://github.com/bikramtuladhar/task-mon",
-      "description": "CLI to execute commands and log results to healthchecks.io",
-      "language": "Others",
-      "topics": [
-        "others"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "awesome-foss-awesome-sysadmin",
       "name": "awesome-sysadmin",
       "full_name": "awesome-foss/awesome-sysadmin",
@@ -17616,7 +17599,7 @@
       "name": "macOSOniPad",
       "full_name": "nfzerox/macOSOniPad",
       "url": "https://github.com/nfzerox/macOSOniPad",
-      "description": "Run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z).",
+      "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
       "language": "Python",
       "topics": [
         "others"
@@ -17869,12 +17852,12 @@
       "language": "Python",
       "topics": [
         "agent-skills",
-        "ai-agents",
+        "ai-agent",
         "artificial-intelligence",
         "automation",
-        "claude-code",
         "claude-code-skills",
         "claude-skills",
+        "dsh-plugin",
         "instagram",
         "mcp-server",
         "osint",
@@ -20370,7 +20353,7 @@
       "name": "litestar",
       "full_name": "litestar-org/litestar",
       "url": "https://github.com/litestar-org/litestar",
-      "description": "Light, flexible and extensible ASGI framework | Built to scale",
+      "description": "the light, flexible, and extensible ASGI framework built to scale",
       "language": "Python",
       "topics": [
         "api",
@@ -20661,7 +20644,6 @@
         "llm",
         "low-code",
         "mcp",
-        "nextjs",
         "no-code",
         "openai",
         "python",
@@ -23967,6 +23949,23 @@
       "topics": [
         "cli",
         "monitoring"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "bikramtuladhar-task-mon",
+      "name": "task-mon",
+      "full_name": "bikramtuladhar/task-mon",
+      "url": "https://github.com/bikramtuladhar/task-mon",
+      "description": "CLI to execute commands and log results to healthchecks.io",
+      "language": "Rust",
+      "topics": [
+        "others"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -31329,7 +31328,7 @@
       "name": "umbrel",
       "full_name": "getumbrel/umbrel",
       "url": "https://github.com/getumbrel/umbrel",
-      "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.",
+      "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.",
       "language": "TypeScript",
       "topics": [
         "bitcoin",

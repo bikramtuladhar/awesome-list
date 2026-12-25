@@ -13,8 +13,8 @@
 | :--- | :--- | :--- | :--- | :---: |
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **21 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **9 repos** |
-| 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **16 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **101 repos** |
+| 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **17 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **100 repos** |
 | 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **13 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **27 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **64 repos** |
@@ -142,18 +142,19 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🔌 Model Context Protocol (MCP) & Agent Skills (16 options):** [`career-ops-hq/career-ops`](https://github.com/career-ops-hq/career-ops), [`yikart/AiToEarn`](https://github.com/yikart/AiToEarn), [`doorlessai/explainer-video`](https://github.com/doorlessai/explainer-video), [`reactive-resume/reactive-resume`](https://github.com/reactive-resume/reactive-resume), [`alibaba/open-code-review`](https://github.com/alibaba/open-code-review) *(+11 more swappable options below)*
+- **🔌 Model Context Protocol (MCP) & Agent Skills (17 options):** [`career-ops-hq/career-ops`](https://github.com/career-ops-hq/career-ops), [`yikart/AiToEarn`](https://github.com/yikart/AiToEarn), [`doorlessai/explainer-video`](https://github.com/doorlessai/explainer-video), [`mvanhorn/last30days-skill`](https://github.com/mvanhorn/last30days-skill), [`reactive-resume/reactive-resume`](https://github.com/reactive-resume/reactive-resume) *(+12 more swappable options below)*
 - **🔐 Authentication, Passkeys, OIDC & Multi-Tenancy (5 options):** [`pocket-id/pocket-id`](https://github.com/pocket-id/pocket-id), [`supertokens/supertokens-core`](https://github.com/supertokens/supertokens-core), [`teamhanko/hanko`](https://github.com/teamhanko/hanko), [`kamax-matrix/mxisd`](https://github.com/kamax-matrix/mxisd), [`losfair/blueboat`](https://github.com/losfair/blueboat)
 - **🐘 PostgreSQL Extensions, Distributed SQL & Migrations (107 options):** [`prisma/orm`](https://github.com/prisma/orm), [`chartdb/chartdb`](https://github.com/chartdb/chartdb), [`directus/directus`](https://github.com/directus/directus), [`achristmascarl/rainfrog`](https://github.com/achristmascarl/rainfrog), [`drizzle-team/drizzle-orm`](https://github.com/drizzle-team/drizzle-orm) *(+102 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 16 Swappable Repositories for 🔌 Model Context Protocol (MCP) & Agent Skills</b></summary>
+<summary><b>📦 View all 17 Swappable Repositories for 🔌 Model Context Protocol (MCP) & Agent Skills</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
 | **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** | `JavaScript` | Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie |
 | **[yikart/AiToEarn](https://github.com/yikart/AiToEarn)** | `TypeScript` | Let's use AI to Earn! |
 | **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | `HTML` | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An |
+| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | `Python` | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
 | **[reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)** | `TypeScript` | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! |
 | **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, |
 | **[bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)** | `TypeScript` | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra |
@@ -182,12 +183,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (101 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+96 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (100 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+95 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (4 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit)
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (16 options):** [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`automatisch/automatisch`](https://github.com/automatisch/automatisch), [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect) *(+11 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 101 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 100 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -212,7 +213,6 @@
 | **[Makisuo/bark](https://github.com/Makisuo/bark)** | `TypeScript` | Bark Browser: an Arc-style browser for Mac with built-in ad blocking and agent control. Chromium pages, native UI. |
 | **[mem0ai/mem0](https://github.com/mem0ai/mem0)** | `Python` | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production. |
 | **[metalbear-co/mirrord](https://github.com/metalbear-co/mirrord)** | `Rust` | Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic. |
-| **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** | `Python` | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. |
 | **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | `Python` | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. |
 | **[siyuan-note/siyuan](https://github.com/siyuan-note/siyuan)** | `TypeScript` | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
 | **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** | `TypeScript` | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. |
@@ -1570,7 +1570,7 @@
 | **[fern-api/fern](https://github.com/fern-api/fern)** | `TypeScript` | Input OpenAPI. Output SDKs and Docs. |
 | **[getcronit/pylon](https://github.com/getcronit/pylon)** | `TypeScript` | Enables TypeScript developers to easily build GraphQL APIs |
 | **[gocopper/copper](https://github.com/gocopper/copper)** | `Go` | 🚀‏‏‎    ‎‏‏‎‏‏‎‎‎‎‎‎Copper is a Go toolkit complete with everything you need to build web apps. |
-| **[litestar-org/litestar](https://github.com/litestar-org/litestar)** | `Python` | Light, flexible and extensible ASGI framework \| Built to scale |
+| **[litestar-org/litestar](https://github.com/litestar-org/litestar)** | `Python` | the light, flexible, and extensible ASGI framework built to scale |
 | **[melehin/graphql-engine-arm64](https://github.com/melehin/graphql-engine-arm64)** | `Dockerfile` | Dockerfile for hasura/graphql-engine to run on arm64/aarch64 (tested on Nvidia Jetson Nano, Rpi4, Apple M1). |
 | **[muety/http2-serverpush-proxy](https://github.com/muety/http2-serverpush-proxy)** | `JavaScript` | A simple standalone reverse proxy that automatically enables server-push for assets related to a HTTP response. |
 | **[Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl)** | `Rust` | Hurl, run and test HTTP requests with plain text. |
@@ -1909,7 +1909,7 @@
 | **[dougcalobrisi/nested-github-runners-action](https://github.com/dougcalobrisi/nested-github-runners-action)** | `Shell` | GitHub Action to run multiple self-hosted runners in a hosted GitHub Runner |
 | **[eritislami/evobot](https://github.com/eritislami/evobot)** | `TypeScript` | 🤖 EvoBot is a Discord Music Bot built with TypeScript + Discord.js, includes Docker builds & localization in 20+ languages |
 | **[F1bonacc1/process-compose](https://github.com/F1bonacc1/process-compose)** | `Go` | Process Compose is a simple and flexible scheduler and orchestrator to manage non-containerized applications. |
-| **[getumbrel/umbrel](https://github.com/getumbrel/umbrel)** | `TypeScript` | An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store. |
+| **[getumbrel/umbrel](https://github.com/getumbrel/umbrel)** | `TypeScript` | An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store. |
 | **[GHJJ123/brainrotguard](https://github.com/GHJJ123/brainrotguard)** | `Python` | YouTube approval system for kids — parent approves via Telegram, kid watches via web UI |
 | **[glanceapp/glance](https://github.com/glanceapp/glance)** | `Go` | A self-hosted dashboard that puts all your feeds in one place |
 | **[GoogleContainerTools/distroless](https://github.com/GoogleContainerTools/distroless)** | `Starlark` | 🥑  Language focused docker images, minus the operating system. |
@@ -2162,7 +2162,7 @@
 | **[TimeToogo/tunshell](https://github.com/TimeToogo/tunshell)** | `Rust` | Remote shell into ephemeral environments 🐚 🦀 |
 | **[TomWright/dasel](https://github.com/TomWright/dasel)** | `Go` | Unified querying, transformation, and modification of JSON, TOML, YAML, XML, INI, HCL, KDL and CSV. |
 | **[vitonsky/arrival-time](https://github.com/vitonsky/arrival-time)** | `TypeScript` | Simple and powerful progress time estimation (ETA) for JavaScript |
-| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Others` | CLI to execute commands and log results to healthchecks.io |
+| **[bikramtuladhar/task-mon](https://github.com/bikramtuladhar/task-mon)** | `Rust` | CLI to execute commands and log results to healthchecks.io |
 | **[charmbracelet/freeze](https://github.com/charmbracelet/freeze)** | `Go` | Generate images of code and terminal output 📸 |
 | **[ChrisBuilds/terminaltexteffects](https://github.com/ChrisBuilds/terminaltexteffects)** | `Python` | TerminalTextEffects (TTE) is a terminal visual effects engine, application, and Python library. |
 | **[crunchprank/dig-dug](https://github.com/crunchprank/dig-dug)** | `Shell` | Mass / Batch domain dig to .CSV bash script |
@@ -2235,7 +2235,7 @@
 | **[hackclub/some-assembly-required](https://github.com/hackclub/some-assembly-required)** | `Assembly` | 📖 An approachable introduction to Assembly. |
 | **[hyperlight-dev/hyperlight](https://github.com/hyperlight-dev/hyperlight)** | `Rust` | Hyperlight is a lightweight Virtual Machine Manager (VMM) designed to be embedded within applications. It enables safe execution of untrusted code within micro virtual machines with very low latency a |
 | **[lxc/incus-os](https://github.com/lxc/incus-os)** | `Go` | Immutable Linux OS to run Incus |
-| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Python` | Run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). |
+| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. |
 | **[omacom/omarchy](https://github.com/omacom/omarchy)** | `Shell` | Beautiful, Modern & Opinionated Linux |
 | **[Overv/outrun](https://github.com/Overv/outrun)** | `Python` | Execute a local command using the processing power of another Linux machine. |
 | **[ReneLergner/WPinternals](https://github.com/ReneLergner/WPinternals)** | `C#` | Tool to unlock the bootloader and enable Root Access on Windows Phones |

@@ -263,7 +263,7 @@
       "id": "slot_mcp_protocol",
       "name": "Model Context Protocol (MCP) & Agent Skills",
       "icon": "\ud83d\udd0c",
-      "count": 16,
+      "count": 17,
       "repos": [
         {
           "full_name": "career-ops-hq/career-ops",
@@ -286,6 +286,14 @@
           "url": "https://github.com/doorlessai/explainer-video",
           "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code \u2014 $0 AI video cost. Skill for Claude Code, Codex, An",
           "language": "HTML",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill",
+          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+          "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -399,7 +407,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 101,
+      "count": 100,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -566,14 +574,6 @@
           "url": "https://github.com/metalbear-co/mirrord",
           "description": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.",
           "language": "Rust",
-          "role": "Multi-Agent Coordination & Execution",
-          "category_id": "ai-agents"
-        },
-        {
-          "full_name": "mvanhorn/last30days-skill",
-          "url": "https://github.com/mvanhorn/last30days-skill",
-          "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-          "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -7756,7 +7756,7 @@
         {
           "full_name": "litestar-org/litestar",
           "url": "https://github.com/litestar-org/litestar",
-          "description": "Light, flexible and extensible ASGI framework | Built to scale",
+          "description": "the light, flexible, and extensible ASGI framework built to scale",
           "language": "Python",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -9732,7 +9732,7 @@
         {
           "full_name": "getumbrel/umbrel",
           "url": "https://github.com/getumbrel/umbrel",
-          "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.",
+          "description": "An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.",
           "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -11205,7 +11205,7 @@
           "full_name": "bikramtuladhar/task-mon",
           "url": "https://github.com/bikramtuladhar/task-mon",
           "description": "CLI to execute commands and log results to healthchecks.io",
-          "language": "Others",
+          "language": "Rust",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -11604,7 +11604,7 @@
         {
           "full_name": "nfzerox/macOSOniPad",
           "url": "https://github.com/nfzerox/macOSOniPad",
-          "description": "Run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z).",
+          "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
           "language": "Python",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -14750,13 +14750,13 @@
       "monetization": "$29/developer/mo team governance subscription.",
       "primary_slot_name": "Model Context Protocol (MCP) & Agent Skills",
       "primary_slot_icon": "\ud83d\udd0c",
-      "primary_repo_count": 16,
+      "primary_repo_count": 17,
       "slot_details": [
         {
           "slot_id": "slot_mcp_protocol",
           "slot_name": "Model Context Protocol (MCP) & Agent Skills",
           "slot_icon": "\ud83d\udd0c",
-          "total_alternatives": 16,
+          "total_alternatives": 17,
           "default_repo": {
             "full_name": "career-ops-hq/career-ops",
             "url": "https://github.com/career-ops-hq/career-ops",
@@ -14811,13 +14811,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 101,
+      "primary_repo_count": 100,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 101,
+          "total_alternatives": 100,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",
