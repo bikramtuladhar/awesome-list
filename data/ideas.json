@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1786,
+  "total_repos_covered": 1801,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -263,13 +263,21 @@
       "id": "slot_mcp_protocol",
       "name": "Model Context Protocol (MCP) & Agent Skills",
       "icon": "\ud83d\udd0c",
-      "count": 17,
+      "count": 18,
       "repos": [
         {
           "full_name": "career-ops-hq/career-ops",
           "url": "https://github.com/career-ops-hq/career-ops",
           "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-frie",
           "language": "JavaScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "openartifactsai/open-artifacts",
+          "url": "https://github.com/openartifactsai/open-artifacts",
+          "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files \u2014 edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+          "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -407,7 +415,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 100,
+      "count": 104,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -578,6 +586,14 @@
           "category_id": "ai-agents"
         },
         {
+          "full_name": "michaelheina/threejs-cinematic-skill-for-agents",
+          "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+          "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+          "language": "JavaScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
           "full_name": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
@@ -590,6 +606,14 @@
           "url": "https://github.com/siyuan-note/siyuan",
           "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together \u5f00\u6e90\u3001\u9690\u79c1\u4f18\u5148\u3001\u81ea\u6258\u7ba1\u7684\u77e5\u8bc6\u5de5\u4f5c\u7a7a\u95f4\uff0c\u8ba9\u4eba\u4e0e\u667a\u80fd\u4f53\u5728\u6b64\u534f\u4f5c",
           "language": "TypeScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "StarKnightt/world-taste",
+          "url": "https://github.com/StarKnightt/world-taste",
+          "description": "Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.",
+          "language": "JavaScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -724,7 +748,7 @@
         {
           "full_name": "matheusmongarde/garimpo",
           "url": "https://github.com/matheusmongarde/garimpo",
-          "description": "Prospec\u00e7\u00e3o open source do Google Maps ao Pix: acha neg\u00f3cios no Maps, gera um site-pr\u00e9via com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda",
+          "description": "Prospec\u00e7\u00e3o no mundo inteiro, gr\u00e1tis e open source: acha neg\u00f3cios no Google Maps em qualquer pa\u00eds, gera um site com o nome de cada um, conversa no WhatsApp na l\u00edngua do cliente e cobra na moeda dele. E",
           "language": "TypeScript",
           "role": "Web Crawler & Extraction Engine",
           "category_id": "rag-data-ingestion"
@@ -1082,6 +1106,14 @@
           "category_id": "ai-agents"
         },
         {
+          "full_name": "niw/MobileAutomation",
+          "url": "https://github.com/niw/MobileAutomation",
+          "description": "An experimental project to run agent automation on iOS devices.",
+          "language": "Swift",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
           "full_name": "nlethetech/nepse-quant-terminal",
           "url": "https://github.com/nlethetech/nepse-quant-terminal",
           "description": "Terminal-based NEPSE quant trading dashboard with paper trading, backtesting, analytics, and AI agent support.",
@@ -1194,6 +1226,14 @@
           "category_id": "ai-agents"
         },
         {
+          "full_name": "xikhar/pixelcore",
+          "url": "https://github.com/xikhar/pixelcore",
+          "description": "An Agent Skill for making pixel art games and animations",
+          "language": "JavaScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
           "full_name": "yoheinakajima/ditto",
           "url": "https://github.com/yoheinakajima/ditto",
           "description": "the simplest self-building coding agent",
@@ -1215,7 +1255,7 @@
       "id": "slot_ai_coding",
       "name": "AI Coding Copilot, PR Review & Code Gen",
       "icon": "\ud83d\udcbb",
-      "count": 13,
+      "count": 15,
       "repos": [
         {
           "full_name": "garrytan/gstack",
@@ -1242,10 +1282,26 @@
           "category_id": "devtools-terminal"
         },
         {
+          "full_name": "aliburkayge/faceless-youtube-skill",
+          "url": "https://github.com/aliburkayge/faceless-youtube-skill",
+          "description": "Y\u00fczs\u00fcz uzun YouTube kanal\u0131 protokol\u00fc: Claude Code skill. Ni\u015f \u00f6l\u00e7\u00fcm\u00fc, rakip analizi, script, ses, kodla kurgu, denetim, kapak.",
+          "language": "Python",
+          "role": "Autonomous Agent / LLM Runtime",
+          "category_id": "ai-agents"
+        },
+        {
           "full_name": "Alisa0808/vox-director",
           "url": "https://github.com/Alisa0808/vox-director",
           "description": "Turn one topic into a finished Vox-style paper-collage explainer/ad video \u2014 automated end to end on Atlas Cloud + ffmpeg. An agent skill.",
           "language": "Python",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "gokayfem/shader-skills",
+          "url": "https://github.com/gokayfem/shader-skills",
+          "description": "Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader.",
+          "language": "GLSL",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
@@ -2071,7 +2127,7 @@
       "id": "slot_ml_training",
       "name": "Deep Learning, Fine-Tuning & ML Framework",
       "icon": "\ud83d\udd2c",
-      "count": 88,
+      "count": 89,
       "repos": [
         {
           "full_name": "tracel-ai/burn",
@@ -2236,7 +2292,7 @@
         {
           "full_name": "paperless-ngx/paperless-ngx",
           "url": "https://github.com/paperless-ngx/paperless-ngx",
-          "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
+          "description": "A community-supported open-source document management system: scan, index and archive all your documents",
           "language": "Python",
           "role": "Autonomous Agent / LLM Runtime",
           "category_id": "ai-agents"
@@ -2248,6 +2304,14 @@
           "language": "Rust",
           "role": "Data Ingestion & Retrieval (RAG)",
           "category_id": "rag-data-ingestion"
+        },
+        {
+          "full_name": "serengil/deepface",
+          "url": "https://github.com/serengil/deepface",
+          "description": "A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python",
+          "language": "Python",
+          "role": "Autonomous Agent / LLM Runtime",
+          "category_id": "ai-agents"
         },
         {
           "full_name": "Unstructured-IO/unstructured",
@@ -5719,7 +5783,7 @@
       "id": "slot_vue_svelte",
       "name": "Vue, Svelte & Reactive UI Frameworks",
       "icon": "\u2728",
-      "count": 41,
+      "count": 42,
       "repos": [
         {
           "full_name": "BuilderIO/mitosis",
@@ -5742,6 +5806,14 @@
           "url": "https://github.com/wailsapp/wails",
           "description": "Create beautiful applications using Go",
           "language": "Go",
+          "role": "UI & Presentation Layer",
+          "category_id": "ui-generative-ux"
+        },
+        {
+          "full_name": "barvian/number-flow",
+          "url": "https://github.com/barvian/number-flow",
+          "description": "An animated number component for React, Vue, Svelte, and TS/JS.",
+          "language": "TypeScript",
           "role": "UI & Presentation Layer",
           "category_id": "ui-generative-ux"
         },
@@ -6159,7 +6231,7 @@
       "id": "slot_mobile_cross",
       "name": "Mobile, iOS, Android & Cross-Platform Apps",
       "icon": "\ud83d\udcf1",
-      "count": 45,
+      "count": 46,
       "repos": [
         {
           "full_name": "noqa-ai/noqa",
@@ -6494,6 +6566,14 @@
           "url": "https://github.com/jwise/HoRNDIS",
           "description": "Android USB tethering driver for Mac OS X",
           "language": "C++",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "MacMirroring/MacMirroringApp",
+          "url": "https://github.com/MacMirroring/MacMirroringApp",
+          "description": "Your Mac. Your Rules. Use your Mac from your iPhone, iPad or Android phone.",
+          "language": "Swift",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -11647,7 +11727,7 @@
       "id": "slot_git_devtools",
       "name": "Git Workflows, Compilers, Linters & Dev Productivity",
       "icon": "\ud83d\udee0\ufe0f",
-      "count": 37,
+      "count": 38,
       "repos": [
         {
           "full_name": "lindell/multi-gitter",
@@ -11656,6 +11736,14 @@
           "language": "Go",
           "role": "Workflow & Webhook Automation",
           "category_id": "apis-automation"
+        },
+        {
+          "full_name": "sidwebworks/nit",
+          "url": "https://github.com/sidwebworks/nit",
+          "description": "Code review for power users: go to definition and search across the repository in any pull request, from the keyboard. Runs on your computer.",
+          "language": "Rust",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
         },
         {
           "full_name": "usebruno/bruno",
@@ -12575,13 +12663,21 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 39,
+      "count": 41,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
           "url": "https://github.com/adamritter/fastgron",
           "description": "High-performance JSON to GRON (greppable, flattened JSON) converter",
           "language": "C++",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "anomalyco/bloodshot",
+          "url": "https://github.com/anomalyco/bloodshot",
+          "description": "A code-first film studio written in Blood",
+          "language": "C",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -12685,6 +12781,14 @@
           "full_name": "e-dant/watcher",
           "url": "https://github.com/e-dant/watcher",
           "description": "Filesystem watcher. Works anywhere. Simple, efficient and friendly.",
+          "language": "C++",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "google/or-tools",
+          "url": "https://github.com/google/or-tools",
+          "description": "Google's Operations Research tools:",
           "language": "C++",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -13319,7 +13423,7 @@
       "id": "slot_js_ts_core",
       "name": "TypeScript / Node.js Runtime Utilities & SDKs",
       "icon": "\ud83d\udfe8",
-      "count": 89,
+      "count": 90,
       "repos": [
         {
           "full_name": "algolia/autocomplete",
@@ -14002,6 +14106,14 @@
           "category_id": "devtools-terminal"
         },
         {
+          "full_name": "powerboxemail/powerbox",
+          "url": "https://github.com/powerboxemail/powerbox",
+          "description": "",
+          "language": "TypeScript",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
           "full_name": "pshihn/sockly",
           "url": "https://github.com/pshihn/sockly",
           "description": "",
@@ -14039,7 +14151,7 @@
       "id": "slot_curated_playbooks",
       "name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
       "icon": "\ud83d\udcda",
-      "count": 71,
+      "count": 72,
       "repos": [
         {
           "full_name": "64robots/nova-fields",
@@ -14301,6 +14413,14 @@
           "full_name": "InterviewReady/system-design-resources",
           "url": "https://github.com/InterviewReady/system-design-resources",
           "description": "These are the best resources for System Design on the Internet",
+          "language": "Others",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "iplocate/ip-address-databases",
+          "url": "https://github.com/iplocate/ip-address-databases",
+          "description": "Free, daily-updated IP to Country & ASN databases and samples from www.iplocate.io",
           "language": "Others",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -14709,7 +14829,7 @@
           "slot_id": "slot_mobile_cross",
           "slot_name": "Mobile, iOS, Android & Cross-Platform Apps",
           "slot_icon": "\ud83d\udcf1",
-          "total_alternatives": 45,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "noqa-ai/noqa",
             "url": "https://github.com/noqa-ai/noqa",
@@ -14750,13 +14870,13 @@
       "monetization": "$29/developer/mo team governance subscription.",
       "primary_slot_name": "Model Context Protocol (MCP) & Agent Skills",
       "primary_slot_icon": "\ud83d\udd0c",
-      "primary_repo_count": 17,
+      "primary_repo_count": 18,
       "slot_details": [
         {
           "slot_id": "slot_mcp_protocol",
           "slot_name": "Model Context Protocol (MCP) & Agent Skills",
           "slot_icon": "\ud83d\udd0c",
-          "total_alternatives": 17,
+          "total_alternatives": 18,
           "default_repo": {
             "full_name": "career-ops-hq/career-ops",
             "url": "https://github.com/career-ops-hq/career-ops",
@@ -14811,13 +14931,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 100,
+      "primary_repo_count": 104,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 100,
+          "total_alternatives": 104,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",
@@ -14872,13 +14992,13 @@
       "monetization": "$15/repo/mo or $99/mo unlimited self-hosted team license.",
       "primary_slot_name": "AI Coding Copilot, PR Review & Code Gen",
       "primary_slot_icon": "\ud83d\udcbb",
-      "primary_repo_count": 13,
+      "primary_repo_count": 15,
       "slot_details": [
         {
           "slot_id": "slot_ai_coding",
           "slot_name": "AI Coding Copilot, PR Review & Code Gen",
           "slot_icon": "\ud83d\udcbb",
-          "total_alternatives": 13,
+          "total_alternatives": 15,
           "default_repo": {
             "full_name": "garrytan/gstack",
             "url": "https://github.com/garrytan/gstack",
@@ -14892,7 +15012,7 @@
           "slot_id": "slot_git_devtools",
           "slot_name": "Git Workflows, Compilers, Linters & Dev Productivity",
           "slot_icon": "\ud83d\udee0\ufe0f",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "lindell/multi-gitter",
             "url": "https://github.com/lindell/multi-gitter",
@@ -15055,13 +15175,13 @@
       "monetization": "$149/mo ML ops platform + compute markup.",
       "primary_slot_name": "Deep Learning, Fine-Tuning & ML Framework",
       "primary_slot_icon": "\ud83d\udd2c",
-      "primary_repo_count": 88,
+      "primary_repo_count": 89,
       "slot_details": [
         {
           "slot_id": "slot_ml_training",
           "slot_name": "Deep Learning, Fine-Tuning & ML Framework",
           "slot_icon": "\ud83d\udd2c",
-          "total_alternatives": 88,
+          "total_alternatives": 89,
           "default_repo": {
             "full_name": "tracel-ai/burn",
             "url": "https://github.com/tracel-ai/burn",
@@ -15272,7 +15392,7 @@
           "slot_id": "slot_vue_svelte",
           "slot_name": "Vue, Svelte & Reactive UI Frameworks",
           "slot_icon": "\u2728",
-          "total_alternatives": 41,
+          "total_alternatives": 42,
           "default_repo": {
             "full_name": "BuilderIO/mitosis",
             "url": "https://github.com/BuilderIO/mitosis",
@@ -15577,7 +15697,7 @@
           "slot_id": "slot_ai_coding",
           "slot_name": "AI Coding Copilot, PR Review & Code Gen",
           "slot_icon": "\ud83d\udcbb",
-          "total_alternatives": 13,
+          "total_alternatives": 15,
           "default_repo": {
             "full_name": "garrytan/gstack",
             "url": "https://github.com/garrytan/gstack",
@@ -15665,13 +15785,13 @@
       "monetization": "$12/seat/mo team collaboration SaaS.",
       "primary_slot_name": "Vue, Svelte & Reactive UI Frameworks",
       "primary_slot_icon": "\u2728",
-      "primary_repo_count": 41,
+      "primary_repo_count": 42,
       "slot_details": [
         {
           "slot_id": "slot_vue_svelte",
           "slot_name": "Vue, Svelte & Reactive UI Frameworks",
           "slot_icon": "\u2728",
-          "total_alternatives": 41,
+          "total_alternatives": 42,
           "default_repo": {
             "full_name": "BuilderIO/mitosis",
             "url": "https://github.com/BuilderIO/mitosis",
@@ -15746,7 +15866,7 @@
           "slot_id": "slot_js_ts_core",
           "slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
           "slot_icon": "\ud83d\udfe8",
-          "total_alternatives": 89,
+          "total_alternatives": 90,
           "default_repo": {
             "full_name": "algolia/autocomplete",
             "url": "https://github.com/algolia/autocomplete",
@@ -15787,13 +15907,13 @@
       "monetization": "$35/field-technician/mo B2B fleet subscription.",
       "primary_slot_name": "Mobile, iOS, Android & Cross-Platform Apps",
       "primary_slot_icon": "\ud83d\udcf1",
-      "primary_repo_count": 45,
+      "primary_repo_count": 46,
       "slot_details": [
         {
           "slot_id": "slot_mobile_cross",
           "slot_name": "Mobile, iOS, Android & Cross-Platform Apps",
           "slot_icon": "\ud83d\udcf1",
-          "total_alternatives": 45,
+          "total_alternatives": 46,
           "default_repo": {
             "full_name": "noqa-ai/noqa",
             "url": "https://github.com/noqa-ai/noqa",
@@ -15943,7 +16063,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 39,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16309,7 +16429,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 39,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16478,7 +16598,7 @@
           "slot_id": "slot_git_devtools",
           "slot_name": "Git Workflows, Compilers, Linters & Dev Productivity",
           "slot_icon": "\ud83d\udee0\ufe0f",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "lindell/multi-gitter",
             "url": "https://github.com/lindell/multi-gitter",
@@ -16539,7 +16659,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 39,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16580,13 +16700,13 @@
       "monetization": "$12/dev/mo velocity toolkit for engineering orgs.",
       "primary_slot_name": "Git Workflows, Compilers, Linters & Dev Productivity",
       "primary_slot_icon": "\ud83d\udee0\ufe0f",
-      "primary_repo_count": 37,
+      "primary_repo_count": 38,
       "slot_details": [
         {
           "slot_id": "slot_git_devtools",
           "slot_name": "Git Workflows, Compilers, Linters & Dev Productivity",
           "slot_icon": "\ud83d\udee0\ufe0f",
-          "total_alternatives": 37,
+          "total_alternatives": 38,
           "default_repo": {
             "full_name": "lindell/multi-gitter",
             "url": "https://github.com/lindell/multi-gitter",
@@ -16614,7 +16734,7 @@
           "slot_id": "slot_ai_coding",
           "slot_name": "AI Coding Copilot, PR Review & Code Gen",
           "slot_icon": "\ud83d\udcbb",
-          "total_alternatives": 13,
+          "total_alternatives": 15,
           "default_repo": {
             "full_name": "garrytan/gstack",
             "url": "https://github.com/garrytan/gstack",
@@ -16824,13 +16944,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 39,
+      "primary_repo_count": 41,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 39,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16905,7 +17025,7 @@
           "slot_id": "slot_ml_training",
           "slot_name": "Deep Learning, Fine-Tuning & ML Framework",
           "slot_icon": "\ud83d\udd2c",
-          "total_alternatives": 88,
+          "total_alternatives": 89,
           "default_repo": {
             "full_name": "tracel-ai/burn",
             "url": "https://github.com/tracel-ai/burn",
@@ -16946,13 +17066,13 @@
       "monetization": "Pro SDK generator & cloud preview environments ($29/mo).",
       "primary_slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
       "primary_slot_icon": "\ud83d\udfe8",
-      "primary_repo_count": 89,
+      "primary_repo_count": 90,
       "slot_details": [
         {
           "slot_id": "slot_js_ts_core",
           "slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
           "slot_icon": "\ud83d\udfe8",
-          "total_alternatives": 89,
+          "total_alternatives": 90,
           "default_repo": {
             "full_name": "algolia/autocomplete",
             "url": "https://github.com/algolia/autocomplete",
@@ -17007,13 +17127,13 @@
       "monetization": "$25/seat/mo engineering onboarding & internal developer portal.",
       "primary_slot_name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
       "primary_slot_icon": "\ud83d\udcda",
-      "primary_repo_count": 71,
+      "primary_repo_count": 72,
       "slot_details": [
         {
           "slot_id": "slot_curated_playbooks",
           "slot_name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
           "slot_icon": "\ud83d\udcda",
-          "total_alternatives": 71,
+          "total_alternatives": 72,
           "default_repo": {
             "full_name": "64robots/nova-fields",
             "url": "https://github.com/64robots/nova-fields",

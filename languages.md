@@ -18,6 +18,7 @@
 - [Elixir](#elixir)
 - [Erlang](#erlang)
 - [F#](#f#)
+- [GLSL](#glsl)
 - [Go](#go)
 - [Go Template](#go-template)
 - [Groovy](#groovy)
@@ -84,6 +85,7 @@
 
 ## C 
 
+- [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [swipt-automation/SwiptermKit](https://github.com/swipt-automation/SwiptermKit) - A container engine for iOS.
 - [tsl0922/ttyd](https://github.com/tsl0922/ttyd) - Share your terminal over the web
@@ -128,6 +130,7 @@
 
 ## C++ 
 
+- [google/or-tools](https://github.com/google/or-tools) - Google's Operations Research tools:
 - [CTRLZer0/Mosaic](https://github.com/CTRLZer0/Mosaic) - Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.
 - [tiann/iDroid](https://github.com/tiann/iDroid) - Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 - [Tiiny-AI/PowerInfer](https://github.com/Tiiny-AI/PowerInfer) - High-speed Large Language Model Serving for Local Deployment
@@ -217,6 +220,10 @@
 ## F# # 
 
 - [ms-jpq/simple-traefik-dash](https://github.com/ms-jpq/simple-traefik-dash) - Zero conf service dashboard for Traefik v2 Ingress Controller
+
+## GLSL 
+
+- [gokayfem/shader-skills](https://github.com/gokayfem/shader-skills) - Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader.
 
 ## Go 
 
@@ -561,6 +568,9 @@
 
 ## JavaScript 
 
+- [michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents) - Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.
+- [StarKnightt/world-taste](https://github.com/StarKnightt/world-taste) - Gives your coding agent taste for 3D worlds. Art direction, real references and a browser check for Three.js builds.
+- [xikhar/pixelcore](https://github.com/xikhar/pixelcore) - An Agent Skill for making pixel art games and animations
 - [littledivy/tailnet-do](https://github.com/littledivy/tailnet-do) - Put a Cloudflare Durable Object on your Tailscale tailnet
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
 - [JulioJPinto/trench-coat-gpu](https://github.com/JulioJPinto/trench-coat-gpu) - Zero GPUs. Qwen2.5-0.5B-Instruct on 12 Cloudflare Durable Objects.
@@ -792,6 +802,7 @@
 
 ## Others 
 
+- [iplocate/ip-address-databases](https://github.com/iplocate/ip-address-databases) - Free, daily-updated IP to Country & ASN databases and samples from www.iplocate.io
 - [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit) - 320 original sound effects for videos, animations and interfaces, with the data AI tools need to choose, place and mix each one. CC0.
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - 
 - [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) - Keep your coding agent up to date with the latest web best practices
@@ -1116,6 +1127,8 @@
 
 ## Python 
 
+- [aliburkayge/faceless-youtube-skill](https://github.com/aliburkayge/faceless-youtube-skill) - Yüzsüz uzun YouTube kanalı protokolü: Claude Code skill. Niş ölçümü, rakip analizi, script, ses, kodla kurgu, denetim, kapak.
+- [serengil/deepface](https://github.com/serengil/deepface) - A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python
 - [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) - Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.
 - [meta-models/muse-inference](https://github.com/meta-models/muse-inference) - muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.
 - [nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad) - For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.
@@ -1273,7 +1286,7 @@
 - [llmware-ai/llmware](https://github.com/llmware-ai/llmware) - Unified framework for building enterprise RAG pipelines with small, specialized models
 - [spiral-project/ihatemoney](https://github.com/spiral-project/ihatemoney) - A  shared budget web application
 - [meltano/meltano](https://github.com/meltano/meltano) - Meltano: the declarative code-first data integration engine that powers your wildest data and ML-powered product ideas. Say goodbye to writing, maintaining, and scaling your own API integrations.
-- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported supercharged document management system: scan, index and archive all your documents
+- [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) - A community-supported open-source document management system: scan, index and archive all your documents
 - [Pythagora-io/gpt-pilot](https://github.com/Pythagora-io/gpt-pilot) - The first real AI developer
 - [mckinsey/vizro](https://github.com/mckinsey/vizro) - Vizro is a low-code toolkit for building high-quality data visualization apps.
 - [eschluntz/compress](https://github.com/eschluntz/compress) - Text compression for generating keyboard expansions
@@ -1399,6 +1412,7 @@
 
 ## Rust 
 
+- [sidwebworks/nit](https://github.com/sidwebworks/nit) - Code review for power users: go to definition and search across the repository in any pull request, from the keyboard. Runs on your computer.
 - [prasincs/akshar](https://github.com/prasincs/akshar) - 100% Pure-Rust Nepali legacy-TTF (Preeti, Kantipur, Himali, Sagarmatha, Kanchan) PDF-to-Unicode workbench in local WebAssembly & standalone CLI
 - [anthropics/rattle](https://github.com/anthropics/rattle) - 
 - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
@@ -1624,6 +1638,8 @@
 
 ## Swift 
 
+- [MacMirroring/MacMirroringApp](https://github.com/MacMirroring/MacMirroringApp) - Your Mac. Your Rules. Use your Mac from your iPhone, iPad or Android phone.
+- [niw/MobileAutomation](https://github.com/niw/MobileAutomation) - An experimental project to run agent automation on iOS devices.
 - [swipt-automation/Swipterm](https://github.com/swipt-automation/Swipterm) - A container environment and Ghostty-based terminal for iOS.
 - [driceroland/Search](https://github.com/driceroland/Search) - A small, fast WebKit browser for macOS, by Office Commun.
 - [andrew-waters/orchard](https://github.com/andrew-waters/orchard) - The native UI for Apple Containers and (o)MLX sandboxes, written in swift as a replacement for docker desktop
@@ -1659,6 +1675,9 @@
 
 ## TypeScript 
 
+- [barvian/number-flow](https://github.com/barvian/number-flow) - An animated number component for React, Vue, Svelte, and TS/JS.
+- [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts) - Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
+- [powerboxemail/powerbox](https://github.com/powerboxemail/powerbox) - 
 - [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) - Spanner Code Graph empowers coding agents with enterprise codebase context.
 - [pithings/unkernel](https://github.com/pithings/unkernel) - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 - [openhackai/OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
@@ -1669,7 +1688,7 @@
 - [getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow) - The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration.
 - [CybeDefend/cybedefend](https://github.com/CybeDefend/cybedefend) - Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 - [cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail) - Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain mail, AI agent, MCP, CLI, SDKs.
-- [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) - Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho. Roda
+- [matheusmongarde/garimpo](https://github.com/matheusmongarde/garimpo) - Prospecção no mundo inteiro, grátis e open source: acha negócios no Google Maps em qualquer país, gera um site com o nome de cada um, conversa no WhatsApp na língua do cliente e cobra na moeda dele. E
 - [coworkinc/mailflare](https://github.com/coworkinc/mailflare) - Email and Workspace, open-source for Professionals and Teams
 - [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) - Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
 - [raroque/boop-agent](https://github.com/raroque/boop-agent) - iMessage personal agent: choose Claude Agent SDK (Claude Code) or Codex app-server runtime (Codex/ChatGPT), with memory, sub-agents, automations, integrations.
