@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:23:36.949060+00:00",
+  "generated_at": "2026-12-27T06:11:45.823874+00:00",
   "total_count": 1801,
   "repos": [
     {
@@ -17778,11 +17778,11 @@
       ]
     },
     {
-      "id": "cayden970207-nb3-pixel-character-craft",
-      "name": "nb3-pixel-character-craft",
-      "full_name": "cayden970207/nb3-pixel-character-craft",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+      "id": "cayden970207-nb3-pixel-craft",
+      "name": "nb3-pixel-craft",
+      "full_name": "cayden970207/nb3-pixel-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-craft",
+      "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo",
       "language": "Python",
       "topics": [
         "gamedev",
@@ -27277,7 +27277,7 @@
       "name": "powerbox",
       "full_name": "powerboxemail/powerbox",
       "url": "https://github.com/powerboxemail/powerbox",
-      "description": "",
+      "description": "Open source email for you and your agent, on your own Cloudflare account.",
       "language": "TypeScript",
       "topics": [
         "others"

@@ -415,7 +415,7 @@
       "id": "slot_multi_agent",
       "name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "icon": "\ud83e\udd16",
-      "count": 104,
+      "count": 105,
       "repos": [
         {
           "full_name": "e2b-dev/E2B",
@@ -994,9 +994,9 @@
           "category_id": "ai-agents"
         },
         {
-          "full_name": "cayden970207/nb3-pixel-character-craft",
-          "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-          "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
+          "full_name": "cayden970207/nb3-pixel-craft",
+          "url": "https://github.com/cayden970207/nb3-pixel-craft",
+          "description": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo",
           "language": "Python",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -1160,6 +1160,14 @@
           "language": "Rust",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
+        },
+        {
+          "full_name": "powerboxemail/powerbox",
+          "url": "https://github.com/powerboxemail/powerbox",
+          "description": "Open source email for you and your agent, on your own Cloudflare account.",
+          "language": "TypeScript",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
         },
         {
           "full_name": "reworkd/tarsier",
@@ -13423,7 +13431,7 @@
       "id": "slot_js_ts_core",
       "name": "TypeScript / Node.js Runtime Utilities & SDKs",
       "icon": "\ud83d\udfe8",
-      "count": 90,
+      "count": 89,
       "repos": [
         {
           "full_name": "algolia/autocomplete",
@@ -14100,14 +14108,6 @@
         {
           "full_name": "loggerhead/json4u",
           "url": "https://github.com/loggerhead/json4u",
-          "description": "",
-          "language": "TypeScript",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
-        },
-        {
-          "full_name": "powerboxemail/powerbox",
-          "url": "https://github.com/powerboxemail/powerbox",
           "description": "",
           "language": "TypeScript",
           "role": "Developer Productivity & Tooling",
@@ -14931,13 +14931,13 @@
       "monetization": "$199\u2013$499/mo B2B growth automation SaaS.",
       "primary_slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
       "primary_slot_icon": "\ud83e\udd16",
-      "primary_repo_count": 104,
+      "primary_repo_count": 105,
       "slot_details": [
         {
           "slot_id": "slot_multi_agent",
           "slot_name": "Multi-Agent Orchestrator & Autonomous Swarms",
           "slot_icon": "\ud83e\udd16",
-          "total_alternatives": 104,
+          "total_alternatives": 105,
           "default_repo": {
             "full_name": "e2b-dev/E2B",
             "url": "https://github.com/e2b-dev/E2B",
@@ -15866,7 +15866,7 @@
           "slot_id": "slot_js_ts_core",
           "slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
           "slot_icon": "\ud83d\udfe8",
-          "total_alternatives": 90,
+          "total_alternatives": 89,
           "default_repo": {
             "full_name": "algolia/autocomplete",
             "url": "https://github.com/algolia/autocomplete",
@@ -17066,13 +17066,13 @@
       "monetization": "Pro SDK generator & cloud preview environments ($29/mo).",
       "primary_slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
       "primary_slot_icon": "\ud83d\udfe8",
-      "primary_repo_count": 90,
+      "primary_repo_count": 89,
       "slot_details": [
         {
           "slot_id": "slot_js_ts_core",
           "slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
           "slot_icon": "\ud83d\udfe8",
-          "total_alternatives": 90,
+          "total_alternatives": 89,
           "default_repo": {
             "full_name": "algolia/autocomplete",
             "url": "https://github.com/algolia/autocomplete",

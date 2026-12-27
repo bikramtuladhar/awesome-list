@@ -14,7 +14,7 @@
 | 1 | **[On-Premise Voice AI Receptionist & SIP Shield](#idea-01)** | `AI & Voice Automation` | 🎙️ Voice, Speech-to-Text & Audio Engine | **21 repos** |
 | 2 | **[Offline Cross-Platform AI Copilot & Edge Model Runner](#idea-02)** | `Local AI & Edge Compute` | 🧠 Local & Edge LLM Inference Engine | **9 repos** |
 | 3 | **[Universal MCP Server Hub & Enterprise Tool Bridge](#idea-03)** | `AI Agents & MCP` | 🔌 Model Context Protocol (MCP) & Agent Skills | **18 repos** |
-| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **104 repos** |
+| 4 | **[Autonomous Multi-Agent B2B Research & Outreach Swarm](#idea-04)** | `Autonomous Agent Swarms` | 🤖 Multi-Agent Orchestrator & Autonomous Swarms | **105 repos** |
 | 5 | **[Automated PR Security Reviewer & Codebase Refactoring Bot](#idea-05)** | `AI DevTools` | 💻 AI Coding Copilot, PR Review & Code Gen | **15 repos** |
 | 6 | **[Autopilot Video Studio & Visual Defect Inspector](#idea-06)** | `Computer Vision & Media` | 👁️ Computer Vision, Image & Video AI | **27 repos** |
 | 7 | **[Reverse Cloudflare for LLMs (AI Gateway & Semantic Cache)](#idea-07)** | `AI Infrastructure` | ⚡ AI Gateway, LLM Proxy & Token Router | **64 repos** |
@@ -49,7 +49,7 @@
 | 36 | **[Ultra-Low-Latency Go Microservice Chassis & Network Proxy](#idea-36)** | `Go Systems Engineering` | 🐹 High-Concurrency Go Libraries & Microservice Tools | **26 repos** |
 | 37 | **[Blazing-Fast Rust & Zig WebAssembly Compute Engine](#idea-37)** | `Rust, Zig & Systems` | 🦀 Zero-Cost Rust, Zig & C/C++ Systems Building Blocks | **41 repos** |
 | 38 | **[Automated Python Data Engineering & Financial Quant Pipeline](#idea-38)** | `Python & Data Science` | 🐍 Python Data Science, Automation & Scripting Libraries | **52 repos** |
-| 39 | **[Universal TypeScript SDK Generator & Edge Runtime Toolkit](#idea-39)** | `TypeScript & Node.js Ecosystem` | 🟨 TypeScript / Node.js Runtime Utilities & SDKs | **90 repos** |
+| 39 | **[Universal TypeScript SDK Generator & Edge Runtime Toolkit](#idea-39)** | `TypeScript & Node.js Ecosystem` | 🟨 TypeScript / Node.js Runtime Utilities & SDKs | **89 repos** |
 | 40 | **[Interactive Engineering Playbook, System Design & Onboarding Portal](#idea-40)** | `Architecture & Developer Education` | 📚 Architecture Playbooks, Engineering Guides & Reference Stacks | **72 repos** |
 
 ---
@@ -184,12 +184,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (104 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+99 more swappable options below)*
+- **🤖 Multi-Agent Orchestrator & Autonomous Swarms (105 options):** [`e2b-dev/E2B`](https://github.com/e2b-dev/E2B), [`activepieces/activepieces`](https://github.com/activepieces/activepieces), [`ParadevAI/Paradev`](https://github.com/ParadevAI/Paradev), [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory), [`thePM001/AEP-agent-element-protocol`](https://github.com/thePM001/AEP-agent-element-protocol) *(+100 more swappable options below)*
 - **🕷️ Web Scraper, Headless Browser & Crawler (4 options):** [`apify/crawlee`](https://github.com/apify/crawlee), [`apify/crawlee-python`](https://github.com/apify/crawlee-python), [`codelucas/newspaper`](https://github.com/codelucas/newspaper), [`slotix/dataflowkit`](https://github.com/slotix/dataflowkit)
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (16 options):** [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`automatisch/automatisch`](https://github.com/automatisch/automatisch), [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect) *(+11 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 104 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
+<summary><b>📦 View all 105 Swappable Repositories for 🤖 Multi-Agent Orchestrator & Autonomous Swarms</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -265,7 +265,7 @@
 | **[AutoCodeRoverSG/auto-code-rover](https://github.com/AutoCodeRoverSG/auto-code-rover)** | `Python` | A project structure aware autonomous software engineer aiming for autonomous program improvement. Resolved 37.3% tasks (pass@1) in SWE-bench lite and 46.2% tasks (pass@1) in SWE-bench verified with ea |
 | **[BetterWright/betterwright](https://github.com/BetterWright/betterwright)** | `TypeScript` | A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. |
 | **[bytedance/UI-TARS](https://github.com/bytedance/UI-TARS)** | `Python` | Pioneering Automated GUI Interaction with Native Agents |
-| **[cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft)** | `Python` | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au |
+| **[cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft)** | `Python` | Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo |
 | **[CelestoAI/celesto](https://github.com/CelestoAI/celesto)** | `Python` | Sandboxes for coding agents, CI runners and RL training |
 | **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** | `JavaScript` | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings |
 | **[cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)** | `TypeScript` | Spanner Code Graph empowers coding agents with enterprise codebase context. |
@@ -286,6 +286,7 @@
 | **[Pickle-Pixel/ApplyPilot](https://github.com/Pickle-Pixel/ApplyPilot)** | `Python` | AI agent that applies to jobs for you. Any site. Any form. |
 | **[planetscale/database-skills](https://github.com/planetscale/database-skills)** | `HTML` | Skills for AI agents working with databases |
 | **[PostHog/tastelab](https://github.com/PostHog/tastelab)** | `Rust` | Interactive design, motion, and UI copy calibration server for humans and AI coding agents |
+| **[powerboxemail/powerbox](https://github.com/powerboxemail/powerbox)** | `TypeScript` | Open source email for you and your agent, on your own Cloudflare account. |
 | **[reworkd/tarsier](https://github.com/reworkd/tarsier)** | `Jupyter Notebook` | Vision utilities for web interaction agents 👀 |
 | **[smol-ai/developer](https://github.com/smol-ai/developer)** | `Python` | the first library to let you embed a developer agent in your own app! |
 | **[sourcebot-dev/sourcebot](https://github.com/sourcebot-dev/sourcebot)** | `Python` | Sourcebot is a self-hosted tool that helps humans and agents understand your codebase. |
@@ -1244,7 +1245,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **📊 Interactive Canvas, 3D WebGL & Data Visualization (12 options):** [`BabylonJS/Babylon.js`](https://github.com/BabylonJS/Babylon.js), [`mckinsey/vizro`](https://github.com/mckinsey/vizro), [`NoiseByNorthwest/php-spx`](https://github.com/NoiseByNorthwest/php-spx), [`nomic-ai/deepscatter`](https://github.com/nomic-ai/deepscatter), [`reorx/httpstat`](https://github.com/reorx/httpstat) *(+7 more swappable options below)*
-- **🟨 TypeScript / Node.js Runtime Utilities & SDKs (90 options):** [`algolia/autocomplete`](https://github.com/algolia/autocomplete), [`alias-rahil/handwritten.js`](https://github.com/alias-rahil/handwritten.js), [`alyssaxuu/flowy`](https://github.com/alyssaxuu/flowy), [`andreimargeloiu/Hospital-management-nodejs`](https://github.com/andreimargeloiu/Hospital-management-nodejs), [`arianrhodsandlot/nostalgist`](https://github.com/arianrhodsandlot/nostalgist) *(+85 more swappable options below)*
+- **🟨 TypeScript / Node.js Runtime Utilities & SDKs (89 options):** [`algolia/autocomplete`](https://github.com/algolia/autocomplete), [`alias-rahil/handwritten.js`](https://github.com/alias-rahil/handwritten.js), [`alyssaxuu/flowy`](https://github.com/alyssaxuu/flowy), [`andreimargeloiu/Hospital-management-nodejs`](https://github.com/andreimargeloiu/Hospital-management-nodejs), [`arianrhodsandlot/nostalgist`](https://github.com/arianrhodsandlot/nostalgist) *(+84 more swappable options below)*
 - **🔄 Workflow Orchestration, Job Queues & Pipelines (16 options):** [`n8n-io/n8n`](https://github.com/n8n-io/n8n), [`automatisch/automatisch`](https://github.com/automatisch/automatisch), [`kestra-io/kestra`](https://github.com/kestra-io/kestra), [`Netflix/maestro`](https://github.com/Netflix/maestro), [`PrefectHQ/prefect`](https://github.com/PrefectHQ/prefect) *(+11 more swappable options below)*
 
 <details>
@@ -2615,12 +2616,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **🟨 TypeScript / Node.js Runtime Utilities & SDKs (90 options):** [`algolia/autocomplete`](https://github.com/algolia/autocomplete), [`alias-rahil/handwritten.js`](https://github.com/alias-rahil/handwritten.js), [`alyssaxuu/flowy`](https://github.com/alyssaxuu/flowy), [`andreimargeloiu/Hospital-management-nodejs`](https://github.com/andreimargeloiu/Hospital-management-nodejs), [`arianrhodsandlot/nostalgist`](https://github.com/arianrhodsandlot/nostalgist) *(+85 more swappable options below)*
+- **🟨 TypeScript / Node.js Runtime Utilities & SDKs (89 options):** [`algolia/autocomplete`](https://github.com/algolia/autocomplete), [`alias-rahil/handwritten.js`](https://github.com/alias-rahil/handwritten.js), [`alyssaxuu/flowy`](https://github.com/alyssaxuu/flowy), [`andreimargeloiu/Hospital-management-nodejs`](https://github.com/andreimargeloiu/Hospital-management-nodejs), [`arianrhodsandlot/nostalgist`](https://github.com/arianrhodsandlot/nostalgist) *(+84 more swappable options below)*
 - **⚛️ React, Next.js & Modern Frontend Stacks (69 options):** [`boxyhq/saas-starter-kit`](https://github.com/boxyhq/saas-starter-kit), [`shuding/nextra`](https://github.com/shuding/nextra), [`vercel/commerce`](https://github.com/vercel/commerce), [`vercel/next-forge`](https://github.com/vercel/next-forge), [`Asabeneh/30-Days-Of-JavaScript`](https://github.com/Asabeneh/30-Days-Of-JavaScript) *(+64 more swappable options below)*
 - **📡 Realtime Pub/Sub, WebSockets, gRPC & API Gateways (53 options):** [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch), [`go-chi/chi`](https://github.com/go-chi/chi), [`danielgtaylor/huma`](https://github.com/danielgtaylor/huma), [`hasura/graphql-engine`](https://github.com/hasura/graphql-engine), [`artilleryio/artillery`](https://github.com/artilleryio/artillery) *(+48 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 90 Swappable Repositories for 🟨 TypeScript / Node.js Runtime Utilities & SDKs</b></summary>
+<summary><b>📦 View all 89 Swappable Repositories for 🟨 TypeScript / Node.js Runtime Utilities & SDKs</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -2709,7 +2710,6 @@
 | **[joshcirre/instruckt](https://github.com/joshcirre/instruckt)** | `TypeScript` | Open-source building block |
 | **[khalildh/garment-notation](https://github.com/khalildh/garment-notation)** | `JavaScript` | Open-source building block |
 | **[loggerhead/json4u](https://github.com/loggerhead/json4u)** | `TypeScript` | Open-source building block |
-| **[powerboxemail/powerbox](https://github.com/powerboxemail/powerbox)** | `TypeScript` | Open-source building block |
 | **[pshihn/sockly](https://github.com/pshihn/sockly)** | `TypeScript` | Open-source building block |
 | **[shubhsk88/realbnb-frontend](https://github.com/shubhsk88/realbnb-frontend)** | `TypeScript` | Open-source building block |
 | **[sinandredemption/kath](https://github.com/sinandredemption/kath)** | `JavaScript` | Open-source building block |
