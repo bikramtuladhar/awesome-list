@@ -1,6 +1,6 @@
 # 💡 Complete Product Ideas & Swap Matrix (100% Repository Coverage)
 
-> **Every single one of the 1,801 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
+> **Every single one of the 1,802 starred repositories** is mapped into **40 Product Ideas** and **40 Interchangeable Functional Slots**.
 > You can swap any repository with a similar alternative in the same slot, or combine multiple ideas into an entirely new super-product!
 
 **Interactive Idea Swapper & Combiner:** [Open Live in index.html](https://bikramtuladhar.github.io/awesome-list/) ✨
@@ -30,7 +30,7 @@
 | 17 | **[Edge-Rendered Next.js E-Commerce & Content Engine](#idea-17)** | `Modern Web & Jamstack` | ⚛️ React, Next.js & Modern Frontend Stacks | **69 repos** |
 | 18 | **[Reactive Real-Time Collaborative Whiteboards & Micro-Apps](#idea-18)** | `Reactive Frontend` | ✨ Vue, Svelte & Reactive UI Frameworks | **42 repos** |
 | 19 | **[Visual Node-Graph Workflow Builder & 3D Data Explorer](#idea-19)** | `Visual Programming & 3D` | 📊 Interactive Canvas, 3D WebGL & Data Visualization | **12 repos** |
-| 20 | **[Cross-Platform Offline-First Field Service Mobile Suite](#idea-20)** | `Mobile & Desktop Apps` | 📱 Mobile, iOS, Android & Cross-Platform Apps | **46 repos** |
+| 20 | **[Cross-Platform Offline-First Field Service Mobile Suite](#idea-20)** | `Mobile & Desktop Apps` | 📱 Mobile, iOS, Android & Cross-Platform Apps | **47 repos** |
 | 21 | **[Distributed Graph + Columnar Cloud Database Platform](#idea-21)** | `Database Infrastructure` | 🐘 PostgreSQL Extensions, Distributed SQL & Migrations | **107 repos** |
 | 22 | **[Zero-Config Browser-to-Edge SQLite Analytics Workbench](#idea-22)** | `Local-First Data & Edge` | 🗄️ SQLite Engines, Embedded DBs & Local Storage | **11 repos** |
 | 23 | **[Sub-Millisecond Reactive Cache & Live Query Subscription Engine](#idea-23)** | `High-Speed Caching` | 🚀 In-Memory Cache, Redis/Valkey & KV Engines | **3 repos** |
@@ -110,7 +110,7 @@
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
 - **🧠 Local & Edge LLM Inference Engine (9 options):** [`ggml-org/llama.cpp`](https://github.com/ggml-org/llama.cpp), [`microsoft/BitNet`](https://github.com/microsoft/BitNet), [`tetherto/qvac`](https://github.com/tetherto/qvac), [`ar-nelson/spartan-schema`](https://github.com/ar-nelson/spartan-schema), [`bigcode-project/starcoder`](https://github.com/bigcode-project/starcoder) *(+4 more swappable options below)*
-- **📱 Mobile, iOS, Android & Cross-Platform Apps (46 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`openreplay/openreplay`](https://github.com/openreplay/openreplay), [`laurent22/joplin`](https://github.com/laurent22/joplin) *(+41 more swappable options below)*
+- **📱 Mobile, iOS, Android & Cross-Platform Apps (47 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`openreplay/openreplay`](https://github.com/openreplay/openreplay), [`laurent22/joplin`](https://github.com/laurent22/joplin) *(+42 more swappable options below)*
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (11 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`pubkey/rxdb`](https://github.com/pubkey/rxdb), [`glommer/pgmicro`](https://github.com/glommer/pgmicro), [`thevahidal/soul`](https://github.com/thevahidal/soul) *(+6 more swappable options below)*
 
 <details>
@@ -336,7 +336,7 @@
 | **[fauxpilot/fauxpilot](https://github.com/fauxpilot/fauxpilot)** | `Python` | FauxPilot - an open-source alternative to GitHub Copilot server |
 | **[opslane/opslane_old](https://github.com/opslane/opslane_old)** | `TypeScript` | Run multiple Claude Code sessions in parallel |
 | **[unlearndev/skills](https://github.com/unlearndev/skills)** | `Others` | A collection of Claude Code skills for product development workflows by unlearn.dev |
-| **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** | `Python` | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演 |
+| **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** | `Python` | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向取证、提示词反推、3级拆片档案、6语言HTML/PDF报告、高保真复刻标准、开源生态实时检索与纯代码动画导演 |
 
 </details>
 
@@ -1280,12 +1280,12 @@
 
 ### 🔄 Modular Stack (Swap any component with your starred alternatives):
 
-- **📱 Mobile, iOS, Android & Cross-Platform Apps (46 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`openreplay/openreplay`](https://github.com/openreplay/openreplay), [`laurent22/joplin`](https://github.com/laurent22/joplin) *(+41 more swappable options below)*
+- **📱 Mobile, iOS, Android & Cross-Platform Apps (47 options):** [`noqa-ai/noqa`](https://github.com/noqa-ai/noqa), [`appwrite/appwrite`](https://github.com/appwrite/appwrite), [`StacDev/stac`](https://github.com/StacDev/stac), [`openreplay/openreplay`](https://github.com/openreplay/openreplay), [`laurent22/joplin`](https://github.com/laurent22/joplin) *(+42 more swappable options below)*
 - **🗄️ SQLite Engines, Embedded DBs & Local Storage (11 options):** [`buffdb/buffdb`](https://github.com/buffdb/buffdb), [`pawelsalawa/letos`](https://github.com/pawelsalawa/letos), [`pubkey/rxdb`](https://github.com/pubkey/rxdb), [`glommer/pgmicro`](https://github.com/glommer/pgmicro), [`thevahidal/soul`](https://github.com/thevahidal/soul) *(+6 more swappable options below)*
 - **👁️ Computer Vision, Image & Video AI (27 options):** [`dailenson/One-DM`](https://github.com/dailenson/One-DM), [`protonemedia/laravel-ffmpeg`](https://github.com/protonemedia/laravel-ffmpeg), [`bloc97/Anime4K`](https://github.com/bloc97/Anime4K), [`gyroflow/gyroflow`](https://github.com/gyroflow/gyroflow), [`IgorShadurin/app.yumcut.com`](https://github.com/IgorShadurin/app.yumcut.com) *(+22 more swappable options below)*
 
 <details>
-<summary><b>📦 View all 46 Swappable Repositories for 📱 Mobile, iOS, Android & Cross-Platform Apps</b></summary>
+<summary><b>📦 View all 47 Swappable Repositories for 📱 Mobile, iOS, Android & Cross-Platform Apps</b></summary>
 
 | Repository | Language | Description |
 | :--- | :--- | :--- |
@@ -1313,6 +1313,7 @@
 | **[dblens/app](https://github.com/dblens/app)** | `TypeScript` | Database explorer for Mac, Windows & Linux |
 | **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** | `C` | Display and control your Android device |
 | **[ish-app/ish](https://github.com/ish-app/ish)** | `C` | Linux shell for iOS |
+| **[JayDev-27/RVC-Voicechanger](https://github.com/JayDev-27/RVC-Voicechanger)** | `Python` | A desktop voice changer using retrieval-based voice conversion and a Spotify Pedalboard DSP chain. |
 | **[jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)** | `Swift` |  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use. |
 | **[kksimp/Mac.apk](https://github.com/kksimp/Mac.apk)** | `Java` | Mac.apk: Run Android apps natively on Apple Silicon Macs |
 | **[MCMrARM/revolution-irc](https://github.com/MCMrARM/revolution-irc)** | `Java` | A modern Android IRC client. #revolutionirc on Libera.chat |

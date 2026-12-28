@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,801 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,802 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,801-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,802-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1801-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1802-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--27-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--28-success.svg?style=flat-square)
 
 ---
 
@@ -101,7 +101,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 ## 📑 Table of Contents
 
 - [🤖 AI & Autonomous Agents (271)](#ai-agents)
-- [🔍 RAG, Vector & Data Ingestion (37)](#rag-data-ingestion)
+- [🔍 RAG, Vector & Data Ingestion (38)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (165)](#ui-generative-ux)
 - [⚡ APIs, Workflow Automation & Webhooks (79)](#apis-automation)
@@ -202,7 +202,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[Alisa0808/vox-director](https://github.com/Alisa0808/vox-director)** | `Multi-Agent Coordination & Execution` | `Python` | Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill. | *Remix with headless browser for end-to-end task automation* |
 | **[meta-models/muse-inference](https://github.com/meta-models/muse-inference)** | `Local LLM Inference Runtime` | `Python` | muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer. | *Power an on-premise private AI assistant* |
 | **[cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft)** | `Multi-Agent Coordination & Execution` | `Python` | Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo | *Remix with headless browser for end-to-end task automation* |
-| **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** | `Autonomous Agent / LLM Runtime` | `Python` | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向拆解、反推提示词、四层 VIDEO.md、HTML/PDF 报告、高保真严格复刻、662 个视频技能与纯代码动画导演 | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
+| **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** | `Autonomous Agent / LLM Runtime` | `Python` | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向取证、提示词反推、3级拆片档案、6语言HTML/PDF报告、高保真复刻标准、开源生态实时检索与纯代码动画导演 | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** | `Multi-Agent Coordination & Execution` | `Python` | Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets. | *Remix with headless browser for end-to-end task automation* |
 | **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** | `Multi-Agent Coordination & Execution` | `Python` | Open-source plugin for designing and reviewing software with agents | *Remix with headless browser for end-to-end task automation* |
 | **[GooeyAI/goosio](https://github.com/GooeyAI/goosio)** | `Multi-Agent Coordination & Execution` | `Python` | The open-source, drop-in replacement for Composio. A unified API that connects AI agents to hundreds of SaaS tools. | *Remix with headless browser for end-to-end task automation* |
@@ -392,7 +392,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[leon-ai/leon](https://github.com/leon-ai/leon)** | `Multi-Agent Coordination & Execution` | `TypeScript` | 🧠 Leon is your open-source personal assistant. | *Remix with headless browser for end-to-end task automation* |
 
 
-## <a id="rag-data-ingestion"></a>🔍 RAG, Vector & Data Ingestion `(37)`
+## <a id="rag-data-ingestion"></a>🔍 RAG, Vector & Data Ingestion `(38)`
 
 > *Web crawlers, scrapers, vector search engines, embeddings, PDF/document extractors, and knowledge graphs.*
 
@@ -414,6 +414,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[chojnicki/video-platforms-parser](https://github.com/chojnicki/video-platforms-parser)** | `Data Ingestion & Retrieval (RAG)` | `PHP` | Easy to use grabber for video info, screens and more from YouTube and other platforms. | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
 | **[babenkoivan/scout-elasticsearch-driver](https://github.com/babenkoivan/scout-elasticsearch-driver)** | `Data Ingestion & Retrieval (RAG)` | `PHP` | This package offers advanced functionality for searching and filtering data in Elasticsearch. | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
 | **[ConsoleTVs/Invoices](https://github.com/ConsoleTVs/Invoices)** | `Data Ingestion & Retrieval (RAG)` | `PHP` | Generate PDF invoices for your customers in laravel | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
+| **[JayDev-27/RVC-Voicechanger](https://github.com/JayDev-27/RVC-Voicechanger)** | `Data Ingestion & Retrieval (RAG)` | `Python` | A desktop voice changer using retrieval-based voice conversion and a Spotify Pedalboard DSP chain. | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
 | **[baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR)** | `Data Ingestion & Retrieval (RAG)` | `Python` | Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing. | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
 | **[ssrajadh/sentrysearch](https://github.com/ssrajadh/sentrysearch)** | `Data Ingestion & Retrieval (RAG)` | `Python` | Semantic search over videos using Gemini Embedding 2 or Qwen3-VL. | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
 | **[Ucas-HaoranWei/GOT-OCR2.0](https://github.com/Ucas-HaoranWei/GOT-OCR2.0)** | `Data Ingestion & Retrieval (RAG)` | `Python` | Official code implementation of General OCR Theory:  Towards OCR-2.0 via a Unified End-to-end Model | *Combine this Data Ingestion & Retrieval (RAG) with an agent orchestrator and modern UI* |
