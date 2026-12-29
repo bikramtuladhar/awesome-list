@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1802,
+  "total_repos_covered": 1804,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -87,7 +87,7 @@
       "id": "slot_voice_audio",
       "name": "Voice, Speech-to-Text & Audio Engine",
       "icon": "\ud83c\udf99\ufe0f",
-      "count": 21,
+      "count": 22,
       "repos": [
         {
           "full_name": "dograh-hq/dograh",
@@ -104,6 +104,14 @@
           "language": "C++",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
+        },
+        {
+          "full_name": "OpenBMB/VoxCPM",
+          "url": "https://github.com/OpenBMB/VoxCPM",
+          "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+          "language": "Python",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
         },
         {
           "full_name": "ampache/ampache",
@@ -1132,7 +1140,7 @@
         {
           "full_name": "openinterpreter/openinterpreter",
           "url": "https://github.com/openinterpreter/openinterpreter",
-          "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+          "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
           "language": "Rust",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -2135,7 +2143,7 @@
       "id": "slot_ml_training",
       "name": "Deep Learning, Fine-Tuning & ML Framework",
       "icon": "\ud83d\udd2c",
-      "count": 89,
+      "count": 90,
       "repos": [
         {
           "full_name": "tracel-ai/burn",
@@ -2456,6 +2464,14 @@
           "language": "TypeScript",
           "role": "Forkable Product Archetype",
           "category_id": "ready-to-remix"
+        },
+        {
+          "full_name": "lupinemachines/lupine",
+          "url": "https://github.com/lupinemachines/lupine",
+          "description": "LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached to CPU-only machines.",
+          "language": "C++",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
         },
         {
           "full_name": "MadcowD/ell",
@@ -12196,7 +12212,7 @@
         {
           "full_name": "cedricbonhomme/newspipe",
           "url": "https://github.com/cedricbonhomme/newspipe",
-          "description": "A self-hosted web news aggregator \u2014 own your feeds, your data, and your reading.",
+          "description": "A self-hosted web news aggregator \u2014 own your feeds, your data, and your reading. Mirror of https://sr.ht/~cedric/newspipe",
           "language": "Python",
           "role": "Forkable Product Archetype",
           "category_id": "ready-to-remix"
@@ -12594,14 +12610,6 @@
           "category_id": "devtools-terminal"
         },
         {
-          "full_name": "moonrepo/moon",
-          "url": "https://github.com/moonrepo/moon",
-          "description": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
-          "language": "Rust",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
-        },
-        {
           "full_name": "ochinchina/supervisord",
           "url": "https://github.com/ochinchina/supervisord",
           "description": "a go-lang supervisor implementation",
@@ -12666,6 +12674,14 @@
           "category_id": "devtools-terminal"
         },
         {
+          "full_name": "titon/moon",
+          "url": "https://github.com/titon/moon",
+          "description": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
+          "language": "Rust",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
           "full_name": "systalyze/utilyze",
           "url": "https://github.com/systalyze/utilyze",
           "description": "",
@@ -12679,7 +12695,7 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 41,
+      "count": 40,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
@@ -12845,14 +12861,6 @@
           "full_name": "logicalclocks/rondb",
           "url": "https://github.com/logicalclocks/rondb",
           "description": "This is RonDB, a distribution of NDB Cluster developed and used by Hopsworks AB. It also contains development branches of RonDB.",
-          "language": "C++",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
-        },
-        {
-          "full_name": "lupinemachines/lupine",
-          "url": "https://github.com/lupinemachines/lupine",
-          "description": "LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached to CPU-only machines.",
           "language": "C++",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -13439,7 +13447,7 @@
       "id": "slot_js_ts_core",
       "name": "TypeScript / Node.js Runtime Utilities & SDKs",
       "icon": "\ud83d\udfe8",
-      "count": 89,
+      "count": 90,
       "repos": [
         {
           "full_name": "algolia/autocomplete",
@@ -13469,6 +13477,14 @@
           "full_name": "andreimargeloiu/Hospital-management-nodejs",
           "url": "https://github.com/andreimargeloiu/Hospital-management-nodejs",
           "description": "NodeJS web app for managing patients and planning their distribution across hospital\u2019s rooms.",
+          "language": "JavaScript",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "anomalyco/blood-web",
+          "url": "https://github.com/anomalyco/blood-web",
+          "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
           "language": "JavaScript",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -13898,12 +13914,12 @@
           "category_id": "devtools-terminal"
         },
         {
-          "full_name": "OpenCut-app/OpenCut",
-          "url": "https://github.com/OpenCut-app/OpenCut",
+          "full_name": "OpenCut-app/editor",
+          "url": "https://github.com/OpenCut-app/editor",
           "description": "The open-source CapCut alternative",
           "language": "TypeScript",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
+          "role": "UI & Presentation Layer",
+          "category_id": "ui-generative-ux"
         },
         {
           "full_name": "QwikDev/qwik",
@@ -14756,13 +14772,13 @@
       "monetization": "$149\u2013$299/mo flat fee appliance for dental clinics, law offices, and HVAC contractors.",
       "primary_slot_name": "Voice, Speech-to-Text & Audio Engine",
       "primary_slot_icon": "\ud83c\udf99\ufe0f",
-      "primary_repo_count": 21,
+      "primary_repo_count": 22,
       "slot_details": [
         {
           "slot_id": "slot_voice_audio",
           "slot_name": "Voice, Speech-to-Text & Audio Engine",
           "slot_icon": "\ud83c\udf99\ufe0f",
-          "total_alternatives": 21,
+          "total_alternatives": 22,
           "default_repo": {
             "full_name": "dograh-hq/dograh",
             "url": "https://github.com/dograh-hq/dograh",
@@ -15081,7 +15097,7 @@
           "slot_id": "slot_voice_audio",
           "slot_name": "Voice, Speech-to-Text & Audio Engine",
           "slot_icon": "\ud83c\udf99\ufe0f",
-          "total_alternatives": 21,
+          "total_alternatives": 22,
           "default_repo": {
             "full_name": "dograh-hq/dograh",
             "url": "https://github.com/dograh-hq/dograh",
@@ -15183,13 +15199,13 @@
       "monetization": "$149/mo ML ops platform + compute markup.",
       "primary_slot_name": "Deep Learning, Fine-Tuning & ML Framework",
       "primary_slot_icon": "\ud83d\udd2c",
-      "primary_repo_count": 89,
+      "primary_repo_count": 90,
       "slot_details": [
         {
           "slot_id": "slot_ml_training",
           "slot_name": "Deep Learning, Fine-Tuning & ML Framework",
           "slot_icon": "\ud83d\udd2c",
-          "total_alternatives": 89,
+          "total_alternatives": 90,
           "default_repo": {
             "full_name": "tracel-ai/burn",
             "url": "https://github.com/tracel-ai/burn",
@@ -15874,7 +15890,7 @@
           "slot_id": "slot_js_ts_core",
           "slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
           "slot_icon": "\ud83d\udfe8",
-          "total_alternatives": 89,
+          "total_alternatives": 90,
           "default_repo": {
             "full_name": "algolia/autocomplete",
             "url": "https://github.com/algolia/autocomplete",
@@ -16071,7 +16087,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 41,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16437,7 +16453,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 41,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16667,7 +16683,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 41,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16952,13 +16968,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 41,
+      "primary_repo_count": 40,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 41,
+          "total_alternatives": 40,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -17033,7 +17049,7 @@
           "slot_id": "slot_ml_training",
           "slot_name": "Deep Learning, Fine-Tuning & ML Framework",
           "slot_icon": "\ud83d\udd2c",
-          "total_alternatives": 89,
+          "total_alternatives": 90,
           "default_repo": {
             "full_name": "tracel-ai/burn",
             "url": "https://github.com/tracel-ai/burn",
@@ -17074,13 +17090,13 @@
       "monetization": "Pro SDK generator & cloud preview environments ($29/mo).",
       "primary_slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
       "primary_slot_icon": "\ud83d\udfe8",
-      "primary_repo_count": 89,
+      "primary_repo_count": 90,
       "slot_details": [
         {
           "slot_id": "slot_js_ts_core",
           "slot_name": "TypeScript / Node.js Runtime Utilities & SDKs",
           "slot_icon": "\ud83d\udfe8",
-          "total_alternatives": 89,
+          "total_alternatives": 90,
           "default_repo": {
             "full_name": "algolia/autocomplete",
             "url": "https://github.com/algolia/autocomplete",

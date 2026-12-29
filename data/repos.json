@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:07:31.874759+00:00",
-  "total_count": 1802,
+  "generated_at": "2026-12-29T07:32:46.672978+00:00",
+  "total_count": 1804,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -1047,7 +1047,7 @@
       "description": "LUPINE is a GPU over IP bridge allowing GPUs on remote machines to be attached to CPU-only machines.",
       "language": "C++",
       "topics": [
-        "others"
+        "pytorch"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -8403,6 +8403,23 @@
       "role": "SaaS Foundation & Boilerplate",
       "remix_ideas": [
         "Combine this SaaS Foundation & Boilerplate with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "anomalyco-blood-web",
+      "name": "blood-web",
+      "full_name": "anomalyco/blood-web",
+      "url": "https://github.com/anomalyco/blood-web",
+      "description": "Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA)",
+      "language": "JavaScript",
+      "topics": [
+        "others"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
@@ -17685,6 +17702,25 @@
       ]
     },
     {
+      "id": "openbmb-voxcpm",
+      "name": "VoxCPM",
+      "full_name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "language": "Python",
+      "topics": [
+        "python",
+        "pytorch",
+        "text-to-speech"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "jaydev-27-rvc-voicechanger",
       "name": "RVC-Voicechanger",
       "full_name": "JayDev-27/RVC-Voicechanger",
@@ -22396,7 +22432,7 @@
       "name": "newspipe",
       "full_name": "cedricbonhomme/newspipe",
       "url": "https://github.com/cedricbonhomme/newspipe",
-      "description": "A self-hosted web news aggregator \u2014 own your feeds, your data, and your reading.",
+      "description": "A self-hosted web news aggregator \u2014 own your feeds, your data, and your reading. Mirror of https://sr.ht/~cedric/newspipe",
       "language": "Python",
       "topics": [
         "others"
@@ -24190,7 +24226,7 @@
       "name": "openinterpreter",
       "full_name": "openinterpreter/openinterpreter",
       "url": "https://github.com/openinterpreter/openinterpreter",
-      "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+      "description": "Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.",
       "language": "Rust",
       "topics": [
         "python",
@@ -24558,10 +24594,10 @@
       ]
     },
     {
-      "id": "moonrepo-moon",
+      "id": "titon-moon",
       "name": "moon",
-      "full_name": "moonrepo/moon",
-      "url": "https://github.com/moonrepo/moon",
+      "full_name": "titon/moon",
+      "url": "https://github.com/titon/moon",
       "description": "A build system and monorepo management tool for the web ecosystem, written in Rust.",
       "language": "Rust",
       "topics": [
@@ -27747,19 +27783,19 @@
       ]
     },
     {
-      "id": "opencut-app-opencut",
-      "name": "OpenCut",
-      "full_name": "OpenCut-app/OpenCut",
-      "url": "https://github.com/OpenCut-app/OpenCut",
+      "id": "opencut-app-editor",
+      "name": "editor",
+      "full_name": "OpenCut-app/editor",
+      "url": "https://github.com/OpenCut-app/editor",
       "description": "The open-source CapCut alternative",
       "language": "TypeScript",
       "topics": [
         "others"
       ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
+      "category_id": "ui-generative-ux",
+      "role": "UI & Presentation Layer",
       "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Combine this UI & Presentation Layer with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
@@ -27795,7 +27831,8 @@
         "chatgpt",
         "claude",
         "claude-code",
-        "code"
+        "code",
+        "vibe-coding"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -29694,7 +29731,8 @@
         "frontend",
         "react",
         "typescript",
-        "ui"
+        "ui",
+        "vibe-coding"
       ],
       "category_id": "ai-agents",
       "role": "Multi-Agent Coordination & Execution",

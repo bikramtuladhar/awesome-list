@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,802 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,804 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,802-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,804-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1802-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1804-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--28-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--29-success.svg?style=flat-square)
 
 ---
 
@@ -103,12 +103,12 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [🤖 AI & Autonomous Agents (271)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (38)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
-- [🎨 UI Kits, Generative UX & Dashboards (165)](#ui-generative-ux)
+- [🎨 UI Kits, Generative UX & Dashboards (166)](#ui-generative-ux)
 - [⚡ APIs, Workflow Automation & Webhooks (79)](#apis-automation)
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (194)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (732)](#devtools-terminal)
+- [🛠️ Developer Tooling & Terminal Utilities (733)](#devtools-terminal)
 - [💡 Ready-to-Remix Products & Self-Hosted Apps (78)](#ready-to-remix)
 
 ---
@@ -306,7 +306,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[spiceai/spiceai](https://github.com/spiceai/spiceai)** | `Multi-Agent Coordination & Execution` | `Rust` | Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents. | *Remix with headless browser for end-to-end task automation* |
 | **[microsoft/aici](https://github.com/microsoft/aici)** | `Autonomous Agent / LLM Runtime` | `Rust` | AICI: Prompts as (Wasm) Programs | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[google/magika](https://github.com/google/magika)** | `Autonomous Agent / LLM Runtime` | `Rust` | Fast and accurate AI powered file content types detection | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
-| **[openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)** | `Multi-Agent Coordination & Execution` | `Rust` | A coding agent for open models like Kimi K3.1 and GLM 5.3 | *Remix with headless browser for end-to-end task automation* |
+| **[openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter)** | `Multi-Agent Coordination & Execution` | `Rust` | Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider. | *Remix with headless browser for end-to-end task automation* |
 | **[tracel-ai/burn](https://github.com/tracel-ai/burn)** | `Autonomous Agent / LLM Runtime` | `Rust` | Burn is a next generation tensor library and Deep Learning Framework that doesn't compromise on flexibility, efficiency and portability. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[lance-format/lance](https://github.com/lance-format/lance)** | `Autonomous Agent / LLM Runtime` | `Rust` | Open Lakehouse Format for Multimodal AI. Convert from Parquet in 2 lines of code for 100x faster random access, vector index, and data versioning. Compatible with Pandas, DuckDB, Polars, Pyarrow, and | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[rustformers/llm](https://github.com/rustformers/llm)** | `Autonomous Agent / LLM Runtime` | `Rust` | [Unmaintained, see README] An ecosystem of Rust libraries for working with large language models | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -479,7 +479,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ivanlori/Vuemmerce](https://github.com/ivanlori/Vuemmerce)** | `Fullstack SaaS Boilerplate` | `Vue` | Responsive ecommerce template built with Vue.js and Nuxt.js | *Launch a paid micro-SaaS in 48 hours* |
 
 
-## <a id="ui-generative-ux"></a>🎨 UI Kits, Generative UX & Dashboards `(165)`
+## <a id="ui-generative-ux"></a>🎨 UI Kits, Generative UX & Dashboards `(166)`
 
 > *Tailwind component kits, generative UI chat widgets, node/canvas editors, and analytics dashboards.*
 
@@ -567,6 +567,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[Makisuo/bark](https://github.com/Makisuo/bark)** | `UI & Presentation Layer` | `TypeScript` | Bark Browser: an Arc-style browser for Mac with built-in ad blocking and agent control. Chromium pages, native UI. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[getartisanflow/alpineflow](https://github.com/getartisanflow/alpineflow)** | `Interactive Flow & Canvas Editor` | `TypeScript` | The flowchart engine Alpine.js never had. Directive-driven node-based UIs with animation, layout, and collaboration. | *Build a visual agent workflow builder* |
 | **[YusufCeng1z/ding](https://github.com/YusufCeng1z/ding)** | `UI & Presentation Layer` | `TypeScript` | Toasts with real spring physics. One toast that morphs in place. No dependencies. React, Svelte, Vue and plain DOM. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
+| **[OpenCut-app/editor](https://github.com/OpenCut-app/editor)** | `UI & Presentation Layer` | `TypeScript` | The open-source CapCut alternative | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[playcanvas/supersplat-viewer](https://github.com/playcanvas/supersplat-viewer)** | `Interactive Flow & Canvas Editor` | `TypeScript` | User-friendly, high-performance viewer for 3D Gaussian splats | *Build a visual agent workflow builder* |
 | **[vercel-labs/json-render](https://github.com/vercel-labs/json-render)** | `UI & Presentation Layer` | `TypeScript` | The Generative UI framework | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[kern/filepizza](https://github.com/kern/filepizza)** | `UI & Presentation Layer` | `TypeScript` | :pizza: Peer-to-peer file transfers in your browser | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
@@ -1169,7 +1170,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(732)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(733)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1326,6 +1327,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[SimCoderYoutube/WhatsAppClone](https://github.com/SimCoderYoutube/WhatsAppClone)** | `Developer Productivity & Tooling` | `Java` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[MCMrARM/revolution-irc](https://github.com/MCMrARM/revolution-irc)** | `Developer Productivity & Tooling` | `Java` | A modern Android IRC client. #revolutionirc on Libera.chat | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[coding-blocks/DigitalOceanApp](https://github.com/coding-blocks/DigitalOceanApp)** | `Developer Productivity & Tooling` | `Java` | Admin Console for Digital Ocean | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[anomalyco/blood-web](https://github.com/anomalyco/blood-web)** | `Developer Productivity & Tooling` | `JavaScript` | Unified web framework for Blood (SSG, SSR, streaming, islands, live, SPA) | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[littledivy/tailnet-do](https://github.com/littledivy/tailnet-do)** | `Developer Productivity & Tooling` | `JavaScript` | Put a Cloudflare Durable Object on your Tailscale tailnet | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[JulioJPinto/trench-coat-gpu](https://github.com/JulioJPinto/trench-coat-gpu)** | `Developer Productivity & Tooling` | `JavaScript` | Zero GPUs. Qwen2.5-0.5B-Instruct on 12 Cloudflare Durable Objects. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[spicetify/cli](https://github.com/spicetify/cli)** | `Developer Productivity & Tooling` | `JavaScript` | Command-line tool to customize Spotify client. Supports Windows, macOS, and Linux. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1601,6 +1603,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[frictionlessdata/tableschema-php](https://github.com/frictionlessdata/tableschema-php)** | `Developer Productivity & Tooling` | `PHP` | A php library for working with Table Schema. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[younginnovations/aidstream](https://github.com/younginnovations/aidstream)** | `Developer Productivity & Tooling` | `PHP` | AidStream is a platform for small and medium size NGOs to publish their aid data in IATI standard. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[curl/trurl](https://github.com/curl/trurl)** | `Developer Productivity & Tooling` | `Perl` | a command line tool for URL parsing and manipulation. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** | `Developer Productivity & Tooling` | `Python` | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[google-research/harness2](https://github.com/google-research/harness2)** | `Developer Productivity & Tooling` | `Python` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lucasforster1108-boop/oracle-snatch](https://github.com/lucasforster1108-boop/oracle-snatch)** | `Developer Productivity & Tooling` | `Python` | Keep asking OCI for a free-tier A1.Flex ARM instance until capacity shows up. One Python file, official API only. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1737,7 +1740,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl)** | `Developer Productivity & Tooling` | `Rust` | Hurl, run and test HTTP requests with plain text. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[tonarino/innernet](https://github.com/tonarino/innernet)** | `Developer Productivity & Tooling` | `Rust` | A private network system that uses WireGuard under the hood. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[meta/buck2](https://github.com/meta/buck2)** | `Developer Productivity & Tooling` | `Rust` | Build system, successor to Buck | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[moonrepo/moon](https://github.com/moonrepo/moon)** | `Developer Productivity & Tooling` | `Rust` | A build system and monorepo management tool for the web ecosystem, written in Rust. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[titon/moon](https://github.com/titon/moon)** | `Developer Productivity & Tooling` | `Rust` | A build system and monorepo management tool for the web ecosystem, written in Rust. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[astral-sh/rye](https://github.com/astral-sh/rye)** | `Developer Productivity & Tooling` | `Rust` | a Hassle-Free Python Experience | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[fathyb/carbonyl](https://github.com/fathyb/carbonyl)** | `Developer Productivity & Tooling` | `Rust` | Chromium running inside your terminal | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[meta/sapling](https://github.com/meta/sapling)** | `Developer Productivity & Tooling` | `Rust` | A Scalable, User-Friendly Source Control System. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1809,7 +1812,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[cloudflare/forge](https://github.com/cloudflare/forge)** | `Developer Productivity & Tooling` | `TypeScript` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[cloudflare/kumo](https://github.com/cloudflare/kumo)** | `Developer Productivity & Tooling` | `TypeScript` | Cloudflare's component library for building modern web applications. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus)** | `Developer Productivity & Tooling` | `TypeScript` | The unified toolchain and entry point for web development. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut)** | `Developer Productivity & Tooling` | `TypeScript` | The open-source CapCut alternative | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** | `Developer Productivity & Tooling` | `TypeScript` | The best way to control Claude Code, Codex and more from any computer or phone | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[siddharthvaddem/openscreen](https://github.com/siddharthvaddem/openscreen)** | `Developer Productivity & Tooling` | `TypeScript` | Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[chenglou/pretext](https://github.com/chenglou/pretext)** | `Developer Productivity & Tooling` | `TypeScript` | Fast, accurate & comprehensive text measurement & layout | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1970,7 +1972,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[9001/copyparty](https://github.com/9001/copyparty)** | `Forkable Product Archetype` | `Python` | Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[EnableSecurity/wafw00f](https://github.com/EnableSecurity/wafw00f)** | `Self-Hosted Business Product` | `Python` | WAFW00F allows one to identify and fingerprint Web Application Firewall (WAF) products protecting a website. | *Re-skin and adapt for specialized vertical industries* |
 | **[marqo-ai/marqo](https://github.com/marqo-ai/marqo)** | `Forkable Product Archetype` | `Python` | Ecommerce Search and Discovery - marqo.ai | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
-| **[cedricbonhomme/newspipe](https://github.com/cedricbonhomme/newspipe)** | `Forkable Product Archetype` | `Python` | A self-hosted web news aggregator — own your feeds, your data, and your reading. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
+| **[cedricbonhomme/newspipe](https://github.com/cedricbonhomme/newspipe)** | `Forkable Product Archetype` | `Python` | A self-hosted web news aggregator — own your feeds, your data, and your reading. Mirror of https://sr.ht/~cedric/newspipe | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[jesse-ai/jesse](https://github.com/jesse-ai/jesse)** | `Forkable Product Archetype` | `Python` | An advanced trading bot written in Python | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[wasmi-labs/wasmi](https://github.com/wasmi-labs/wasmi)** | `Self-Hosted Business Product` | `Rust` | WebAssembly (Wasm) Interpreter - An efficient, lightweight, and deterministic WebAssembly interpreter for embedded systems and plug-in runtimes. | *Re-skin and adapt for specialized vertical industries* |
 | **[vapid/vapid](https://github.com/vapid/vapid)** | `Forkable Product Archetype` | `SCSS` | Vapid is an intentionally simple content management system built on the idea that you can create a custom dashboard without ever leaving the HTML. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
