@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,804 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,806 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,804-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,806-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1804-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1806-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--29-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--30-success.svg?style=flat-square)
 
 ---
 
@@ -100,7 +100,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ## 📑 Table of Contents
 
-- [🤖 AI & Autonomous Agents (271)](#ai-agents)
+- [🤖 AI & Autonomous Agents (272)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (38)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (166)](#ui-generative-ux)
@@ -109,11 +109,11 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (194)](#devops-infra)
 - [🛠️ Developer Tooling & Terminal Utilities (733)](#devtools-terminal)
-- [💡 Ready-to-Remix Products & Self-Hosted Apps (78)](#ready-to-remix)
+- [💡 Ready-to-Remix Products & Self-Hosted Apps (79)](#ready-to-remix)
 
 ---
 
-## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(271)`
+## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(272)`
 
 > *Agent frameworks, LLM orchestrators, local inference runtimes, multi-agent swarms, and AI coding assistants.*
 
@@ -321,6 +321,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)** | `Multi-Agent Coordination & Execution` | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift. | *Remix with headless browser for end-to-end task automation* |
 | **[johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)** | `Multi-Agent Coordination & Execution` | `Swift` | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp | *Remix with headless browser for end-to-end task automation* |
 | **[singe/tidcli](https://github.com/singe/tidcli)** | `Autonomous Agent / LLM Runtime` | `Swift` | A simple touchID prompt'er for use in shell scripts. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
+| **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Kitesurf is an experimental browser engine that runs on Cloudflare Workers. | *Remix with headless browser for end-to-end task automation* |
 | **[openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion. | *Remix with headless browser for end-to-end task automation* |
 | **[cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Spanner Code Graph empowers coding agents with enterprise codebase context. | *Remix with headless browser for end-to-end task automation* |
 | **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The #1 Open Source Pentest Harness | *Remix with headless browser for end-to-end task automation* |
@@ -333,7 +334,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[wong2/cf-mailroom](https://github.com/wong2/cf-mailroom)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Self-hosted email for humans and AI agents, entirely on Cloudflare | *Remix with headless browser for end-to-end task automation* |
 | **[dream-num/univer](https://github.com/dream-num/univer)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. | *Remix with headless browser for end-to-end task automation* |
 | **[BetterWright/betterwright](https://github.com/BetterWright/betterwright)** | `Multi-Agent Coordination & Execution` | `TypeScript` | A persistent, policy-guarded Playwright browser for AI agents — network policy, encrypted credential vault, proof screenshots, and CAPTCHA solving. | *Remix with headless browser for end-to-end task automation* |
-| **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** | `Multi-Agent Coordination & Execution` | `TypeScript` | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off. | *Remix with headless browser for end-to-end task automation* |
+| **[trailhq/Trail-Code](https://github.com/trailhq/Trail-Code)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't | *Remix with headless browser for end-to-end task automation* |
 | **[TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory)** | `Multi-Agent Coordination & Execution` | `TypeScript` | TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, s | *Remix with headless browser for end-to-end task automation* |
 | **[oblien/openship](https://github.com/oblien/openship)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Self-hosted deployment platform | *Remix with headless browser for end-to-end task automation* |
 | **[tetherto/qvac](https://github.com/tetherto/qvac)** | `Local LLM Inference Runtime` | `TypeScript` | Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P inference, and more. Cross-platform: Linux, macOS, W | *Power an on-premise private AI assistant* |
@@ -1188,6 +1189,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[splitbrain/clipscreen](https://github.com/splitbrain/clipscreen)** | `Developer Productivity & Tooling` | `C` | Mirror a portion of your screen to a virtual monitor for easier screen sharing. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[yellow-footed-honeyguide/facad](https://github.com/yellow-footed-honeyguide/facad)** | `Developer Productivity & Tooling` | `C` | A modern, colorful ls alternative for bringing clarity to the filesystem ☀️ | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[zigzap/zap](https://github.com/zigzap/zap)** | `Developer Productivity & Tooling` | `C` | blazingly fast backends in zig | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[curl/trurl](https://github.com/curl/trurl)** | `Developer Productivity & Tooling` | `C` | a command line tool for URL parsing and manipulation. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[kristofpetho/kernel_oneplus_sdm845](https://github.com/kristofpetho/kernel_oneplus_sdm845)** | `Developer Productivity & Tooling` | `C` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[ish-app/ish](https://github.com/ish-app/ish)** | `Developer Productivity & Tooling` | `C` | Linux shell for iOS | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[sypstraw/rpi4-osdev](https://github.com/sypstraw/rpi4-osdev)** | `Developer Productivity & Tooling` | `C` | Tutorial: Writing a "bare metal" operating system for Raspberry Pi 4 | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1602,9 +1604,8 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[laravel/telescope](https://github.com/laravel/telescope)** | `Developer Productivity & Tooling` | `PHP` | An elegant debug assistant for the Laravel framework. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[frictionlessdata/tableschema-php](https://github.com/frictionlessdata/tableschema-php)** | `Developer Productivity & Tooling` | `PHP` | A php library for working with Table Schema. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[younginnovations/aidstream](https://github.com/younginnovations/aidstream)** | `Developer Productivity & Tooling` | `PHP` | AidStream is a platform for small and medium size NGOs to publish their aid data in IATI standard. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[curl/trurl](https://github.com/curl/trurl)** | `Developer Productivity & Tooling` | `Perl` | a command line tool for URL parsing and manipulation. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** | `Developer Productivity & Tooling` | `Python` | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[google-research/harness2](https://github.com/google-research/harness2)** | `Developer Productivity & Tooling` | `Python` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lucasforster1108-boop/oracle-snatch](https://github.com/lucasforster1108-boop/oracle-snatch)** | `Developer Productivity & Tooling` | `Python` | Keep asking OCI for a free-tier A1.Flex ARM instance until capacity shows up. One Python file, official API only. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[PetarV-/deepmersion](https://github.com/PetarV-/deepmersion)** | `Developer Productivity & Tooling` | `Python` | own your surroundings | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1643,7 +1644,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[HKUDS/EasyRec](https://github.com/HKUDS/EasyRec)** | `Developer Productivity & Tooling` | `Python` | [EMNLP'2025] "EasyRec: Simple yet Effective Language Model for Recommendation" | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[fanqiwan/FuseAI](https://github.com/fanqiwan/FuseAI)** | `Developer Productivity & Tooling` | `Python` | FuseAI Project | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)** | `Developer Productivity & Tooling` | `Python` | DSPy: The framework for programming—not prompting—language models | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** | `Developer Productivity & Tooling` | `Python` | See, hear and speak while thinking and acting. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** | `Developer Productivity & Tooling` | `Python` | See, listen, and speak while thinking and acting. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[modular/stack-pr](https://github.com/modular/stack-pr)** | `Developer Productivity & Tooling` | `Python` | A tool for working with stacked PRs on github. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[krahets/hello-algo](https://github.com/krahets/hello-algo)** | `Developer Productivity & Tooling` | `Python` | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[rendercv/rendercv](https://github.com/rendercv/rendercv)** | `Developer Productivity & Tooling` | `Python` | Resume builder for academics and engineers | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1911,7 +1912,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ziglang/zig](https://github.com/ziglang/zig)** | `Developer Productivity & Tooling` | `Zig` | Moved to Codeberg | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 
 
-## <a id="ready-to-remix"></a>💡 Ready-to-Remix Products & Self-Hosted Apps `(78)`
+## <a id="ready-to-remix"></a>💡 Ready-to-Remix Products & Self-Hosted Apps `(79)`
 
 > *Fully functional open-source apps (ERPs, invoicing, grocery trackers, CRM) ready to fork, reskin, and monetize.*
 
@@ -1920,6 +1921,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[aBillander/aBillander](https://github.com/aBillander/aBillander)** | `Self-Hosted Business Product` | `Blade` | Invoicing and Inventory System for SME's powered by &lt;º)♡&gt;&lt; and Laravel. | *Re-skin and adapt for specialized vertical industries* |
 | **[sudarakas/realproperty](https://github.com/sudarakas/realproperty)** | `Self-Hosted Business Product` | `Blade` | Real Estate Management Platform - Based on Laravel Framework | *Re-skin and adapt for specialized vertical industries* |
 | **[zotonic/zotonic](https://github.com/zotonic/zotonic)** | `Forkable Product Archetype` | `Erlang` | Zotonic - The Erlang Web Framework & CMS | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
+| **[bi-box/nano-os](https://github.com/bi-box/nano-os)** | `Forkable Product Archetype` | `Go` | 100 KB personal cloud · &lt;1 MiB RAM · zero Docker · 64 MiB VPS · Linux / Windows / Android | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[sphireinc/Foundry](https://github.com/sphireinc/Foundry)** | `Forkable Product Archetype` | `Go` | A Markdown-first CMS written in Go with themes, plugins, and an integrated admin UI | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[pocket-id/pocket-id](https://github.com/pocket-id/pocket-id)** | `Forkable Product Archetype` | `Go` | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[vinceanalytics/vince](https://github.com/vinceanalytics/vince)** | `Forkable Product Archetype` | `Go` | Self Hosted Alternative To Google Analytics | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
@@ -1938,6 +1940,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[startupengine/startupengine](https://github.com/startupengine/startupengine)** | `Forkable Product Archetype` | `HTML` | An open-source platform for startups with integrated CMS, analytics, and A/B testing. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[xemle/home-gallery](https://github.com/xemle/home-gallery)** | `Forkable Product Archetype` | `JavaScript` | Self-hosted open-source web gallery to view your photos and videos featuring mobile-friendly, tagging and AI powered image discovery | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[silverwind/droppy](https://github.com/silverwind/droppy)** | `Forkable Product Archetype` | `JavaScript` | **ARCHIVED** Self-hosted file storage | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
+| **[homer-dashboard/homer](https://github.com/homer-dashboard/homer)** | `Forkable Product Archetype` | `JavaScript` | A very simple static homepage for your server. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[Doptor-zz/Doptor](https://github.com/Doptor-zz/Doptor)** | `Self-Hosted Business Product` | `JavaScript` | DOPTOR CMS & EMS : Enterprise level Pre-integrated Business Application Platform. | *Re-skin and adapt for specialized vertical industries* |
 | **[ctf0/Laravel-Media-Manager](https://github.com/ctf0/Laravel-Media-Manager)** | `Forkable Product Archetype` | `JavaScript` | A "Vuejs & Laravel" Media Manager With Tons of Features | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[Rajan/lesspod](https://github.com/Rajan/lesspod)** | `Forkable Product Archetype` | `JavaScript` | Lesspod: Serverless CMS (Website + Blog Engine) | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
@@ -1993,7 +1996,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[TryGhost/Ghost](https://github.com/TryGhost/Ghost)** | `Forkable Product Archetype` | `TypeScript` | Independent technology for modern publishing, memberships, subscriptions and newsletters. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[QwikDev/partytown](https://github.com/QwikDev/partytown)** | `Forkable Product Archetype` | `TypeScript` | Relocate resource intensive third-party scripts off of the main thread and into a web worker. 🎉 | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[avored/laravel-ecommerce](https://github.com/avored/laravel-ecommerce)** | `Forkable Product Archetype` | `TypeScript` | AvoRed an Open Source Laravel Shopping Cart | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
-| **[homer-dashboard/homer](https://github.com/homer-dashboard/homer)** | `Forkable Product Archetype` | `Vue` | A very simple static homepage for your server. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[lesspod/lesspod-2.0](https://github.com/lesspod/lesspod-2.0)** | `Forkable Product Archetype` | `Vue` | Serverless CMS (Currently In Development) | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 
 

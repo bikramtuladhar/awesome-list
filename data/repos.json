@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T07:32:46.672978+00:00",
-  "total_count": 1804,
+  "generated_at": "2026-12-30T06:59:06.488077+00:00",
+  "total_count": 1806,
   "repos": [
     {
       "id": "below-hellosilicon",
@@ -557,6 +557,23 @@
         "api",
         "http",
         "zig"
+      ],
+      "category_id": "devtools-terminal",
+      "role": "Developer Productivity & Tooling",
+      "remix_ideas": [
+        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
+      "id": "curl-trurl",
+      "name": "trurl",
+      "full_name": "curl/trurl",
+      "url": "https://github.com/curl/trurl",
+      "description": "a command line tool for URL parsing and manipulation.",
+      "language": "C",
+      "topics": [
+        "parsing"
       ],
       "category_id": "devtools-terminal",
       "role": "Developer Productivity & Tooling",
@@ -2211,6 +2228,28 @@
       "remix_ideas": [
         "Remix with headless browser for end-to-end task automation",
         "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
+      "id": "bi-box-nano-os",
+      "name": "nano-os",
+      "full_name": "bi-box/nano-os",
+      "url": "https://github.com/bi-box/nano-os",
+      "description": "100 KB personal cloud \u00b7 &lt;1 MiB RAM \u00b7 zero Docker \u00b7 64 MiB VPS \u00b7 Linux / Windows / Android",
+      "language": "Go",
+      "topics": [
+        "android",
+        "c",
+        "embedded",
+        "golang",
+        "iot",
+        "self-hosted"
+      ],
+      "category_id": "ready-to-remix",
+      "role": "Forkable Product Archetype",
+      "remix_ideas": [
+        "Combine this Forkable Product Archetype with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
       ]
     },
     {
@@ -10554,6 +10593,25 @@
       ]
     },
     {
+      "id": "homer-dashboard-homer",
+      "name": "homer",
+      "full_name": "homer-dashboard/homer",
+      "url": "https://github.com/homer-dashboard/homer",
+      "description": "A very simple static homepage for your server.",
+      "language": "JavaScript",
+      "topics": [
+        "hacktoberfest",
+        "self-hosted",
+        "vuejs"
+      ],
+      "category_id": "ready-to-remix",
+      "role": "Forkable Product Archetype",
+      "remix_ideas": [
+        "Combine this Forkable Product Archetype with an agent orchestrator and modern UI",
+        "Remix into a developer utility or specialized SaaS workflow"
+      ]
+    },
+    {
       "id": "oldboyxx-jira_clone",
       "name": "jira_clone",
       "full_name": "oldboyxx/jira_clone",
@@ -17666,23 +17724,6 @@
       ]
     },
     {
-      "id": "curl-trurl",
-      "name": "trurl",
-      "full_name": "curl/trurl",
-      "url": "https://github.com/curl/trurl",
-      "description": "a command line tool for URL parsing and manipulation.",
-      "language": "Perl",
-      "topics": [
-        "parsing"
-      ],
-      "category_id": "devtools-terminal",
-      "role": "Developer Productivity & Tooling",
-      "remix_ideas": [
-        "Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
       "id": "securityjoes-masterparser",
       "name": "MasterParser",
       "full_name": "securityjoes/MasterParser",
@@ -17820,7 +17861,7 @@
       "name": "macOSOniPad",
       "full_name": "nfzerox/macOSOniPad",
       "url": "https://github.com/nfzerox/macOSOniPad",
-      "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
+      "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
       "language": "Python",
       "topics": [
         "others"
@@ -19780,7 +19821,7 @@
       "name": "MiniCPM-o",
       "full_name": "OpenBMB/MiniCPM-o",
       "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "description": "See, hear and speak while thinking and acting.",
+      "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "topics": [
         "others"
@@ -27288,6 +27329,23 @@
       ]
     },
     {
+      "id": "cloudflare-kitesurf",
+      "name": "kitesurf",
+      "full_name": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
+      "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
+      "language": "TypeScript",
+      "topics": [
+        "agents"
+      ],
+      "category_id": "ai-agents",
+      "role": "Multi-Agent Coordination & Execution",
+      "remix_ideas": [
+        "Remix with headless browser for end-to-end task automation",
+        "Combine with SaaS starter for specialized vertical agent"
+      ]
+    },
+    {
       "id": "barvian-number-flow",
       "name": "number-flow",
       "full_name": "barvian/number-flow",
@@ -27761,14 +27819,13 @@
       "name": "Trail-Code",
       "full_name": "trailhq/Trail-Code",
       "url": "https://github.com/trailhq/Trail-Code",
-      "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
+      "description": "Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't",
       "language": "TypeScript",
       "topics": [
         "ai-agents",
         "claude-code",
         "cli",
         "developer-tools",
-        "knowledge-graph",
         "llm",
         "mcp",
         "mcp-server",
@@ -33764,25 +33821,6 @@
       "role": "UI & Presentation Layer",
       "remix_ideas": [
         "Combine this UI & Presentation Layer with an agent orchestrator and modern UI",
-        "Remix into a developer utility or specialized SaaS workflow"
-      ]
-    },
-    {
-      "id": "homer-dashboard-homer",
-      "name": "homer",
-      "full_name": "homer-dashboard/homer",
-      "url": "https://github.com/homer-dashboard/homer",
-      "description": "A very simple static homepage for your server.",
-      "language": "Vue",
-      "topics": [
-        "hacktoberfest",
-        "self-hosted",
-        "vuejs"
-      ],
-      "category_id": "ready-to-remix",
-      "role": "Forkable Product Archetype",
-      "remix_ideas": [
-        "Combine this Forkable Product Archetype with an agent orchestrator and modern UI",
         "Remix into a developer utility or specialized SaaS workflow"
       ]
     },

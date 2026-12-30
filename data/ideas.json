@@ -1,5 +1,5 @@
 {
-  "total_repos_covered": 1804,
+  "total_repos_covered": 1806,
   "total_slots": 40,
   "total_ideas": 40,
   "slots": {
@@ -626,14 +626,6 @@
           "category_id": "ai-agents"
         },
         {
-          "full_name": "trailhq/Trail-Code",
-          "url": "https://github.com/trailhq/Trail-Code",
-          "description": "One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.",
-          "language": "TypeScript",
-          "role": "Multi-Agent Coordination & Execution",
-          "category_id": "ai-agents"
-        },
-        {
           "full_name": "tt-a1i/archify",
           "url": "https://github.com/tt-a1i/archify",
           "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Curso",
@@ -821,6 +813,14 @@
           "full_name": "cloudflare/cloudflare-os",
           "url": "https://github.com/cloudflare/cloudflare-os",
           "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company\u2019s context and systems.",
+          "language": "TypeScript",
+          "role": "Multi-Agent Coordination & Execution",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "cloudflare/kitesurf",
+          "url": "https://github.com/cloudflare/kitesurf",
+          "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
           "language": "TypeScript",
           "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
@@ -1623,7 +1623,7 @@
       "id": "slot_ai_gateway",
       "name": "AI Gateway, LLM Proxy & Token Router",
       "icon": "\u26a1",
-      "count": 64,
+      "count": 65,
       "repos": [
         {
           "full_name": "ENTERPILOT/GoModel",
@@ -1799,6 +1799,14 @@
           "description": "Chat with any codebase in under two minutes | Fully local or via third-party APIs",
           "language": "Python",
           "role": "Autonomous Agent / LLM Runtime",
+          "category_id": "ai-agents"
+        },
+        {
+          "full_name": "trailhq/Trail-Code",
+          "url": "https://github.com/trailhq/Trail-Code",
+          "description": "Run 10x more Claude Code/Codex sessions without losing track. Answer them all from one place. Share a live session with a teammate when you need help. Team memory saves past decisions, so agents don't",
+          "language": "TypeScript",
+          "role": "Multi-Agent Coordination & Execution",
           "category_id": "ai-agents"
         },
         {
@@ -5989,7 +5997,7 @@
           "full_name": "homer-dashboard/homer",
           "url": "https://github.com/homer-dashboard/homer",
           "description": "A very simple static homepage for your server.",
-          "language": "Vue",
+          "language": "JavaScript",
           "role": "Forkable Product Archetype",
           "category_id": "ready-to-remix"
         },
@@ -11391,8 +11399,16 @@
       "id": "slot_macos_linux",
       "name": "macOS, Linux Kernel, System Utilities & Hardware",
       "icon": "\ud83c\udf4e",
-      "count": 45,
+      "count": 46,
       "repos": [
+        {
+          "full_name": "bi-box/nano-os",
+          "url": "https://github.com/bi-box/nano-os",
+          "description": "100 KB personal cloud \u00b7 &lt;1 MiB RAM \u00b7 zero Docker \u00b7 64 MiB VPS \u00b7 Linux / Windows / Android",
+          "language": "Go",
+          "role": "Forkable Product Archetype",
+          "category_id": "ready-to-remix"
+        },
         {
           "full_name": "canonical/multipass",
           "url": "https://github.com/canonical/multipass",
@@ -11716,7 +11732,7 @@
         {
           "full_name": "nfzerox/macOSOniPad",
           "url": "https://github.com/nfzerox/macOSOniPad",
-          "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro 11-inch (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
+          "description": "For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.",
           "language": "Python",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -12695,7 +12711,7 @@
       "id": "slot_rust_zig",
       "name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "icon": "\ud83e\udd80",
-      "count": 40,
+      "count": 41,
       "repos": [
         {
           "full_name": "adamritter/fastgron",
@@ -12782,6 +12798,14 @@
           "url": "https://github.com/CTRLZer0/Mosaic",
           "description": "Mosaic is an experimental application runtime and compatibility platform designed to run software from different operating-system ecosystems on different hosts.",
           "language": "C++",
+          "role": "Developer Productivity & Tooling",
+          "category_id": "devtools-terminal"
+        },
+        {
+          "full_name": "curl/trurl",
+          "url": "https://github.com/curl/trurl",
+          "description": "a command line tool for URL parsing and manipulation.",
+          "language": "C",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -13236,7 +13260,7 @@
         {
           "full_name": "OpenBMB/MiniCPM-o",
           "url": "https://github.com/OpenBMB/MiniCPM-o",
-          "description": "See, hear and speak while thinking and acting.",
+          "description": "See, listen, and speak while thinking and acting.",
           "language": "Python",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
@@ -14175,7 +14199,7 @@
       "id": "slot_curated_playbooks",
       "name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
       "icon": "\ud83d\udcda",
-      "count": 72,
+      "count": 71,
       "repos": [
         {
           "full_name": "64robots/nova-fields",
@@ -14286,14 +14310,6 @@
           "url": "https://github.com/csswizardry/ct",
           "description": "Let\u2019s take a look inside your &lt;head&gt;\u2026",
           "language": "CSS",
-          "role": "Developer Productivity & Tooling",
-          "category_id": "devtools-terminal"
-        },
-        {
-          "full_name": "curl/trurl",
-          "url": "https://github.com/curl/trurl",
-          "description": "a command line tool for URL parsing and manipulation.",
-          "language": "Perl",
           "role": "Developer Productivity & Tooling",
           "category_id": "devtools-terminal"
         },
@@ -15138,13 +15154,13 @@
       "monetization": "$79\u2013$299/mo infrastructure proxy that cuts customer LLM bills by 50%.",
       "primary_slot_name": "AI Gateway, LLM Proxy & Token Router",
       "primary_slot_icon": "\u26a1",
-      "primary_repo_count": 64,
+      "primary_repo_count": 65,
       "slot_details": [
         {
           "slot_id": "slot_ai_gateway",
           "slot_name": "AI Gateway, LLM Proxy & Token Router",
           "slot_icon": "\u26a1",
-          "total_alternatives": 64,
+          "total_alternatives": 65,
           "default_repo": {
             "full_name": "ENTERPILOT/GoModel",
             "url": "https://github.com/ENTERPILOT/GoModel",
@@ -16087,7 +16103,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 40,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16331,7 +16347,7 @@
           "slot_id": "slot_ai_gateway",
           "slot_name": "AI Gateway, LLM Proxy & Token Router",
           "slot_icon": "\u26a1",
-          "total_alternatives": 64,
+          "total_alternatives": 65,
           "default_repo": {
             "full_name": "ENTERPILOT/GoModel",
             "url": "https://github.com/ENTERPILOT/GoModel",
@@ -16453,7 +16469,7 @@
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 40,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16663,27 +16679,27 @@
       "monetization": "$29 pro power-user system utility bundle.",
       "primary_slot_name": "macOS, Linux Kernel, System Utilities & Hardware",
       "primary_slot_icon": "\ud83c\udf4e",
-      "primary_repo_count": 45,
+      "primary_repo_count": 46,
       "slot_details": [
         {
           "slot_id": "slot_macos_linux",
           "slot_name": "macOS, Linux Kernel, System Utilities & Hardware",
           "slot_icon": "\ud83c\udf4e",
-          "total_alternatives": 45,
+          "total_alternatives": 46,
           "default_repo": {
-            "full_name": "canonical/multipass",
-            "url": "https://github.com/canonical/multipass",
-            "description": "Multipass orchestrates virtual Ubuntu instances",
-            "language": "C++",
-            "role": "Developer Productivity & Tooling",
-            "category_id": "devtools-terminal"
+            "full_name": "bi-box/nano-os",
+            "url": "https://github.com/bi-box/nano-os",
+            "description": "100 KB personal cloud \u00b7 &lt;1 MiB RAM \u00b7 zero Docker \u00b7 64 MiB VPS \u00b7 Linux / Windows / Android",
+            "language": "Go",
+            "role": "Forkable Product Archetype",
+            "category_id": "ready-to-remix"
           }
         },
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 40,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -16968,13 +16984,13 @@
       "monetization": "High-frequency serverless edge compute platform.",
       "primary_slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
       "primary_slot_icon": "\ud83e\udd80",
-      "primary_repo_count": 40,
+      "primary_repo_count": 41,
       "slot_details": [
         {
           "slot_id": "slot_rust_zig",
           "slot_name": "Zero-Cost Rust, Zig & C/C++ Systems Building Blocks",
           "slot_icon": "\ud83e\udd80",
-          "total_alternatives": 40,
+          "total_alternatives": 41,
           "default_repo": {
             "full_name": "adamritter/fastgron",
             "url": "https://github.com/adamritter/fastgron",
@@ -17151,13 +17167,13 @@
       "monetization": "$25/seat/mo engineering onboarding & internal developer portal.",
       "primary_slot_name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
       "primary_slot_icon": "\ud83d\udcda",
-      "primary_repo_count": 72,
+      "primary_repo_count": 71,
       "slot_details": [
         {
           "slot_id": "slot_curated_playbooks",
           "slot_name": "Architecture Playbooks, Engineering Guides & Reference Stacks",
           "slot_icon": "\ud83d\udcda",
-          "total_alternatives": 72,
+          "total_alternatives": 71,
           "default_repo": {
             "full_name": "64robots/nova-fields",
             "url": "https://github.com/64robots/nova-fields",
