@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,806 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,810 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,806-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,810-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1806-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1810-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--30-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--31-success.svg?style=flat-square)
 
 ---
 
@@ -100,20 +100,20 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ## 📑 Table of Contents
 
-- [🤖 AI & Autonomous Agents (272)](#ai-agents)
+- [🤖 AI & Autonomous Agents (273)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (38)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (166)](#ui-generative-ux)
 - [⚡ APIs, Workflow Automation & Webhooks (79)](#apis-automation)
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
-- [📦 DevOps, Sandboxes & Cloud Infra (194)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (733)](#devtools-terminal)
+- [📦 DevOps, Sandboxes & Cloud Infra (195)](#devops-infra)
+- [🛠️ Developer Tooling & Terminal Utilities (735)](#devtools-terminal)
 - [💡 Ready-to-Remix Products & Self-Hosted Apps (79)](#ready-to-remix)
 
 ---
 
-## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(272)`
+## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(273)`
 
 > *Agent frameworks, LLM orchestrators, local inference runtimes, multi-agent swarms, and AI coding assistants.*
 
@@ -131,6 +131,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** | `Local LLM Inference Runtime` | `C++` | LLM inference in C/C++ | *Power an on-premise private AI assistant* |
 | **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** | `Autonomous Agent / LLM Runtime` | `C++` | An Open Source Machine Learning Framework for Everyone | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)** | `Multi-Agent Coordination & Execution` | `GLSL` | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. | *Remix with headless browser for end-to-end task automation* |
+| **[poteto/noodle](https://github.com/poteto/noodle)** | `Multi-Agent Coordination & Execution` | `Go` | Orchestrate agents using skills | *Remix with headless browser for end-to-end task automation* |
 | **[google/ax](https://github.com/google/ax)** | `Multi-Agent Coordination & Execution` | `Go` | Agent Executor (AX) is Google's open agentic orchestration runtime | *Remix with headless browser for end-to-end task automation* |
 | **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** | `Multi-Agent Coordination & Execution` | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, | *Remix with headless browser for end-to-end task automation* |
 | **[labring/sealos](https://github.com/labring/sealos)** | `Multi-Agent Coordination & Execution` | `Go` | Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations. | *Remix with headless browser for end-to-end task automation* |
@@ -367,7 +368,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers an | *Remix with headless browser for end-to-end task automation* |
 | **[nlkitai/nlux](https://github.com/nlkitai/nlux)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | The 𝗣𝗼𝘄𝗲𝗿𝗳𝘂𝗹 Conversational AI JavaScript Library 💬 — UI for any LLM, supporting LangChain / HuggingFace / Vercel AI, and more 🧡 React, Next.js, and plain JavaScript ⭐️ | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[iyaja/llama-fs](https://github.com/iyaja/llama-fs)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | A self-organizing file system with llama 3 | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
-| **[mnfst/llm-gateway](https://github.com/mnfst/llm-gateway)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | Open Source LLM Gateway 🦚 | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
+| **[mnfst/manifest](https://github.com/mnfst/manifest)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Manifest: open-source LLM gateway for AI agents and apps 🦚 | *Remix with headless browser for end-to-end task automation* |
 | **[arcjet/arcjet-js](https://github.com/arcjet/arcjet-js)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redaction, bot protection, and rate limiting. Drop it into your JS/TS code. | *Remix with headless browser for end-to-end task automation* |
 | **[ragapp/ragapp](https://github.com/ragapp/ragapp)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The easiest way to use Agentic RAG in any enterprise | *Remix with headless browser for end-to-end task automation* |
 | **[activepieces/activepieces](https://github.com/activepieces/activepieces)** | `Multi-Agent Coordination & Execution` | `TypeScript` | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents | *Remix with headless browser for end-to-end task automation* |
@@ -607,7 +608,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[skeletonlabs/skeleton](https://github.com/skeletonlabs/skeleton)** | `UI Component Library` | `TypeScript` | Skeleton is an adaptive design system powered by Tailwind CSS. | *Style custom AI dashboards and widgets* |
 | **[sjmc11/tourguide-js](https://github.com/sjmc11/tourguide-js)** | `UI & Presentation Layer` | `TypeScript` | TourGuide is a Javascript library for creating user tours and on-boarding steps for your apps. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[f5/unovis](https://github.com/f5/unovis)** | `UI & Presentation Layer` | `TypeScript` | Modular data visualization framework for React, Angular, Svelte, Vue, and vanilla TypeScript or JavaScript | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
-| **[ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)** | `UI & Presentation Layer` | `TypeScript` | Open-source infrastructure and data orchestration platform for risk decisioning | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
+| **[ballerine-io/ballerine](https://github.com/ballerine-io/ballerine)** | `UI & Presentation Layer` | `TypeScript` | Archived. Ballerine's earlier KYC, KYB and risk workflow project (2022-2025). Not maintained and not the product Ballerine sells today. Today: a commercial, AI-native merchant risk platform, https://b | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[formkit/auto-animate](https://github.com/formkit/auto-animate)** | `UI & Presentation Layer` | `TypeScript` | A zero-config, drop-in animation utility that adds smooth transitions to your web app. You can use it with React, Vue, or any other JavaScript application. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[trpc/trpc](https://github.com/trpc/trpc)** | `UI & Presentation Layer` | `TypeScript` | 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. | *Combine this UI & Presentation Layer with an agent orchestrator and modern UI* |
 | **[chakra-ui/zag](https://github.com/chakra-ui/zag)** | `UI Component Library` | `TypeScript` | Build your design system in React, Solid, Vue, Svelte or Vanilla. Powered by finite state machines | *Style custom AI dashboards and widgets* |
@@ -969,7 +970,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[berty/berty](https://github.com/berty/berty)** | `Security, SIP & Audit Protection` | `TypeScript` | Berty is a secure peer-to-peer messaging app that works with or without internet access, cellular data or trust in the network | *Integrate into compliance SaaS for automated audit reports* |
 
 
-## <a id="devops-infra"></a>📦 DevOps, Sandboxes & Cloud Infra `(194)`
+## <a id="devops-infra"></a>📦 DevOps, Sandboxes & Cloud Infra `(195)`
 
 > *Containers, code execution sandboxes, WebAssembly, Kubernetes, Nix, and CI/CD automation.*
 
@@ -983,6 +984,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[chialab/docker-php](https://github.com/chialab/docker-php)** | `Infrastructure & Execution Sandbox` | `Dockerfile` | 🧰 Adding common PHP extensions to some of the official PHP Docker images. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 | **[linuxserver-archive/docker-openvpn-as](https://github.com/linuxserver-archive/docker-openvpn-as)** | `Infrastructure & Execution Sandbox` | `Dockerfile` | DEPRECATED | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 | **[ms-jpq/simple-traefik-dash](https://github.com/ms-jpq/simple-traefik-dash)** | `Infrastructure & Execution Sandbox` | `F#` | Zero conf service dashboard for Traefik v2 Ingress Controller | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
+| **[siderolabs/talos](https://github.com/siderolabs/talos)** | `Infrastructure & Execution Sandbox` | `Go` | Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 | **[albersola/airo](https://github.com/albersola/airo)** | `Infrastructure & Execution Sandbox` | `Go` | Deploy your projects from local to your production VPS. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 | **[GoogleCloudPlatform/terraformer](https://github.com/GoogleCloudPlatform/terraformer)** | `Infrastructure & Execution Sandbox` | `Go` | CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 | **[bpg/terraform-provider-proxmox](https://github.com/bpg/terraform-provider-proxmox)** | `Infrastructure & Execution Sandbox` | `Go` | Terraform / OpenTofu Provider for Proxmox VE | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
@@ -1171,7 +1173,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(733)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(735)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1604,8 +1606,10 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[laravel/telescope](https://github.com/laravel/telescope)** | `Developer Productivity & Tooling` | `PHP` | An elegant debug assistant for the Laravel framework. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[frictionlessdata/tableschema-php](https://github.com/frictionlessdata/tableschema-php)** | `Developer Productivity & Tooling` | `PHP` | A php library for working with Table Schema. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[younginnovations/aidstream](https://github.com/younginnovations/aidstream)** | `Developer Productivity & Tooling` | `PHP` | AidStream is a platform for small and medium size NGOs to publish their aid data in IATI standard. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission)** | `Developer Productivity & Tooling` | `Python` | Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[alecharmon/smear](https://github.com/alecharmon/smear)** | `Developer Productivity & Tooling` | `Python` | Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** | `Developer Productivity & Tooling` | `Python` | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[google-research/harness2](https://github.com/google-research/harness2)** | `Developer Productivity & Tooling` | `Python` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lucasforster1108-boop/oracle-snatch](https://github.com/lucasforster1108-boop/oracle-snatch)** | `Developer Productivity & Tooling` | `Python` | Keep asking OCI for a free-tier A1.Flex ARM instance until capacity shows up. One Python file, official API only. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[PetarV-/deepmersion](https://github.com/PetarV-/deepmersion)** | `Developer Productivity & Tooling` | `Python` | own your surroundings | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
