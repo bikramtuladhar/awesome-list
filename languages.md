@@ -227,6 +227,7 @@
 
 ## Go 
 
+- [Tencent/WeKnora](https://github.com/Tencent/WeKnora) - Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 - [siderolabs/talos](https://github.com/siderolabs/talos) - Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.
 - [poteto/noodle](https://github.com/poteto/noodle) - Orchestrate agents using skills
 - [bi-box/nano-os](https://github.com/bi-box/nano-os) - 100 KB personal cloud · &lt;1 MiB RAM · zero Docker · 64 MiB VPS · Linux / Windows / Android
@@ -239,7 +240,7 @@
 - [labring/sealos](https://github.com/labring/sealos) - Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations.
 - [systalyze/utilyze](https://github.com/systalyze/utilyze) - 
 - [goshs-labs/goshs](https://github.com/goshs-labs/goshs) - Feature-rich single-binary file server for red teamers and developers.  HTTP/S · WebDAV · FTP/SFTP · SMB · LDAP/S · NTLM hash capture · DNS/SMTP callbacks ·  TLS · Auth · Share links. A powerful pytho
-- [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) - AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse
+- [ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel) - AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemini-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obs
 - [simeji/jid](https://github.com/simeji/jid) - json incremental digger
 - [sphireinc/Foundry](https://github.com/sphireinc/Foundry) - A Markdown-first CMS written in Go with themes, plugins, and an integrated admin UI
 - [openberth/openberth](https://github.com/openberth/openberth) - Self-hosted deployment platform. Give it code, get a live HTTPS URL. Supports Node.js, Python, Go, and static sites. Every    deployment runs sandboxed in gVisor. Three static Go binaries, zero runtim
@@ -511,6 +512,7 @@
 
 ## HTML 
 
+- [bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion) - Hyperframes alternative, written in blood language, HTML to video engine, without a browser
 - [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An
 - [bikramtuladhar/lerd-plugin-worktree-cleanup](https://github.com/bikramtuladhar/lerd-plugin-worktree-cleanup) - lerd plugin: remove finished git worktrees with their database and dev server, by hand or on a schedule
 - [vava-nessa/free-coding-models](https://github.com/vava-nessa/free-coding-models) - Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time
@@ -807,6 +809,7 @@
 
 ## Others 
 
+- [anomalyco/bleed](https://github.com/anomalyco/bleed) - A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
 - [iplocate/ip-address-databases](https://github.com/iplocate/ip-address-databases) - Free, daily-updated IP to Country & ASN databases and samples from www.iplocate.io
 - [wyzowl/sfx-kit](https://github.com/wyzowl/sfx-kit) - 320 original sound effects for videos, animations and interfaces, with the data AI tools need to choose, place and mix each one. CC0.
 - [QwenLM/Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) - 
@@ -1119,7 +1122,6 @@
 ## PLpgSQL 
 
 - [dcgadmin/pg_sqltxplain](https://github.com/dcgadmin/pg_sqltxplain) - pg_sqltxplain - Simplifying PostgreSQL Execution Plan Analysis by curating underlying stats in a single html report.
-- [pgmq/pgmq](https://github.com/pgmq/pgmq) - A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.
 - [supabase/index_advisor](https://github.com/supabase/index_advisor) - PostgreSQL Index Advisor
 
 ## PowerShell 
@@ -1128,6 +1130,9 @@
 
 ## Python 
 
+- [grotadmorv/bloodana](https://github.com/grotadmorv/bloodana) - Grafana, rebuilt in Blood. Dashboards, PromQL and alerts in one 11 MB program: 500 people on a 1 GB server, where Grafana runs out of memory.
+- [blooplabs-ai/rea-bloodshot](https://github.com/blooplabs-ai/rea-bloodshot) - Private video analysis, editable Bloodshot scenes and frame-by-frame verification in Blood.
+- [alibaba/Taobao3D](https://github.com/alibaba/Taobao3D) - 
 - [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission) - Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.
 - [alecharmon/smear](https://github.com/alecharmon/smear) - Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.
 - [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) - VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning
@@ -1136,7 +1141,7 @@
 - [serengil/deepface](https://github.com/serengil/deepface) - A Lightweight Face Recognition and Facial Attribute Analysis (Age, Gender, Emotion and Race) Library for Python
 - [Alisa0808/vox-director](https://github.com/Alisa0808/vox-director) - Turn one topic into a finished Vox-style paper-collage explainer/ad video — automated end to end on Atlas Cloud + ffmpeg. An agent skill.
 - [meta-models/muse-inference](https://github.com/meta-models/muse-inference) - muse-inference is a standalone inference engine for running Meta's Muse models locally, starting with Muse Glimmer.
-- [nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad) - For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot.
+- [nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad) - For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X). Requires Waveshare RP2350-USB-A and Mac for tethered boot.
 - [cayden970207/nb3-pixel-craft](https://github.com/cayden970207/nb3-pixel-craft) - Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bo
 - [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) - GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 都适用｜支持6语言切换）— 内置零依赖视频逆向取证、提示词反推、3级拆片档案、6语言HTML/PDF报告、高保真复刻标准、开源生态实时检索与纯代码动画导演
 - [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) - Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.
@@ -1249,7 +1254,7 @@
 - [patched-codes/patchwork](https://github.com/patched-codes/patchwork) - Agentic AI framework for enterprise workflow automation.
 - [aydinnyunus/ai-captcha-bypass](https://github.com/aydinnyunus/ai-captcha-bypass) - AI Captcha Bypass
 - [modular/stack-pr](https://github.com/modular/stack-pr) - A tool for working with stacked PRs on github.
-- [krahets/hello-algo](https://github.com/krahets/hello-algo) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
+- [krahets/hello-algo](https://github.com/krahets/hello-algo) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
 - [rendercv/rendercv](https://github.com/rendercv/rendercv) - Resume builder for academics and engineers
 - [randombk/llm2sh](https://github.com/randombk/llm2sh) - Ask GPT to run a command
 - [exo-explore/exo](https://github.com/exo-explore/exo) - Run frontier AI locally.
@@ -1475,6 +1480,7 @@
 - [wasmi-labs/wasmi](https://github.com/wasmi-labs/wasmi) - WebAssembly (Wasm) Interpreter - An efficient, lightweight, and deterministic WebAssembly interpreter for embedded systems and plug-in runtimes.
 - [quickwit-oss/tantivy](https://github.com/quickwit-oss/tantivy) - Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust
 - [awslabs/coldsnap](https://github.com/awslabs/coldsnap) - A command line interface for Amazon EBS snapshots
+- [pgmq/pgmq](https://github.com/pgmq/pgmq) - A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.
 - [spiceai/spiceai](https://github.com/spiceai/spiceai) - Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.
 - [lapce/lapdev](https://github.com/lapce/lapdev) - Seamless dev environments for Kubernetes
 - [microsoft/aici](https://github.com/microsoft/aici) - AICI: Prompts as (Wasm) Programs
@@ -1680,6 +1686,7 @@
 
 ## TypeScript 
 
+- [cloudflare/computer](https://github.com/cloudflare/computer) - Give your agent a computer 👾
 - [cloudflare/kitesurf](https://github.com/cloudflare/kitesurf) - Kitesurf is an experimental browser engine that runs on Cloudflare Workers.
 - [barvian/number-flow](https://github.com/barvian/number-flow) - An animated number component for React, Vue, Svelte, and TS/JS.
 - [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts) - Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
@@ -1736,7 +1743,6 @@
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) - Playwright MCP server
 - [goatplatform/goatdb](https://github.com/goatplatform/goatdb) - A peer-to-peer database that spans devices. For apps and agents that work everywhere.
 - [SouthBridgeAI/diagen](https://github.com/SouthBridgeAI/diagen) - 
-- [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) - The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 - [n4ze3m/page-assist](https://github.com/n4ze3m/page-assist) - Use your locally running AI models to assist you in your web browsing
 - [earthstar-project/earthstar](https://github.com/earthstar-project/earthstar) - Storage for private, distributed, offline-first applications.
 - [aidenybai/react-scan](https://github.com/aidenybai/react-scan) - Scan and fix React performance issues
@@ -1822,7 +1828,7 @@
 - [laudspeaker/laudspeaker](https://github.com/laudspeaker/laudspeaker) - 📢 Laudspeaker is an Open Source Customer Engagement and Product Onboarding Platform. Open Source alternative to  Braze /  One Signal / Customer Io / Appcues / Pendo . Use Laudspeaker to design product
 - [iyaja/llama-fs](https://github.com/iyaja/llama-fs) - A self-organizing file system with llama 3
 - [SawyerHood/tlbrowse](https://github.com/SawyerHood/tlbrowse) - Generate imagined websites on an infinite canvas
-- [mnfst/manifest](https://github.com/mnfst/manifest) - Manifest: open-source LLM gateway for AI agents and apps 🦚
+- [mnfst/manifest](https://github.com/mnfst/manifest) - Open-source LLM gateway 🦚
 - [kubernetes-retired/kui](https://github.com/kubernetes-retired/kui) - A hybrid command-line/UI development experience for cloud-native development
 - [arcjet/arcjet-js](https://github.com/arcjet/arcjet-js) - Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redaction, bot protection, and rate limiting. Drop it into your JS/TS code.
 - [ragapp/ragapp](https://github.com/ragapp/ragapp) - The easiest way to use Agentic RAG in any enterprise

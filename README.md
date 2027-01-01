@@ -1,14 +1,14 @@
 # ⚡ Awesome Product Remix & Builder Stacks [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> A curated, AI-classified collection of **1,810 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
+> A curated, AI-classified collection of **1,816 starred developer tools**, organized as architectural building blocks to remix, fork, and launch new products.
 
 **Live Interactive Catalog, Idea Swapper & Combiner:** [Explore Live on GitHub Pages](https://bikramtuladhar.github.io/awesome-list/) ✨
-**Full 40 Product Ideas & 1,810-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
+**Full 40 Product Ideas & 1,816-Repo Swap Matrix:** [Browse IDEAS.md](IDEAS.md) 💡
 
-![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1810-blue.svg?style=flat-square) 
+![Total Tools](https://img.shields.io/badge/Cataloged_Tools-1816-blue.svg?style=flat-square) 
 ![Product Ideas](https://img.shields.io/badge/Swappable_Product_Ideas-40_(100%25_Coverage)-emerald.svg?style=flat-square) 
 ![Auto Updated](https://img.shields.io/badge/AI_Classification-Google_Gemini-4285F4.svg?style=flat-square) 
-![Last Updated](https://img.shields.io/badge/Updated-2026--12--31-success.svg?style=flat-square)
+![Last Updated](https://img.shields.io/badge/Updated-2027--01--01-success.svg?style=flat-square)
 
 ---
 
@@ -100,7 +100,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 
 ## 📑 Table of Contents
 
-- [🤖 AI & Autonomous Agents (273)](#ai-agents)
+- [🤖 AI & Autonomous Agents (276)](#ai-agents)
 - [🔍 RAG, Vector & Data Ingestion (38)](#rag-data-ingestion)
 - [🚀 SaaS Starters & App Boilerplates (33)](#saas-starters)
 - [🎨 UI Kits, Generative UX & Dashboards (166)](#ui-generative-ux)
@@ -108,12 +108,12 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 - [💾 Databases, Caching & Realtime State (124)](#data-storage-cache)
 - [🛡️ Security, Privacy & Auth Utilities (88)](#security-privacy)
 - [📦 DevOps, Sandboxes & Cloud Infra (195)](#devops-infra)
-- [🛠️ Developer Tooling & Terminal Utilities (735)](#devtools-terminal)
-- [💡 Ready-to-Remix Products & Self-Hosted Apps (79)](#ready-to-remix)
+- [🛠️ Developer Tooling & Terminal Utilities (737)](#devtools-terminal)
+- [💡 Ready-to-Remix Products & Self-Hosted Apps (80)](#ready-to-remix)
 
 ---
 
-## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(273)`
+## <a id="ai-agents"></a>🤖 AI & Autonomous Agents `(276)`
 
 > *Agent frameworks, LLM orchestrators, local inference runtimes, multi-agent swarms, and AI coding assistants.*
 
@@ -131,11 +131,12 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)** | `Local LLM Inference Runtime` | `C++` | LLM inference in C/C++ | *Power an on-premise private AI assistant* |
 | **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** | `Autonomous Agent / LLM Runtime` | `C++` | An Open Source Machine Learning Framework for Everyone | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[gokayfem/shader-skills](https://github.com/gokayfem/shader-skills)** | `Multi-Agent Coordination & Execution` | `GLSL` | Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. | *Remix with headless browser for end-to-end task automation* |
+| **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** | `Multi-Agent Coordination & Execution` | `Go` | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. | *Remix with headless browser for end-to-end task automation* |
 | **[poteto/noodle](https://github.com/poteto/noodle)** | `Multi-Agent Coordination & Execution` | `Go` | Orchestrate agents using skills | *Remix with headless browser for end-to-end task automation* |
 | **[google/ax](https://github.com/google/ax)** | `Multi-Agent Coordination & Execution` | `Go` | Agent Executor (AX) is Google's open agentic orchestration runtime | *Remix with headless browser for end-to-end task automation* |
 | **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** | `Multi-Agent Coordination & Execution` | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, | *Remix with headless browser for end-to-end task automation* |
 | **[labring/sealos](https://github.com/labring/sealos)** | `Multi-Agent Coordination & Execution` | `Go` | Deploy real projects from GitHub or your AI coding agent, then keep them running with AI-powered operations. | *Remix with headless browser for end-to-end task automation* |
-| **[ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel)** | `Local LLM Inference Runtime` | `Go` | AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemni-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obse | *Power an on-premise private AI assistant* |
+| **[ENTERPILOT/GoModel](https://github.com/ENTERPILOT/GoModel)** | `Local LLM Inference Runtime` | `Go` | AI gateway / proxy for your agents. Written in Go. Unified OpenAI-, Gemini-, and Anthropic-compatible API for OpenAI, Anthropic, Gemini, SpaceXSI, Ollama, vLLM and more. A LiteLLM alternative with obs | *Power an on-premise private AI assistant* |
 | **[openberth/openberth](https://github.com/openberth/openberth)** | `Autonomous Agent / LLM Runtime` | `Go` | Self-hosted deployment platform. Give it code, get a live HTTPS URL. Supports Node.js, Python, Go, and static sites. Every    deployment runs sandboxed in gVisor. Three static Go binaries, zero runtim | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[hypermodeinc/modus](https://github.com/hypermodeinc/modus)** | `Multi-Agent Coordination & Execution` | `Go` | modus: a framework for building agentic flows powered by WebAssembly | *Remix with headless browser for end-to-end task automation* |
 | **[bomfather/minefield](https://github.com/bomfather/minefield)** | `Autonomous Agent / LLM Runtime` | `Go` | Graphing SBOM's Fast. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -157,6 +158,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[dapr/dapr](https://github.com/dapr/dapr)** | `Multi-Agent Coordination & Execution` | `Go` | Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resilien | *Remix with headless browser for end-to-end task automation* |
 | **[kubesphere/kubesphere](https://github.com/kubesphere/kubesphere)** | `Multi-Agent Coordination & Execution` | `Go` | The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️ | *Remix with headless browser for end-to-end task automation* |
 | **[dolthub/dolt](https://github.com/dolthub/dolt)** | `Multi-Agent Coordination & Execution` | `Go` | Dolt – Git for Data | *Remix with headless browser for end-to-end task automation* |
+| **[bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion)** | `Multi-Agent Coordination & Execution` | `HTML` | Hyperframes alternative, written in blood language, HTML to video engine, without a browser | *Remix with headless browser for end-to-end task automation* |
 | **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** | `Multi-Agent Coordination & Execution` | `HTML` | Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, An | *Remix with headless browser for end-to-end task automation* |
 | **[vava-nessa/free-coding-models](https://github.com/vava-nessa/free-coding-models)** | `Autonomous Agent / LLM Runtime` | `HTML` | Find, benchmark and install in CLI 170+ FREE coding LLM models across 15+ providers in real time | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[planetscale/database-skills](https://github.com/planetscale/database-skills)** | `Multi-Agent Coordination & Execution` | `HTML` | Skills for AI agents working with databases | *Remix with headless browser for end-to-end task automation* |
@@ -185,6 +187,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[reworkd/tarsier](https://github.com/reworkd/tarsier)** | `Multi-Agent Coordination & Execution` | `Jupyter Notebook` | Vision utilities for web interaction agents 👀 | *Remix with headless browser for end-to-end task automation* |
 | **[AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT)** | `Autonomous Agent / LLM Runtime` | `Jupyter Notebook` | FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[mindsdb/mindshub](https://github.com/mindsdb/mindshub)** | `Multi-Agent Coordination & Execution` | `Makefile` | The unified workspace where open-source models get things done for you. | *Remix with headless browser for end-to-end task automation* |
+| **[anomalyco/bleed](https://github.com/anomalyco/bleed)** | `Multi-Agent Coordination & Execution` | `Others` | A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. | *Remix with headless browser for end-to-end task automation* |
 | **[GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance)** | `Multi-Agent Coordination & Execution` | `Others` | Keep your coding agent up to date with the latest web best practices | *Remix with headless browser for end-to-end task automation* |
 | **[mozilla-ai/wasm-agents-blueprint](https://github.com/mozilla-ai/wasm-agents-blueprint)** | `Multi-Agent Coordination & Execution` | `Others` | Testing WASM-powered AI agents | *Remix with headless browser for end-to-end task automation* |
 | **[varungodbole/prompt-tuning-playbook](https://github.com/varungodbole/prompt-tuning-playbook)** | `Autonomous Agent / LLM Runtime` | `Others` | A playbook for effectively prompting post-trained LLMs | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -322,6 +325,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus)** | `Multi-Agent Coordination & Execution` | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift. | *Remix with headless browser for end-to-end task automation* |
 | **[johnbean393/Sidekick](https://github.com/johnbean393/Sidekick)** | `Multi-Agent Coordination & Execution` | `Swift` | A native macOS app that allows users to chat with a local LLM that can respond with information from files, folders and websites on your Mac without installing any other software. Powered by llama.cpp | *Remix with headless browser for end-to-end task automation* |
 | **[singe/tidcli](https://github.com/singe/tidcli)** | `Autonomous Agent / LLM Runtime` | `Swift` | A simple touchID prompt'er for use in shell scripts. | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
+| **[cloudflare/computer](https://github.com/cloudflare/computer)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Give your agent a computer 👾 | *Remix with headless browser for end-to-end task automation* |
 | **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Kitesurf is an experimental browser engine that runs on Cloudflare Workers. | *Remix with headless browser for end-to-end task automation* |
 | **[openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion. | *Remix with headless browser for end-to-end task automation* |
 | **[cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Spanner Code Graph empowers coding agents with enterprise codebase context. | *Remix with headless browser for end-to-end task automation* |
@@ -345,7 +349,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[IgorShadurin/app.yumcut.com](https://github.com/IgorShadurin/app.yumcut.com)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | YumCut - free AI video generator to turn a prompt into ready vertical videos for TikTok, Reels and YouTube Shorts. Auto script, scenes, voiceover, subtitles and watermark. Built with Next.js. Local-fi | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[moazbuilds/CodeMachine-CLI](https://github.com/moazbuilds/CodeMachine-CLI)** | `Multi-Agent Coordination & Execution` | `TypeScript` | CodeMachine is an open-source tool that orchestrates AI coding agents into repeatable, long-running workflows. ⚡️ | *Remix with headless browser for end-to-end task automation* |
 | **[goatplatform/goatdb](https://github.com/goatplatform/goatdb)** | `Multi-Agent Coordination & Execution` | `TypeScript` | A peer-to-peer database that spans devices. For apps and agents that work everywhere. | *Remix with headless browser for end-to-end task automation* |
-| **[bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra | *Remix with headless browser for end-to-end task automation* |
 | **[sauravpanda/BrowserAI](https://github.com/sauravpanda/BrowserAI)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Run local LLMs like llama, deepseek-distill, kokoro and more inside your browser | *Remix with headless browser for end-to-end task automation* |
 | **[mastra-ai/mastra](https://github.com/mastra-ai/mastra)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Mastra is the modern TypeScript framework for AI-powered applications and agents. | *Remix with headless browser for end-to-end task automation* |
 | **[stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | Prompt, run, edit, and deploy full-stack web applications using any LLM you want! | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
@@ -368,7 +371,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[onlook-dev/onlook](https://github.com/onlook-dev/onlook)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers an | *Remix with headless browser for end-to-end task automation* |
 | **[nlkitai/nlux](https://github.com/nlkitai/nlux)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | The 𝗣𝗼𝘄𝗲𝗿𝗳𝘂𝗹 Conversational AI JavaScript Library 💬 — UI for any LLM, supporting LangChain / HuggingFace / Vercel AI, and more 🧡 React, Next.js, and plain JavaScript ⭐️ | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
 | **[iyaja/llama-fs](https://github.com/iyaja/llama-fs)** | `Autonomous Agent / LLM Runtime` | `TypeScript` | A self-organizing file system with llama 3 | *Combine this Autonomous Agent / LLM Runtime with an agent orchestrator and modern UI* |
-| **[mnfst/manifest](https://github.com/mnfst/manifest)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Manifest: open-source LLM gateway for AI agents and apps 🦚 | *Remix with headless browser for end-to-end task automation* |
+| **[mnfst/manifest](https://github.com/mnfst/manifest)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Open-source LLM gateway 🦚 | *Remix with headless browser for end-to-end task automation* |
 | **[arcjet/arcjet-js](https://github.com/arcjet/arcjet-js)** | `Multi-Agent Coordination & Execution` | `TypeScript` | Runtime security for AI apps and agents: prompt injection detection, tool-call authorization, sensitive-data redaction, bot protection, and rate limiting. Drop it into your JS/TS code. | *Remix with headless browser for end-to-end task automation* |
 | **[ragapp/ragapp](https://github.com/ragapp/ragapp)** | `Multi-Agent Coordination & Execution` | `TypeScript` | The easiest way to use Agentic RAG in any enterprise | *Remix with headless browser for end-to-end task automation* |
 | **[activepieces/activepieces](https://github.com/activepieces/activepieces)** | `Multi-Agent Coordination & Execution` | `TypeScript` | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents | *Remix with headless browser for end-to-end task automation* |
@@ -709,7 +712,6 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[aimeos/aimeos-laravel](https://github.com/aimeos/aimeos-laravel)** | `Workflow & Integration Engine` | `PHP` | Laravel ecommerce package for ultra fast online shops, scalable marketplaces, complex B2B applications and #gigacommerce | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[davidhsianturi/laravel-compass](https://github.com/davidhsianturi/laravel-compass)** | `Workflow & Integration Engine` | `PHP` | A REST client inside your Laravel app | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[scrnhq/laravel-bakery](https://github.com/scrnhq/laravel-bakery)** | `Workflow & Integration Engine` | `PHP` | 🍞🧑‍🍳 An on-the-fly GraphQL Schema generator from Eloquent models for Laravel. | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
-| **[pgmq/pgmq](https://github.com/pgmq/pgmq)** | `Workflow & Integration Engine` | `PLpgSQL` | A lightweight message queue. Like AWS SQS and RSMQ but on Postgres. | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[dograh-hq/dograh](https://github.com/dograh-hq/dograh)** | `Workflow & Webhook Automation` | `Python` | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support. | *Orchestrate cross-API actions triggered by webhooks* |
 | **[deepseek-ai/DualPipe](https://github.com/deepseek-ai/DualPipe)** | `Workflow & Webhook Automation` | `Python` | A bidirectional pipeline parallelism algorithm for computation-communication overlap in DeepSeek V3/R1 training. | *Orchestrate cross-API actions triggered by webhooks* |
 | **[pathwaycom/pathway](https://github.com/pathwaycom/pathway)** | `Workflow & Webhook Automation` | `Python` | Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG. | *Orchestrate cross-API actions triggered by webhooks* |
@@ -718,6 +720,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[PrefectHQ/prefect](https://github.com/PrefectHQ/prefect)** | `Workflow & Webhook Automation` | `Python` | Prefect is a workflow orchestration framework for building resilient data pipelines in Python. | *Orchestrate cross-API actions triggered by webhooks* |
 | **[saleor/saleor](https://github.com/saleor/saleor)** | `Workflow & Integration Engine` | `Python` | Saleor Core: the high performance, composable, headless commerce API. | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[restatedev/restate](https://github.com/restatedev/restate)** | `Workflow & Integration Engine` | `Rust` | Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD. | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
+| **[pgmq/pgmq](https://github.com/pgmq/pgmq)** | `Workflow & Integration Engine` | `Rust` | A lightweight message queue. Like AWS SQS and RSMQ but on Postgres. | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[grafbase/grafbase](https://github.com/grafbase/grafbase)** | `Workflow & Integration Engine` | `Rust` | [Acquired by The Guild] The Grafbase GraphQL Federation Gateway | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[supabase/pg_graphql](https://github.com/supabase/pg_graphql)** | `Workflow & Integration Engine` | `Rust` | GraphQL support for PostgreSQL | *Combine this Workflow & Integration Engine with an agent orchestrator and modern UI* |
 | **[swipt-automation/Swipterm](https://github.com/swipt-automation/Swipterm)** | `Workflow & Webhook Automation` | `Swift` | A container environment and Ghostty-based terminal for iOS. | *Orchestrate cross-API actions triggered by webhooks* |
@@ -1173,7 +1176,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[justrach/merjs](https://github.com/justrach/merjs)** | `Infrastructure & Execution Sandbox` | `Zig` | A Zig-native web framework. File-based routing, SSR, type-safe APIs, WASM client interactivity. No Node. No npm. Just zig build serve. | *Combine this Infrastructure & Execution Sandbox with an agent orchestrator and modern UI* |
 
 
-## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(735)`
+## <a id="devtools-terminal"></a>🛠️ Developer Tooling & Terminal Utilities `(737)`
 
 > *CLI power tools, TUI interfaces, profilers, debuggers, code formatters, and terminal sharing.*
 
@@ -1606,10 +1609,12 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[laravel/telescope](https://github.com/laravel/telescope)** | `Developer Productivity & Tooling` | `PHP` | An elegant debug assistant for the Laravel framework. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[frictionlessdata/tableschema-php](https://github.com/frictionlessdata/tableschema-php)** | `Developer Productivity & Tooling` | `PHP` | A php library for working with Table Schema. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[younginnovations/aidstream](https://github.com/younginnovations/aidstream)** | `Developer Productivity & Tooling` | `PHP` | AidStream is a platform for small and medium size NGOs to publish their aid data in IATI standard. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[blooplabs-ai/rea-bloodshot](https://github.com/blooplabs-ai/rea-bloodshot)** | `Developer Productivity & Tooling` | `Python` | Private video analysis, editable Bloodshot scenes and frame-by-frame verification in Blood. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[alibaba/Taobao3D](https://github.com/alibaba/Taobao3D)** | `Developer Productivity & Tooling` | `Python` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission)** | `Developer Productivity & Tooling` | `Python` | Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[alecharmon/smear](https://github.com/alecharmon/smear)** | `Developer Productivity & Tooling` | `Python` | Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** | `Developer Productivity & Tooling` | `Python` | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X). Requires Waveshare RP2350-USB-A and Mac with Apple silicon for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[nfzerox/macOSOniPad](https://github.com/nfzerox/macOSOniPad)** | `Developer Productivity & Tooling` | `Python` | For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X). Requires Waveshare RP2350-USB-A and Mac for tethered boot. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[google-research/harness2](https://github.com/google-research/harness2)** | `Developer Productivity & Tooling` | `Python` | Open source tool | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[lucasforster1108-boop/oracle-snatch](https://github.com/lucasforster1108-boop/oracle-snatch)** | `Developer Productivity & Tooling` | `Python` | Keep asking OCI for a free-tier A1.Flex ARM instance until capacity shows up. One Python file, official API only. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[PetarV-/deepmersion](https://github.com/PetarV-/deepmersion)** | `Developer Productivity & Tooling` | `Python` | own your surroundings | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1650,7 +1655,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[stanfordnlp/dspy](https://github.com/stanfordnlp/dspy)** | `Developer Productivity & Tooling` | `Python` | DSPy: The framework for programming—not prompting—language models | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** | `Developer Productivity & Tooling` | `Python` | See, listen, and speak while thinking and acting. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[modular/stack-pr](https://github.com/modular/stack-pr)** | `Developer Productivity & Tooling` | `Python` | A tool for working with stacked PRs on github. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
-| **[krahets/hello-algo](https://github.com/krahets/hello-algo)** | `Developer Productivity & Tooling` | `Python` | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
+| **[krahets/hello-algo](https://github.com/krahets/hello-algo)** | `Developer Productivity & Tooling` | `Python` | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[rendercv/rendercv](https://github.com/rendercv/rendercv)** | `Developer Productivity & Tooling` | `Python` | Resume builder for academics and engineers | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[exo-explore/exo](https://github.com/exo-explore/exo)** | `Developer Productivity & Tooling` | `Python` | Run frontier AI locally. | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 | **[JianghaiSCU/LightenDiffusion](https://github.com/JianghaiSCU/LightenDiffusion)** | `Developer Productivity & Tooling` | `Python` | Official pytorch implementation for "LightenDiffusion: Unsupervised Low-Light Image Enhancement with Latent-Retinex Diffusion Models" | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
@@ -1916,7 +1921,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[ziglang/zig](https://github.com/ziglang/zig)** | `Developer Productivity & Tooling` | `Zig` | Moved to Codeberg | *Combine this Developer Productivity & Tooling with an agent orchestrator and modern UI* |
 
 
-## <a id="ready-to-remix"></a>💡 Ready-to-Remix Products & Self-Hosted Apps `(79)`
+## <a id="ready-to-remix"></a>💡 Ready-to-Remix Products & Self-Hosted Apps `(80)`
 
 > *Fully functional open-source apps (ERPs, invoicing, grocery trackers, CRM) ready to fork, reskin, and monetize.*
 
@@ -1976,6 +1981,7 @@ How to combine tools from this list into actionable products (see **[IDEAS.md](I
 | **[LavaLite/cms](https://github.com/LavaLite/cms)** | `Forkable Product Archetype` | `PHP` | Multilingual PHP CMS built with Laravel  and bootstrap | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[AzuraCast/AzuraCast](https://github.com/AzuraCast/AzuraCast)** | `Forkable Product Archetype` | `PHP` | A self-hosted web radio management suite, including turnkey installer tools for the full radio software stack and a modern, easy-to-use web app to manage your stations. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[securityjoes/MasterParser](https://github.com/securityjoes/MasterParser)** | `Self-Hosted Business Product` | `PowerShell` | MasterParser is a powerful DFIR tool designed for analyzing and parsing Linux logs | *Re-skin and adapt for specialized vertical industries* |
+| **[grotadmorv/bloodana](https://github.com/grotadmorv/bloodana)** | `Forkable Product Archetype` | `Python` | Grafana, rebuilt in Blood. Dashboards, PromQL and alerts in one 11 MB program: 500 people on a 1 GB server, where Grafana runs out of memory. | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[9001/copyparty](https://github.com/9001/copyparty)** | `Forkable Product Archetype` | `Python` | Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
 | **[EnableSecurity/wafw00f](https://github.com/EnableSecurity/wafw00f)** | `Self-Hosted Business Product` | `Python` | WAFW00F allows one to identify and fingerprint Web Application Firewall (WAF) products protecting a website. | *Re-skin and adapt for specialized vertical industries* |
 | **[marqo-ai/marqo](https://github.com/marqo-ai/marqo)** | `Forkable Product Archetype` | `Python` | Ecommerce Search and Discovery - marqo.ai | *Combine this Forkable Product Archetype with an agent orchestrator and modern UI* |
